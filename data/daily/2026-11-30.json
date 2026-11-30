@@ -1,0 +1,365 @@
+[
+  {
+    "id": "hf-2611.34051",
+    "section": "papers",
+    "title_en": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+    "title_ko": "Stable Gated DeltaNet-2: 순환 상태 불안정성 이해 및 완화",
+    "url": "https://huggingface.co/papers/2611.34051",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "선형 어텐션 기반의 Gated DeltaNet-2(GDN-2)는 장문 컨텍스트 학습 중 훈련 실패 문제가 발생했으며, 이는 소거(erasure) 과정에서 읽기와 수정 방향의 비대칭성으로 인한 지수적 상태 증가가 원인이었다. 이를 해결하기 위해 대칭적 소거(symmetric erasure)와 감쇠 조절 잔차 쓰기(decay-regulated residual writing)를 도입한 Stable GDN-2를 제안하며, 이론적으로 순환 상태 성장의 O(T) 상한을 보장한다. 약 16억 파라미터 모델 실험에서 128K RULER 점수를 6.80점 향상시키고, 9개 다운스트림 태스크 평균 정확도를 0.62점 개선했다.",
+    "why_it_matters": "장문 컨텍스트 처리에서 선형 어텐션 모델의 훈련 불안정 문제를 이론적으로 규명하고 실용적 해법을 제시해, 효율적인 장문 모델 개발에 직접적으로 기여한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.969813299576001,
+    "published_at": "2026-11-24T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.34232",
+    "section": "papers",
+    "title_en": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+    "title_ko": "OS-Omni: 멀티 플랫폼 장기 워크플로우를 위한 컴퓨터 에이전트 벤치마크",
+    "url": "https://huggingface.co/papers/2611.34232",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "OS-Omni는 Windows, Ubuntu, macOS, iOS, Android, 웹 환경을 아우르는 크로스플랫폼 컴퓨터 사용 에이전트 벤치마크로, 첫 번째 릴리스(v1)에는 플랫폼당 48개 태스크와 12개의 크로스플랫폼 워크플로우가 포함된다. 평균 67.54번의 상호작용 단계가 필요한 복잡한 과제로 구성되며, 최고 성능 모델인 Claude Opus 5.5도 평균 68.5% 성공률로 인간 기준(77.3%)에 미치지 못했다. 특히 iOS와 macOS에서는 인간 대비 25점 이상 뒤처지는 반면, 리눅스에서는 오히려 인간을 앞서는 플랫폼별 편차가 뚜렷하게 나타났다.",
+    "why_it_matters": "현실적인 멀티 플랫폼 장기 워크플로우에서 최신 AI 에이전트의 한계를 명확히 드러내는 첫 번째 종합 벤치마크로, 에이전트 개발 방향 설정에 중요한 기준을 제공한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 5.77912349311153,
+    "published_at": "2026-11-24T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.34813",
+    "section": "papers",
+    "title_en": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+    "title_ko": "코딩 에이전트가 비디오 생성 모델보다 뛰어난 시각적 추론자임을 입증",
+    "url": "https://huggingface.co/papers/2611.34813",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "동일한 입력(첫 프레임 + 자연어 프롬프트)과 평가 조건 하에서, 픽셀을 생성하는 대신 코드를 작성해 답변 영상을 렌더링하는 코딩 에이전트와 비디오 생성 모델의 시각적 추론 능력을 비교했다. VBVR-Pro-Bench(500개 인스턴스) 기준으로 세 가지 클로즈드 모델 에이전트(Codex/gpt-6-astra, Claude Code/Fable 5.1, Gemini CLI/Gemini 3.1 Pro)는 각각 0.923, 0.894, 0.893을 기록해 최강 비디오 모델 대비 0.22 이상 높은 점수를 달성했다. 오픈웨이트 모델 중 최고 성능인 GLM-5(0.572)도 RL 학습 비디오 모델 1개를 제외한 모든 비디오 모델을 앞섰다. 이 연구는 풀이가 프레임과 프롬프트로부터 계산 가능한 과제에서 프로그램 합성이 비디오 생성보다 훨씬 신뢰할 수 있는 시각적 추론 경로임을 보여준다.",
+    "why_it_matters": "시각적 추론의 주류 접근법으로 여겨지던 비디오 생성 모델이 코딩 에이전트보다 열등함을 실증적으로 보여줌으로써, AI 시각 추론 연구 방향에 근본적인 재검토를 촉구한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.276666119016055,
+    "published_at": "2026-11-24T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.35081",
+    "section": "papers",
+    "title_en": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "title_ko": "EponaX: 실제 차량용 세계-행동 모델 훈련 및 배포 레시피",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "EponaX는 자율주행을 위한 세계-행동 모델(World-Action Model)로, 다중 카메라 입력을 압축된 멀티뷰 표현으로 변환하고 장기 주행 역학을 함께 모델링한다. 약 3만 5천 시간의 실제 주행 데이터로 학습되었으며, NAVSIM v1에서 GRPO 적용 후 92.5 PDMS, NAVSIM v2 navtest에서 91.8 EPDMS를 달성했다. 실차 배포 시 10Hz로 약 240km 주행을 유지하며 100km당 평균 3~5회의 안전 관련 개입만 발생했다.",
+    "why_it_matters": "대규모 실주행 데이터로 훈련된 엔드투엔드 자율주행 모델이 실제 도심 환경에서 10Hz 온보드 추론으로 작동 가능함을 입증해, 세계-행동 모델의 실용화 가능성을 구체적으로 제시한다.",
+    "tags": [
+      "에이전트",
+      "인프라"
+    ],
+    "score": 4.931825632724326,
+    "published_at": "2026-11-24T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.34457",
+    "section": "papers",
+    "title_en": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+    "title_ko": "ProxyGenBench: 프록시 기반 영상 생성 벤치마크 소개",
+    "url": "https://huggingface.co/papers/2611.34457",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ProxyGenBench는 3D 블록아웃 등 구조적 프록시를 활용한 영상 생성 모델을 평가하기 위한 벤치마크로, 60개 장면에서 312개의 평가 케이스를 제공한다. 프록시는 장면 레이아웃·모션·카메라 동작을 제어하는 데 도움을 주지만, 세부 묘사가 부족하거나 아티팩트를 포함할 수 있어 모델이 이를 올바르게 보정해야 한다. 실험 결과, 프록시가 시공간 제어를 향상시키는 반면, 프록시 디테일이 높을수록 콘텐츠 완성도가 오히려 떨어질 수 있으며, 구조 충실도가 높다고 해서 텍스트·이미지·오디오 조건의 올바른 바인딩이 보장되지는 않는다는 점이 밝혀졌다.",
+    "why_it_matters": "프록시 기반 영상 생성의 구조 보존·콘텐츠 완성·멀티모달 바인딩이라는 세 가지 상충 요건을 체계적으로 평가할 수 있는 첫 전문 벤치마크로, 영상 생성 모델 연구의 기준점이 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.637586159726386,
+    "published_at": "2026-11-24T19:00:00Z"
+  },
+  {
+    "id": "github_trending-elementalsouls/Claude-BugHunter",
+    "section": "releases",
+    "title_en": "elementalsouls/Claude-BugHunter",
+    "title_ko": "Claude-BugHunter: 버그바운티·레드팀 전용 Claude 스킬 번들",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code에 설치하는 오픈소스 보안 스킬 번들로, 85개 스킬과 16개 슬래시 커맨드, HackerOne 공개 보고서 681건에서 추출한 취약점 패턴을 제공한다. XSS·SQLi·SSRF·IDOR 등 웹앱 취약점 클래스 58종과 M365/Entra, Okta, vCenter 등 엔터프라이즈 플랫폼 공격 체인을 포함한다. 주제를 평문 영어로 입력하면 관련 스킬이 자동 로드되며, Burp Suite MCP 연동과 Claude Code 플러그인 방식 설치를 지원한다.",
+    "why_it_matters": "Claude를 단순 챗봇이 아닌 버그바운티·레드팀 시니어 연구원 수준으로 운용할 수 있게 해주는 실전 검증 스킬 번들이다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7627595899470899,
+    "published_at": "2026-11-29T08:08:36Z"
+  },
+  {
+    "id": "google_blog-gemini-golden-state",
+    "section": "releases",
+    "title_en": "How Gemini is changing the game for Golden State's organization and fans.",
+    "title_ko": "구글 제미나이, 골든스테이트 워리어스와 파트너십으로 팬 경험 혁신",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글 제미나이가 골든스테이트 워리어스, 발키리스, 체이스 센터와 파트너십을 맺었다. 이를 통해 팬 경험 향상과 비즈니스 운영 전반에 AI를 활용한다. 스포츠 조직 운영과 팬 서비스에 생성형 AI가 접목되는 사례다.",
+    "why_it_matters": "엔터프라이즈 AI가 프로스포츠 구단 운영과 팬 서비스에 본격 적용되는 실제 사례로, AI의 산업 확장성을 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.0952397486772486,
+    "published_at": "2026-11-24T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "section": "releases",
+    "title_en": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "title_ko": "GPT-6, 단백질 설계 능력 내재적으로 보유 확인",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "GPT-6 모델이 추론과 코드 실행을 활용해 단백질 구조와 서열을 설계할 수 있는 것으로 나타났다. 실험실 테스트에서 다섯 가지 타겟에 대해 결합(binding) 증거가 발견됐다. 이는 별도의 전문 도구 없이 범용 LLM이 단백질 설계 역량을 갖추고 있음을 보여준다.",
+    "why_it_matters": "범용 LLM이 단백질 설계라는 고도의 과학적 과제를 수행할 수 있음을 실험적으로 입증하며, AI의 생명과학 분야 활용 가능성을 크게 확장한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.07738260582010581,
+    "published_at": "2026-11-24T13:00:00Z"
+  },
+  {
+    "id": "openai_blog-searching-for-distant-planets-with-astra",
+    "section": "releases",
+    "title_en": "Searching for distant planets with Astra",
+    "title_ko": "Astra로 외계행성 탐색하기",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "두 명의 아마추어 천문학자가 OpenAI의 Codex와 Astra를 활용해 NASA의 케플러(Kepler) 및 TESS 우주망원경의 공개 데이터에서 잠재적인 외계행성을 발견했다. 이 사례는 AI 도구가 전문 연구자가 아닌 일반인도 대규모 과학 데이터를 분석할 수 있도록 돕는다는 것을 보여준다.",
+    "why_it_matters": "AI 코딩 도구가 비전문가도 NASA급 과학 데이터를 분석할 수 있게 함으로써, 시민 과학의 가능성을 크게 확장시킨다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.06547784391534395,
+    "published_at": "2026-11-24T11:00:00Z"
+  },
+  {
+    "id": "openai_blog-intentful-dots",
+    "section": "releases",
+    "title_en": "How Intentful uses dots to make more time for growth",
+    "title_ko": "Intentful, OpenAI 닷(dot)으로 비즈니스 성장 시간 확보",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Intentful의 Marina Petrova는 OpenAI의 dot 'Aria'를 활용해 웹사이트 리서치와 제안서 작성을 자동화하고 있다. Aria는 메시지를 선제적으로 감지하고 문제를 해결하는 역할도 수행한다. 이를 통해 반복 업무를 줄이고 비즈니스 성장에 집중할 수 있는 시간을 확보하고 있다.",
+    "why_it_matters": "OpenAI dot이 실제 비즈니스 현장에서 리서치·제안서 작성·이슈 대응을 자동화하는 구체적 사례로, 에이전트 활용의 실용성을 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 1.6534391534817061e-06,
+    "published_at": "2026-11-24T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-ifood",
+    "section": "releases",
+    "title_en": "How iFood scales coding agents across 15,000 repositories",
+    "title_ko": "iFood, 1만 5천 개 저장소에 코딩 에이전트를 대규모 적용한 방법",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "iFood가 15,000개의 코드 저장소 전반에 걸쳐 코딩 에이전트를 확장 적용한 사례를 다룬 OpenAI 블로그 게시물이다. 대규모 엔지니어링 환경에서 AI 에이전트를 실제 운영에 통합하는 방식을 소개한다.",
+    "why_it_matters": "대형 기술 조직이 수만 개의 저장소에 AI 코딩 에이전트를 실용적으로 도입하는 구체적 사례로, 엔터프라이즈 AI 도입의 현실적 접근법을 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 1.6534391534817061e-06,
+    "published_at": "2026-11-24T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-clay-plugins-openai",
+    "section": "releases",
+    "title_en": "Clay helps sales teams win with Codex and ChatGPT",
+    "title_ko": "Clay, Codex와 ChatGPT로 영업팀의 성과를 높이다",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "영업 플랫폼 Clay가 ChatGPT와 Codex를 통합해 사용자들이 딜 리서치를 수행하고 데이터를 고객 접근 전략으로 전환할 수 있도록 지원한다. GPT-4o 모델이 추론 작업을 담당하며, 영업팀의 업무 효율을 높이는 데 활용된다.",
+    "why_it_matters": "OpenAI의 Codex와 ChatGPT가 B2B 영업 워크플로우에 직접 통합되며 AI 기반 세일즈 자동화의 실제 적용 사례를 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 1.6534391534817061e-06,
+    "published_at": "2026-11-24T00:00:00Z"
+  },
+  {
+    "id": "hn-50690685",
+    "section": "community",
+    "title_en": "Why I can't sell you a €1 email inbox",
+    "title_ko": "왜 나는 당신에게 €1짜리 이메일 수신함을 팔 수 없는가",
+    "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제목만으로는 구체적인 내용을 확인할 수 없으나, €1 수준의 저가 이메일 서비스를 제공하기 어려운 현실적인 이유를 다루는 글로 보인다. 인프라 비용, 스팸 처리, 보안 등 이메일 서비스 운영의 구조적 문제를 논하는 내용일 가능성이 높다.",
+    "why_it_matters": "이메일 서비스의 운영 비용 구조와 현실적 한계를 이해하는 데 참고가 될 수 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 10.52713847244289,
+    "published_at": "2026-11-29T18:35:02Z"
+  },
+  {
+    "id": "hn-50691466",
+    "section": "community",
+    "title_en": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "title_ko": "Anthropic, 이론적 암호 해독 분야에서 중대한 돌파구 마련",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 이론적 암호 해독(theoretical cryptanalysis) 분야에서 주요한 돌파구를 이루었다는 소식이 전해졌다. 구체적인 세부 내용은 제공된 정보에 포함되어 있지 않다.",
+    "why_it_matters": "AI 기업이 암호학 분야에서 이론적 돌파구를 달성했다면 보안 및 암호화 기술 전반에 광범위한 영향을 미칠 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.774593846536618,
+    "published_at": "2026-11-29T19:54:02Z"
+  },
+  {
+    "id": "hn-50689816",
+    "section": "community",
+    "title_en": "If you want failover to work well, use it often",
+    "title_ko": "페일오버가 잘 작동하려면 자주 사용해야 한다",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "페일오버 시스템은 자주 테스트하고 실제로 사용해야 신뢰할 수 있다는 내용을 다루는 글이다. 평소에 쓰지 않는 페일오버는 정작 필요할 때 제대로 동작하지 않을 가능성이 높다.",
+    "why_it_matters": "프로덕션 시스템의 고가용성을 위해 페일오버를 평시에도 적극적으로 활용해야 한다는 운영 철학을 상기시켜 준다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.119058090777447,
+    "published_at": "2026-11-29T17:02:54Z"
+  },
+  {
+    "id": "hn-50690625",
+    "section": "community",
+    "title_en": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "title_ko": "미국 연방 소송 4건, 중국으로 유출된 엔비디아 칩·서버 9억 7400만 달러 추적",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "미국 연방 소송 4건이 약 9억 7400만 달러 규모의 엔비디아 칩과 서버가 중국으로 불법 유출된 경로를 추적하고 있다. 대중 수출 규제를 우회한 것으로 의심되는 사안이다.",
+    "why_it_matters": "AI 반도체 수출 통제의 실효성과 엔비디아 고성능 칩의 대중 유출 규모가 사법 절차를 통해 드러나고 있어 미중 AI 패권 경쟁에 직접적인 영향을 미친다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.023696981566578,
+    "published_at": "2026-11-29T18:28:11Z"
+  },
+  {
+    "id": "hn-50693649",
+    "section": "community",
+    "title_en": "Claude and I found a dwarf planet candidate",
+    "title_ko": "클로드와 함께 왜소행성 후보를 발견하다",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "저자가 AI 어시스턴트 클로드(Claude)와 협력하여 왜소행성 후보 천체를 발견했다는 내용이다. 구체적인 방법론이나 수치는 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "LLM이 과학적 발견 과정에 실질적으로 기여할 수 있음을 보여주는 사례로 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.896028645814592,
+    "published_at": "2026-11-29T23:39:37Z"
+  },
+  {
+    "id": "youtube-huYs2GbAZmQ",
+    "section": "video",
+    "title_en": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+    "title_ko": "IT뉴스 - 암호 체계 붕괴 우려, 오픈AI 투자자 예측, Claude Opus 루머, 앤트로픽 논란 등",
+    "url": "https://www.youtube.com/watch?v=huYs2GbAZmQ",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "양자컴퓨터 등의 발전으로 기존 암호 체계가 무너질 수 있다는 경고와 함께, 오픈AI의 천재 투자자가 AI 미래에 대한 예측을 내놓았다. Claude Opus 5.6 루머와 앤트로픽이 타사 연구를 방해한다는 의혹도 화제다. 이 외에도 MAGI-2, 수능 폐지 등 다양한 IT·AI 관련 이슈가 다뤄진다.",
+    "why_it_matters": "AI 기술 발전과 맞물린 보안 위협, 주요 AI 기업들의 동향을 한눈에 파악할 수 있는 종합 뉴스다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7800132275132274,
+    "published_at": "2026-11-29T11:02:31Z"
+  },
+  {
+    "id": "youtube-fKEz84Vu2vk",
+    "section": "video",
+    "title_en": "서울로 가는 택배가 굳이 경기도를 들렸다 오는 이유",
+    "title_ko": "서울 택배가 경기도를 경유하는 이유 – 물류 라우팅 알고리즘 해설",
+    "url": "https://www.youtube.com/shorts/fKEz84Vu2vk",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "서울로 가는 택배가 왜 굳이 경기도를 거쳐 오는지, 그 이면에 있는 물류 라우팅 알고리즘을 다루는 영상이다. 조코딩 채널에서 택배 경로 최적화의 원리를 개발자 관점에서 설명한다.",
+    "why_it_matters": "일상 속 물류 시스템에 숨겨진 알고리즘 원리를 쉽게 이해할 수 있는 콘텐츠로, 실생활 최적화 문제에 관심 있는 개발자에게 유용하다.",
+    "tags": [],
+    "score": 0.7440509259259259,
+    "published_at": "2026-11-29T05:00:01Z"
+  },
+  {
+    "id": "youtube-Y7h47GlJ-OY",
+    "section": "video",
+    "title_en": "AI 안경 쓰면 '연애냥이' 될 수 있을까? 직접 테스트해 봤습니다",
+    "title_ko": "AI 안경으로 연애 게임 공략? Even Realities G2 착용 테스트",
+    "url": "https://www.youtube.com/watch?v=Y7h47GlJ-OY",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "Even Realities의 AI 안경 G2와 R1 반지를 착용하고, 연애 선택지 게임 'Love Choice'를 AI의 판단에만 의존해 플레이하는 실험 영상입니다. 안경 렌즈에 초록 글씨로 AI 조언이 표시되며, 1·2회차에 걸쳐 AI 보강(복기 기능 추가) 후 결과를 비교합니다. 제품은 Even Realities로부터 협찬받았습니다.",
+    "why_it_matters": "웨어러블 AI 안경이 실생활에서 실시간 판단을 얼마나 도울 수 있는지 체험 사례로 보여준다는 점에서 주목할 만하다.",
+    "tags": [
+      "에이전트",
+      "인프라"
+    ],
+    "score": 0.6503538359788359,
+    "published_at": "2026-11-28T13:15:33Z"
+  },
+  {
+    "id": "simon_willison-lennys-podcast",
+    "section": "deepdive",
+    "title_en": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "title_ko": "코딩은 해결됐다—이제 엔지니어는 무엇을 해야 하나? Simon Willison의 팟캐스트 출연",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Simon Willison이 Lenny Rachitsky의 팟캐스트에 두 번째로 출연해 코딩 에이전트의 광범위한 도입이 소프트웨어 엔지니어링을 어떻게 바꿨는지 논의했다. 그는 코드를 직접 타이핑하는 능력은 점차 사라지고 있지만, 무엇을 만들지 판단하고 성능·보안 등 트레이드오프를 이해하는 엔지니어링 역량은 여전히 핵심이라고 강조했다. 또한 프롬프트 인젝션, 재귀적 자기 개선, 에이전트의 한계 등 다양한 주제를 다뤘으며, 현재 자신이 관찰하는 엔지니어 중 50%가 코드의 95%를 AI로 작성하고 있다고 밝혔다.",
+    "why_it_matters": "AI 코딩 에이전트 시대에 엔지니어의 역할이 어떻게 재정의되는지를 현장 개발자 시각에서 구체적으로 짚어준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8569609788359789,
+    "published_at": "2026-11-29T23:58:09Z"
+  }
+]
