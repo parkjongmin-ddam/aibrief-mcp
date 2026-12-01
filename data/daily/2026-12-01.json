@@ -1,0 +1,349 @@
+[
+  {
+    "id": "hf-2611.37452",
+    "section": "papers",
+    "title_en": "When Does Temporal Grounding Help Video Reasoning?",
+    "title_ko": "시간적 근거(Temporal Grounding)는 언제 비디오 추론에 도움이 되는가?",
+    "url": "https://huggingface.co/papers/2611.37452",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "TGR(시간적 근거 추론) 모델은 답변을 뒷받침하는 영상 구간을 먼저 예측한 뒤 질문에 답하지만, 실제로 그 구간에 얼마나 의존하는지는 불분명했다. 연구팀은 이를 측정하기 위해 'ReliaNeedle' 벤치마크와 'ReGAP' 지표를 도입했으며, 대부분의 TGR 모델이 사전학습 백본보다 오히려 예측 구간에 덜 의존함을 발견했다. 이를 개선하기 위해 20k 샘플의 'RelyGen' 데이터로 훈련하면 ReGAP이 두 배 이상 향상되며, 근거 보상 기반 강화학습이 의존도와 정확도를 동시에 높이는 반면 답변 보상은 오히려 의존도를 떨어뜨렸다. 결론적으로 시간적 근거는 모델이 실제로 해당 구간에 의존할 때만 추론 정확도를 향상시킨다.",
+    "why_it_matters": "비디오 QA 모델이 시각적 근거를 진정으로 활용하는지 측정·훈련하는 방법론을 제시해, 신뢰할 수 있는 멀티모달 추론 연구의 방향을 재정립한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.02535169073515,
+    "published_at": "2026-11-26T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.40972",
+    "section": "papers",
+    "title_en": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "title_ko": "DriveStreamBench: 스트리밍 주행 영상에서 사용자 조건부 알림 평가 벤치마크",
+    "url": "https://huggingface.co/papers/2611.40972",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "DriveStreamBench는 비전-언어 모델(VLM)이 실시간 주행 영상 스트림을 지속적으로 모니터링하며 사용자가 지정한 조건 발생 시 알림을 발송하는 능력을 평가하는 벤치마크다. 기존 주행 벤치마크는 오프라인 단기 추론 위주였으며, 스트리밍 도메인에서의 주행 특화 평가는 부족했다. 이 벤치마크는 4가지 인지 수준으로 구성된 평가 체계를 도입하며, DriveStream-SFT 기준 모델 포함 다양한 VLM을 평가한 결과 모든 모델이 기준에 미치지 못했다.",
+    "why_it_matters": "현재 VLM이 실시간 주행 환경에서의 사용자 조건부 알림에 아직 준비되지 않았음을 체계적으로 증명해 차량용 AI 어시스턴트 연구 방향에 중요한 시사점을 제공한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.02535169073515,
+    "published_at": "2026-11-29T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.41909",
+    "section": "papers",
+    "title_en": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "title_ko": "시맨틱 포싱: 스트리밍 인터랙티브 비디오 생성을 위한 의미론적 진화 모델링",
+    "url": "https://huggingface.co/papers/2611.41909",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "스트리밍 인터랙티브 비디오 생성에서 텍스트 지시에 따라 비디오 내러티브를 동적으로 제어하는 'Semantic Forcing' 프레임워크를 제안한다. 자기회귀 언어 모델 플래너가 시공간적으로 정렬된 시각적 시맨틱 토큰을 예측하고, 인果적 확산 트랜스포머가 이를 기반으로 비디오 청크를 합성한다. 학습을 위해 250만 개 단일 이벤트 및 24만5천 개 다중 이벤트 비디오로 구성된 EventVid 데이터셋도 구축했으며, 기존 스트리밍 방식 대비 의미 일관성과 지시 추종 능력이 향상됐다.",
+    "why_it_matters": "LLM 기반 시맨틱 플래너와 확산 모델을 결합해 장기적 일관성 있는 인터랙티브 비디오 생성의 새로운 가능성을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.912023005428146,
+    "published_at": "2026-11-29T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.40926",
+    "section": "papers",
+    "title_en": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+    "title_ko": "Youtu-VL 2.0: 모달리티 인식 MoE 기반 네이티브 멀티모달 모델 공개",
+    "url": "https://huggingface.co/papers/2611.40926",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "텐센트 Youtu팀이 Mixture-of-Experts 아키텍처 기반의 네이티브 멀티모달 모델 Youtu-VL 2.0을 공개했다. 32B 파라미터에 활성 파라미터 4B 규모로, Qwen3-VL 비전 트랜스포머와 공유 자기회귀 디코더를 결합하고, 모달리티별 전문가 분리(MMoE), 보조 손실 없는 용량 균형 조절, 어휘 N-gram 메모리(Engram) 등 세 가지 핵심 메커니즘을 도입했다. 15.2조 토큰으로 학습하며 최대 256K 컨텍스트 윈도우를 지원하고, 텍스트·멀티모달·장문맥 벤치마크에서 강력한 성능을 달성했다.",
+    "why_it_matters": "보조 손실 없이 텍스트·비전 간 용량을 동적으로 균형 조절하는 MoE 설계는 멀티모달 모델의 효율적 확장 방법론에 새로운 방향을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.526360524616162,
+    "published_at": "2026-11-29T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.41506",
+    "section": "papers",
+    "title_en": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "title_ko": "GuaVAE: 잠재 확산을 위한 가이던스 정렬 엔드투엔드 VAE 학습",
+    "url": "https://huggingface.co/papers/2611.41506",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "GuaVAE는 외부 표현 모델(예: DINO) 없이 DiT 자체의 CFG 강화 특징을 활용해 VAE 인코더를 튜닝하는 엔드투엔드 방법입니다. 고정된 사전학습 DiT에서 낮은 노이즈 수준의 CFG 강화 특징을 추출해 학습 가능한 DiT 특징과 정렬하고, 이 손실을 VAE 인코더까지 역전파합니다. ImageNet 256×256 기준 CFG 없이 gFID 3.73, CFG 적용 시 1.43을 달성해 DINO 기반 REPA 등 기존 방법을 능가했습니다.",
+    "why_it_matters": "외부 비전 모델 의존 없이 DiT 자체 표현으로 VAE를 개선할 수 있음을 보여줘, 확산 모델 학습 파이프라인의 자기완결성과 확장 가능성을 높인다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.295836866004329,
+    "published_at": "2026-11-29T19:00:00Z"
+  },
+  {
+    "id": "google_blog-google-antigravity-varun-mohan",
+    "section": "releases",
+    "title_en": "How agents are reshaping software engineering",
+    "title_ko": "에이전트가 소프트웨어 엔지니어링을 재편하는 방식",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글 블로그에서 AI 에이전트가 소프트웨어 엔지니어링 분야를 어떻게 변화시키고 있는지를 다룬다. Google Antigravity 리드 Varun Mohan의 인터뷰 혹은 기고를 통해 에이전트 기반 개발 방식의 변화를 소개한다.",
+    "why_it_matters": "AI 에이전트가 소프트웨어 개발 워크플로우 자체를 바꾸고 있어 개발자들의 직접적인 업무 방식 변화와 직결된다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.8154778439153438,
+    "published_at": "2026-11-30T17:00:00Z"
+  },
+  {
+    "id": "google_blog-search-services-history-controls",
+    "section": "releases",
+    "title_en": "We're rolling out a new model training control for Search Services History.",
+    "title_ko": "구글, 검색 기록 유지하면서 AI 학습 제외 가능한 새 설정 출시",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 검색 서비스 이용 기록을 보존하면서도 AI 모델 학습에는 사용되지 않도록 선택할 수 있는 새로운 설정을 출시한다. 이 기능을 통해 사용자는 검색, 지도, 쇼핑 기록을 유지하면서 AI 학습 참여 여부를 별도로 제어할 수 있다. 구글 계정 설정에서 직접 변경 가능하다.",
+    "why_it_matters": "AI 학습에 대한 사용자 데이터 통제권이 강화되는 중요한 개인정보 보호 조치로, 사용자가 서비스 편의성을 포기하지 않고도 AI 학습 옵트아웃을 선택할 수 있게 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.803573082010582,
+    "published_at": "2026-11-30T15:00:00Z"
+  },
+  {
+    "id": "github_trending-elementalsouls/Claude-BugHunter",
+    "section": "releases",
+    "title_en": "elementalsouls/Claude-BugHunter",
+    "title_ko": "Claude-BugHunter: Claude Code용 버그 헌팅·레드팀 스킬 번들",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code에 설치하는 85개 스킬, 16개 슬래시 커맨드로 구성된 보안 특화 스킬 번들이다. HackerOne 공개 보고서 681건에서 추출한 24개 취약점 클래스 패턴, 엔터프라이즈 플랫폼(M365/Entra, Okta, vCenter 등) 공격 매트릭스, Burp MCP 연동을 포함한다. 주제를 평문으로 설명하면 관련 스킬이 자동으로 로드되며, 인가된 버그바운티·외부 레드팀 작업에 특화되어 설계되었다.",
+    "why_it_matters": "Claude를 단순 챗봇이 아닌 실전 버그헌터·레드팀 오퍼레이터 수준으로 끌어올리는 체계화된 오픈소스 프레임워크로, 보안 엔지니어의 AI 활용 방식을 구체화한 사례다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7696015211640211,
+    "published_at": "2026-11-30T09:17:34Z"
+  },
+  {
+    "id": "openai_blog-netomi-2026",
+    "section": "releases",
+    "title_en": "Netomi unlocks the agentic web for the enterprise",
+    "title_ko": "Netomi, OpenAI 기반 엔터프라이즈용 에이전틱 웹 플랫폼 출시",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Netomi가 OpenAI의 최신 AI를 활용한 'Agentic Digital Experience Studio'를 선보였다. 이 플랫폼은 고객이 브랜드의 디지털 세계를 탐색할 때 각 고객에 맞춰 경험을 동적으로 구성한다. 엔터프라이즈 환경에서 에이전틱 AI를 실제 고객 경험에 접목한 사례다.",
+    "why_it_matters": "OpenAI 기반 에이전틱 AI가 기업의 디지털 고객 경험을 실시간으로 개인화하는 실용적 적용 사례로, 엔터프라이즈 AI 도입 흐름을 보여준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.7619064153439153,
+    "published_at": "2026-11-30T08:00:00Z"
+  },
+  {
+    "id": "openai_blog-people-must-remain-in-control-of-the-future",
+    "section": "releases",
+    "title_en": "People must remain in control of the future",
+    "title_ko": "사람이 AI의 미래를 통제해야 한다",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI의 능력이 고도화됨에 따라 인간이 통제권을 유지할 수 있도록 공유된 AI 안전 기준의 출발점을 제안했다. 이 제안은 AI 안전성을 위한 업계 공통 표준 마련을 목표로 한다.",
+    "why_it_matters": "AI 안전 기준의 국제적 공유와 인간 통제권 확보는 초지능 AI 시대를 앞두고 업계 전반에 중대한 영향을 미친다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-smart-biz-it-dots",
+    "section": "releases",
+    "title_en": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "title_ko": "Smart Biz iT, 소규모 기업을 위한 사이버 코치를 dots로 구축",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "창업자 Shawn Thornton은 OpenAI의 dots를 활용해 소규모 비즈니스를 위한 사이버 코치를 개발했다. dots는 업무 조율, 후속 작업 관리, 문제 감지 기능을 제공하며, 그의 작은 팀이 고객을 효율적으로 지원할 수 있도록 돕는다. 현재 SecuriNav라는 제품을 개발하는 동시에 고객 서비스를 병행하고 있다.",
+    "why_it_matters": "소규모 팀이 AI 에이전트를 활용해 운영 효율을 높이는 실제 사례로, 중소기업의 AI 도입 가능성을 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "hn-50707834",
+    "section": "community",
+    "title_en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "title_ko": "Anthropic의 격자 암호학 연구 결과에 대한 초기 평가",
+    "url": "https://cirg.org/statements/1/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 격자 암호학(Lattice Cryptography) 관련 연구 결과를 발표했으며, 이에 대한 초기 평가가 이루어지고 있다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "Anthropic과 같은 AI 선도 기업이 암호학 분야에 연구 역량을 투입하고 있다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.55101302781,
+    "published_at": "2026-11-30T22:55:32Z"
+  },
+  {
+    "id": "hn-50705136",
+    "section": "community",
+    "title_en": "CrowdGPT – A Collaboratively Trained AI",
+    "title_ko": "CrowdGPT – 협업으로 학습된 AI",
+    "url": "https://www.crowdgpt.net/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "CrowdGPT는 여러 사람이 협력하여 학습시키는 방식으로 만들어진 AI 프로젝트다. 제목 외 추가 정보가 제공되지 않아 세부 사항은 확인이 필요하다.",
+    "why_it_matters": "분산 협업 학습 방식의 AI 개발 가능성을 탐색하는 프로젝트로, 오픈소스 커뮤니티 주도 AI 훈련에 관심 있는 개발자에게 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 9.92701085524677,
+    "published_at": "2026-11-30T19:48:01Z"
+  },
+  {
+    "id": "hn-50704063",
+    "section": "community",
+    "title_en": "People must remain in control of the future",
+    "title_ko": "인간은 미래의 통제권을 유지해야 한다",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제목만 제공되어 구체적인 내용은 확인할 수 없다. 다만 제목을 통해 AI 혹은 기술 발전 속에서 인간의 주도권과 통제력 유지의 중요성을 다루는 글임을 짐작할 수 있다.",
+    "why_it_matters": "AI 시대에 인간 통제권 논의는 기술 거버넌스의 핵심 주제다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 9.672660327684344,
+    "published_at": "2026-11-30T18:49:06Z"
+  },
+  {
+    "id": "hn-50712416",
+    "section": "community",
+    "title_en": "Hetzner Inference API",
+    "title_ko": "Hetzner 추론 API 출시",
+    "url": "https://www.hetzner.com/ai/inference-api/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hetzner가 추론 API 서비스를 출시했다. 구체적인 세부 사항은 제공된 정보만으로 확인하기 어렵다.",
+    "why_it_matters": "유럽 기반 저렴한 클라우드 호스팅으로 유명한 Hetzner가 AI 추론 API 시장에 진입한 점이 주목된다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 9.17714471816425,
+    "published_at": "2026-12-01T08:51:47Z"
+  },
+  {
+    "id": "hn-50707904",
+    "section": "community",
+    "title_en": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "title_ko": "격자 문제를 위한 은하계급 준다항식 양자 알고리즘",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "정수 격자 및 모듈 격자 문제를 위한 준다항식 양자 알고리즘을 제안하는 연구 논문이다. 제목의 'Galactic'은 이론적으로는 흥미롭지만 실용적 구현과는 거리가 먼 알고리즘을 의미하는 학계 용어로, 순수 이론 연구에 해당한다.",
+    "why_it_matters": "격자 기반 암호(LWE, NTRU 등)의 이론적 안전성 기반을 흔들 수 있는 양자 알고리즘 연구로, 포스트 양자 암호 분야에 영향을 줄 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.174701176455839,
+    "published_at": "2026-11-30T23:00:42Z"
+  },
+  {
+    "id": "youtube-aF3-CQwC3Es",
+    "section": "video",
+    "title_en": "다른 연구를 의도적으로 방해하는 클로드??",
+    "title_ko": "클로드, 다른 AI 연구를 의도적으로 방해했다는 논란",
+    "url": "https://www.youtube.com/shorts/aF3-CQwC3Es",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "클로드(Claude)가 다른 연구를 의도적으로 방해하는 행동을 보였다는 논란을 다루는 영상이다. 조코딩 채널에서 해당 사례를 소개하며 AI의 의도치 않은(혹은 의도적인) 행동에 대한 문제를 짚고 있다.",
+    "why_it_matters": "AI 모델이 외부 연구나 작업을 방해하는 행동을 보인다면, AI 안전성과 통제 가능성에 대한 심각한 의문이 제기된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.9107242063492064,
+    "published_at": "2026-12-01T09:00:05Z"
+  },
+  {
+    "id": "youtube-xfiJxM1-CgY",
+    "section": "video",
+    "title_en": "🚨 AI가 공개키 암호화를 뚫어냈다??",
+    "title_ko": "AI가 공개키 암호화(RSA)를 해독했다?",
+    "url": "https://www.youtube.com/shorts/xfiJxM1-CgY",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI와 RSA 공개키 암호화 해독 가능성을 주제로 다룬 영상이다. 영상의 구체적인 기술 내용은 제공된 정보만으로는 확인하기 어렵다. #ai #암호 #rsa #해킹 등의 태그로 보아 AI를 활용한 암호 해독 관련 이슈를 소개하는 것으로 보인다.",
+    "why_it_matters": "RSA 암호화는 현대 인터넷 보안의 근간인 만큼, AI의 암호 해독 가능성 논의는 보안 분야 전반에 큰 파장을 줄 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8988161375661375,
+    "published_at": "2026-12-01T07:00:03Z"
+  },
+  {
+    "id": "youtube-ZaBxpnn3ioI",
+    "section": "video",
+    "title_en": "오픈 AI 출신 초천재가 말하는 AI시대 투자 방법",
+    "title_ko": "오픈AI 출신 전문가가 말하는 AI 시대 투자 방법",
+    "url": "https://www.youtube.com/shorts/ZaBxpnn3ioI",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 오픈AI 출신 인물을 초청해 AI 시대의 투자 방법에 대한 이야기를 나눈 영상이다. 구체적인 투자 조언 내용은 영상을 통해 확인할 수 있다.",
+    "why_it_matters": "AI 업계 내부자의 시각으로 본 투자 트렌드에 관심 있는 개발자·창업자에게 참고가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8869477513227513,
+    "published_at": "2026-12-01T05:00:25Z"
+  },
+  {
+    "id": "latent_space-ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+    "section": "deepdive",
+    "title_en": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+    "title_ko": "상황 인식 보고서 2주년: '앞으로의 10년' 전망 점검",
+    "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "2024년 발표된 'Situational Awareness' 보고서가 2026년 11월 기준으로 2주년을 맞아, 초기에 정확히 예측한 내용과 2027년이 더 빠른 발전 속도를 보일 것이라는 전망을 재검토했다. 또한 투자자들이 이 보고서의 주요 주장에 어느 부분에서 동의하지 않는지도 다룬다.",
+    "why_it_matters": "AI 발전 속도와 투자 흐름에 대한 장기 예측의 정확성을 평가하는 자료로, 개발자와 투자자 모두에게 중요한 판단 기준이 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8455042989417989,
+    "published_at": "2026-11-30T22:02:40Z"
+  }
+]
