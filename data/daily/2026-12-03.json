@@ -1,0 +1,371 @@
+[
+  {
+    "id": "hf-2612.02442",
+    "section": "papers",
+    "title_en": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "title_ko": "Freehand: 에이전트 하네스에도 찾아온 '쓴 교훈'",
+    "url": "https://huggingface.co/papers/2612.02442",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Microsoft가 공개한 Freehand는 AI 에이전트 하네스(실행 프레임워크)를 최소화하는 새로운 접근법이다. 기존 하네스들은 프롬프트·툴·메모리 등을 사전에 고정해 강력한 모델의 잠재력을 오히려 제한한다는 문제를 지적하며, Freehand는 모델에게 셸·메모리·미터만 제공하고 나머지 결정은 모델에 위임한다. 5개 도메인·3개 프론티어 모델 패밀리 테스트에서 Codex, Claude Code, Gemini CLI 등 퍼스트파티 하네스를 평균 5.1점 앞서며 비용은 49% 절감, 속도는 가장 빠른 결과를 보였다.",
+    "why_it_matters": "프론티어 모델일수록 '덜 개입하는' 하네스가 더 뛰어난 성능을 낸다는 실증 결과로, 에이전트 설계 패러다임 자체를 재고하게 만든다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.941642422609304,
+    "published_at": "2026-11-30T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.02431",
+    "section": "papers",
+    "title_en": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "title_ko": "EvalOpt: 인간 피드백으로 개방형 작업 평가자를 진화시키는 프레임워크",
+    "url": "https://huggingface.co/papers/2612.02431",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "EvalOpt는 개방형 출력물 평가를 위해 인간 피드백을 활용하여 평가자를 자동으로 진화시키는 프레임워크다. 기존 프록시 지표나 모델 기반 평가자가 인간 선호도와 일치하지 않는 문제를 해결하기 위해, 불일치 기반 선호도 마이닝과 깊이 우선 평가자 진화를 결합했다. 19개 도메인에서 보류 데이터 기준 69.6%의 정확도를 달성하며, 최강 베이스라인 대비 5.5%p 향상된 성능을 보였다. 독립적인 블라인드 평가에서도 EvalOpt 기반 출력물이 약 60% 수준의 선호율로 우세했다.",
+    "why_it_matters": "LLM 출력의 품질 평가를 자동화·최적화하는 평가자 진화 방법론으로, RAG·에이전트 시스템의 평가 신뢰성을 높이는 데 직접 활용 가능하다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.143134726391533,
+    "published_at": "2026-11-30T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.02356",
+    "section": "papers",
+    "title_en": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "title_ko": "Sage-Med-Harness: 공진화 컴포넌트 생태계로 의료 에이전트 확장",
+    "url": "https://huggingface.co/papers/2612.02356",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Sage-Med-Harness는 1만 개 이상의 의료 컴포넌트를 표준화한 오픈 프레임워크로, 작업별로 에이전트를 자동 조립하고 독립 평가자가 검증한 구성을 재사용 가능한 생태계에 환류한다. 암 타깃 우선순위화, 임상시험 분석, 바이러스 유전체학 등 5개 사례 연구에 적용되었으며, ViroBench의 5개 바이러스 분류 등급 모두에서 74개 뉴클레오타이드 파운데이션 모델 최고치(76.0%)를 상회하는 85.8% Macro-F1을 달성했다. PD-L1 전체 슬라이드 병리 채점에서도 병리학자 점수 대비 0.930의 급내상관계수를 기록했다.",
+    "why_it_matters": "의료 AI 에이전트의 수동 구성 한계를 극복하는 오픈소스 자동화 프레임워크로, 다양한 임상·연구 태스크에 범용 의료 AI를 확장하는 기반이 될 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 5.060443010546419,
+    "published_at": "2026-11-30T19:00:00Z"
+  },
+  {
+    "id": "hf-2611.39488",
+    "section": "papers",
+    "title_en": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "title_ko": "DOMINO: 물리적 인과관계를 고려한 그래프 기반 멀티턴 이미지 편집 에이전트",
+    "url": "https://huggingface.co/papers/2611.39488",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "DOMINO는 멀티턴 이미지 편집 시 물리적 인과관계를 추론하는 훈련 불필요(training-free) 그래프 기반 에이전트입니다. 1단계에서 장면 그래프를 구축해 물리적 결과를 예측하고 편집 계획을 수립하며, 2단계에서 Consequence-to-Region Attention(CRA)으로 공간적 편집 가이던스를 제공합니다. 아울러 151개의 실제 편집 시퀀스로 구성된 DOMINO-Bench 벤치마크를 통해 물리적 연속성과 상태 일관성을 평가합니다.",
+    "why_it_matters": "이미지 편집 AI가 편집 순서에 따른 물리적 결과를 추론하고 일관성을 유지할 수 있게 함으로써, 현실적인 멀티턴 편집의 신뢰성을 크게 높일 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.044522437723423,
+    "published_at": "2026-11-28T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.01681",
+    "section": "papers",
+    "title_en": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+    "title_ko": "Self-Context: 장기 에이전트를 위한 그래프 기반 컨텍스트 자기 관리 프레임워크",
+    "url": "https://huggingface.co/papers/2612.01681",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Self-Context는 LLM 에이전트가 스스로 컨텍스트를 관리할 수 있도록 하는 그래프 기반 플러그앤플레이 프레임워크다. 탐색 시도와 결과를 편집 가능한 작업 그래프에 기록하는 '그래프 관리'와, 대화 이력을 요약 노트로 압축·복원하는 '히스토리 관리' 두 가지 컴포넌트로 구성된다. 세 가지 에이전트 태스크 실험에서 태스크 성능과 상호작용 효율성 모두 향상된 결과를 보였다.",
+    "why_it_matters": "컨텍스트 오염과 비가역적 압축 문제를 해결해 장기 실행 에이전트의 신뢰성과 효율성을 높이는 실용적 접근법이다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 3.833213344056216,
+    "published_at": "2026-11-30T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-bringing-dots-to-more-people-in-chatgpt",
+    "section": "releases",
+    "title_en": "Bringing dots to more people in ChatGPT",
+    "title_ko": "ChatGPT에서 더 많은 사용자에게 'Dots' 기능 제공",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 ChatGPT Plus 사용자를 대상으로 전 세계에 Dots 기능을 확대 제공한다. Dots는 일상적인 작업을 선제적으로 처리하고, 다양한 앱과 연동되며, 가정과 직장 모두에서 활용 가능한 프로액티브 어시스턴트다.",
+    "why_it_matters": "ChatGPT가 단순 대화를 넘어 앱 연동과 자율적 작업 처리가 가능한 에이전트로 진화하고 있음을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-12-02T00:00:00Z"
+  },
+  {
+    "id": "github_trending-elementalsouls/Claude-BugHunter",
+    "section": "releases",
+    "title_en": "elementalsouls/Claude-BugHunter",
+    "title_ko": "Claude-BugHunter: Claude Code용 버그 헌팅·레드팀 스킬 번들",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code 스킬 시스템에 설치하는 오픈소스 보안 번들로, 85개 스킬·16개 슬래시 커맨드·681개 HackerOne 공개 보고서 패턴을 포함한다. 웹앱 취약점 클래스(XSS, SQLi, SSRF 등)부터 M365/Entra·Okta·vCenter 등 엔터프라이즈 플랫폼 공격 체인까지 외부 공격 표면 전반을 커버한다. Claude Code 플러그인으로 한 줄 설치가 가능하며, 테스트 대상을 평문 영어로 설명하면 관련 스킬이 자동으로 로드된다. 인가된 버그 바운티·펜테스트·레드팀 용도로만 사용하도록 범위를 명시적으로 제한하고 있다.",
+    "why_it_matters": "Claude를 단순 챗봇이 아닌 시니어 버그 헌터·레드팀 오퍼레이터처럼 동작시키는 구조화된 스킬 번들로, 실제 공개 취약점 보고서 기반의 패턴을 AI 에이전트에 체계적으로 주입한다는 점에서 보안 실무자의 AI 활용 방식을 바꿀 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.6719345238095238,
+    "published_at": "2026-12-01T16:53:05Z"
+  },
+  {
+    "id": "openai_blog-openai-aws-reinvent-2026",
+    "section": "releases",
+    "title_en": "OpenAI and AWS expand partnership at re:Invent",
+    "title_ko": "OpenAI와 AWS, re:Invent에서 파트너십 확대 발표",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI와 AWS가 파트너십을 확대하여 기업들의 사이버 보안 강화와 AI 프로덕션 도입을 지원한다. 이번 협력은 re:Invent 행사에서 공식 발표되었으며, 엔터프라이즈 환경에서의 AI 활용을 촉진하는 데 초점을 맞추고 있다.",
+    "why_it_matters": "두 거대 AI·클라우드 기업의 협력 심화는 엔터프라이즈 AI 도입 및 보안 분야에 직접적인 영향을 미칠 수 있다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 0.6696445105820106,
+    "published_at": "2026-12-01T16:30:00Z"
+  },
+  {
+    "id": "google_blog-google-antigravity-varun-mohan",
+    "section": "releases",
+    "title_en": "How agents are reshaping software engineering",
+    "title_ko": "에이전트가 소프트웨어 엔지니어링을 어떻게 재편하고 있는가",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google의 Antigravity 리드 Varun Mohan이 AI 에이전트가 소프트웨어 엔지니어링 분야를 어떻게 변화시키고 있는지에 대해 이야기한다. 에이전트 기반 접근 방식이 개발자의 작업 방식과 소프트웨어 개발 프로세스 전반에 걸쳐 새로운 패러다임을 만들어가고 있다.",
+    "why_it_matters": "Google 내부 AI 에이전트 프로젝트 리더의 시각으로 소프트웨어 개발의 미래 방향성을 엿볼 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.5297635582010582,
+    "published_at": "2026-11-30T17:00:00Z"
+  },
+  {
+    "id": "google_blog-search-services-history-controls",
+    "section": "releases",
+    "title_en": "We're rolling out a new model training control for Search Services History.",
+    "title_ko": "구글, 검색 서비스 기록을 AI 학습에서 제외할 수 있는 새 설정 출시",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 사용자 데이터 관리를 위한 새로운 설정을 도입했다. 이 기능을 통해 사용자는 검색, 지도, 쇼핑 기록을 유지하면서도 해당 데이터가 AI 모델 학습에 사용되지 않도록 선택적으로 거부할 수 있다.",
+    "why_it_matters": "AI 학습 데이터 동의 여부를 사용자가 직접 제어할 수 있게 되어, 개인정보 보호와 AI 개발 사이의 균형에 중요한 선례가 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.5178587962962964,
+    "published_at": "2026-11-30T15:00:00Z"
+  },
+  {
+    "id": "openai_blog-netomi-2026",
+    "section": "releases",
+    "title_en": "Netomi unlocks the agentic web for the enterprise",
+    "title_ko": "Netomi, 엔터프라이즈를 위한 에이전틱 웹 환경 공개",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Netomi는 OpenAI의 프론티어 AI를 활용한 '에이전틱 디지털 경험 스튜디오'를 출시했다. 이 솔루션은 각 고객의 탐색 방식에 맞춰 브랜드의 디지털 환경을 동적으로 구성한다. 기업이 고객 경험을 개인화된 에이전틱 방식으로 제공할 수 있도록 지원한다.",
+    "why_it_matters": "OpenAI 기반의 에이전트 기술이 엔터프라이즈 고객 경험 플랫폼에 본격 접목되는 사례로, B2B AI 에이전트 시장 확산을 보여준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.47619212962962965,
+    "published_at": "2026-11-30T08:00:00Z"
+  },
+  {
+    "id": "openai_blog-people-must-remain-in-control-of-the-future",
+    "section": "releases",
+    "title_en": "People must remain in control of the future",
+    "title_ko": "인류가 AI의 미래를 통제해야 한다",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI의 능력이 향상됨에 따라 사람들이 통제권을 유지할 수 있도록 공동 AI 안전 기준의 출발점을 제안했다. 이 제안은 AI 안전성을 위한 공유 표준 마련을 목표로 한다.",
+    "why_it_matters": "AI가 더욱 강력해지는 시대에 국제적 안전 기준 논의의 방향을 제시할 수 있는 중요한 제안이다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.4285730820105821,
+    "published_at": "2026-11-30T00:00:00Z"
+  },
+  {
+    "id": "hn-50726701",
+    "section": "community",
+    "title_en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+    "title_ko": "CellGemma – 새로운 암 치료법 발견을 가속화하는 AI 모델",
+    "url": "https://deepmind.google/models/gemma/cellgemma/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "CellGemma는 새로운 암 치료법 발견을 돕기 위해 개발된 AI 모델이다. 제목 외 구체적인 세부 정보는 제공되지 않았다.",
+    "why_it_matters": "AI를 활용한 암 치료 연구 가속화 가능성에 주목할 필요가 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.610975153852282,
+    "published_at": "2026-12-02T08:41:23Z"
+  },
+  {
+    "id": "hn-50732864",
+    "section": "community",
+    "title_en": "The end of freelance web development",
+    "title_ko": "프리랜서 웹 개발의 종말",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "프리랜서 웹 개발 분야의 변화나 쇠퇴를 다루는 글로 보인다. 상세한 내용은 제공된 정보만으로는 파악하기 어렵다.",
+    "why_it_matters": "AI 도구의 확산이 프리랜서 개발자 시장에 미치는 영향을 논의하는 맥락으로 주목받고 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.273361969665338,
+    "published_at": "2026-12-02T18:00:41Z"
+  },
+  {
+    "id": "hn-50732593",
+    "section": "community",
+    "title_en": "Fortnite is now available on Linux through Proton",
+    "title_ko": "포트나이트, Proton을 통해 Linux에서 플레이 가능해져",
+    "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "인기 배틀로얄 게임 포트나이트가 Proton을 통해 Linux에서 공식적으로 플레이할 수 있게 되었다. Proton은 Valve가 개발한 호환성 레이어로, Windows 전용 게임을 Linux에서 실행할 수 있도록 지원한다.",
+    "why_it_matters": "Linux 게이밍 생태계 확장의 중요한 이정표로, 안티치트 문제로 오랫동안 Linux를 지원하지 않았던 대형 타이틀이 드디어 Linux 사용자에게 개방된 사례다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 7.090367162257491,
+    "published_at": "2026-12-02T17:42:25Z"
+  },
+  {
+    "id": "hn-50732125",
+    "section": "community",
+    "title_en": "Gemini 4 Live and Gemini 4 Live Translate",
+    "title_ko": "Gemini 4 Live 및 Gemini 4 Live Translate 공개",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "구글이 Gemini 4 Live와 Gemini 4 Live Translate를 발표했다. 상세한 설명은 제공되지 않았으나, 실시간(Live) 기능과 번역(Translate) 기능을 포함한 Gemini 4 관련 업데이트로 보인다.",
+    "why_it_matters": "구글 Gemini의 실시간 처리 및 번역 기능 확장은 LLM 기반 멀티모달 서비스 경쟁에 직접적인 영향을 줄 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 6.938395249077148,
+    "published_at": "2026-12-02T17:13:01Z"
+  },
+  {
+    "id": "hn-50731215",
+    "section": "community",
+    "title_en": "Finding faster quantum algorithms with agents and formal verification",
+    "title_ko": "에이전트와 형식 검증으로 더 빠른 양자 알고리즘 발견",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "에이전트와 형식 검증 기법을 활용해 더 빠른 양자 알고리즘을 탐색하는 연구다. 제목만으로는 세부 내용을 확인할 수 없어 보수적으로 요약한다.",
+    "why_it_matters": "AI 에이전트가 양자 컴퓨팅 알고리즘 발견에 활용될 수 있음을 시사한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 6.472129420757193,
+    "published_at": "2026-12-02T16:20:23Z"
+  },
+  {
+    "id": "youtube-kww1-YtjwBY",
+    "section": "video",
+    "title_en": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ",
+    "title_ko": "인간 성대 구조를 그대로 구현한 오픈소스 보컬 신디사이저",
+    "url": "https://www.youtube.com/shorts/kww1-YtjwBY",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "인간의 성대 구조를 모방한 오픈소스 보컬 신디사이저 프로젝트가 공개되었다. 해당 저장소는 GitHub의 'chimera-vocal-synth'에서 확인할 수 있다.",
+    "why_it_matters": "인간 발성 메커니즘을 오픈소스로 구현해 음성 합성 연구와 활용의 문턱을 낮출 수 있다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.7738244047619047,
+    "published_at": "2026-12-02T10:00:08Z"
+  },
+  {
+    "id": "youtube-0BGtaIfgQxg",
+    "section": "video",
+    "title_en": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
+    "title_ko": "CogVideoX를 넘어선 오픈소스 최강 영상 생성 모델 등장 (Magi2)",
+    "url": "https://www.youtube.com/shorts/0BGtaIfgQxg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "유튜버 조코딩이 Sora, CogVideoX 등 기존 영상 생성 모델을 능가한다고 평가받는 오픈소스 영상 모델 Magi2를 소개하는 영상이다. 해시태그 기준으로 Magi2가 주요 주제로 다뤄지며, 오픈소스 진영의 영상 생성 기술 발전을 다룬다.",
+    "why_it_matters": "상용 영상 AI를 넘보는 오픈소스 모델의 등장은 개발자들이 무료로 고품질 영상 생성을 활용할 수 있는 가능성을 열어준다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.7679150132275132,
+    "published_at": "2026-12-02T09:00:34Z"
+  },
+  {
+    "id": "youtube-KSnCwFe1MYw",
+    "section": "video",
+    "title_en": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ",
+    "title_ko": "클로드(Claude)로 데스크탑 앱 만들기",
+    "url": "https://www.youtube.com/shorts/KSnCwFe1MYw",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "유튜버 조코딩이 Anthropic의 AI 클로드를 활용해 데스크탑 앱을 개발하는 과정을 소개하는 영상이다. 바이브 코딩 방식으로 AI를 활용한 1인 개발 가능성을 보여주는 내용으로 보인다.",
+    "why_it_matters": "코딩 비전문가도 AI를 활용해 데스크탑 앱까지 직접 개발할 수 있는 시대가 열리고 있음을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7500396825396826,
+    "published_at": "2026-12-02T06:00:23Z"
+  },
+  {
+    "id": "latent_space-ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+    "section": "deepdive",
+    "title_en": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+    "title_ko": "Amazon Ergo 1.1T-A55B: 미국산 오픈웨이트 모델 최강자 등장?",
+    "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "2026년 12월 1일, Amazon이 오픈웨이트 모델 Ergo 1.1T-A55B를 공개했다. 이 모델은 현재 미국 오픈웨이트 리더보드 상위권을 차지하며 'Thinky'로 불리는 추론 특화 모델들을 능가하는 성능을 보인 것으로 알려졌다. Amazon이 오픈 프론티어 랩으로서의 면모를 드러내는 행보로 주목받고 있다.",
+    "why_it_matters": "Amazon이 오픈웨이트 LLM 경쟁에 본격 참전하며 미국 내 오픈소스 AI 판도를 뒤흔들 가능성이 있다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7145701058201058,
+    "published_at": "2026-12-02T00:02:51Z"
+  }
+]
