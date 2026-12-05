@@ -1,0 +1,364 @@
+[
+  {
+    "id": "hf-2612.06322",
+    "section": "papers",
+    "title_en": "Agentic Geometric Perception",
+    "title_ko": "에이전틱 기하 인식: AI 에이전트로 3D 구조·움직임 복원",
+    "url": "https://huggingface.co/papers/2612.06322",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "AI 에이전트가 이미지·영상에서 3D 구조와 움직임을 복원하는 기하 인식(Geometric Perception) 문제에 적용됐다. 기존 방식은 고정된 추론 절차를 따르는 반면, 이 연구는 에이전트가 테스트 시점에 추론 절차 자체를 탐색·조합하도록 한다. 별도 학습 없이 코딩 에이전트가 각 샘플에 맞는 프로그램을 작성·실행하며, 카메라·객체 포즈 추정, 포인트 트래킹, 뷰 합성 등 12개 태스크 16개 벤치마크 중 15개에서 기존 최강 방법을 능가했고 정확도는 최대 5.8배 향상됐다.",
+    "why_it_matters": "고정 파이프라인 없이 에이전트가 추론 절차를 동적으로 구성해 기하 인식 전반에서 압도적 성능을 달성한 것은, 에이전트 기반 접근법이 컴퓨터 비전 핵심 문제를 재정의할 수 있음을 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 5.290459441148391,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.05524",
+    "section": "papers",
+    "title_en": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "title_ko": "AnyFlow 2.0: 분포 궤적 회귀를 활용한 대규모 비디오 확산 모델 증류",
+    "url": "https://huggingface.co/papers/2612.05524",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "AnyFlow 2.0은 단일 단계 확산 모델 증류 프레임워크로, 궤적 감독과 분포 감독을 동일한 중간 상태에 동시에 적용하는 분포 궤적 회귀(DTR) 기법을 도입했다. 기존 공동 증류 방식의 다양성 손실 문제를 해결하기 위해 대형 전이 구간 내 학생 출력 궤적을 연속적으로 매개변수화하고, 가짜 점수 추정의 분포 혼합 문제를 완화하는 매개변수화된 가짜 점수를 추가로 도입했다. 텍스트-이미지, 텍스트-비디오, 옴니모달 확산 모델(5.6B~33B 파라미터)에서 데이터 없는 증류 기준 최고 성능을 달성했으며, 자기회귀 비디오 확산 사후 학습에서도 우수한 궤적 초기화 성능을 보였다.",
+    "why_it_matters": "5.6B~33B 규모의 대형 멀티모달 확산 모델을 고품질·고다양성으로 소수 스텝에 증류할 수 있어 영상 생성 모델의 실용적 배포 가능성을 크게 높인다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.7841896339182615,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.05163",
+    "section": "papers",
+    "title_en": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "title_ko": "시각적 질문에서 실행까지: 증거 기반 에이전트 사후 훈련으로 구현 에이전트 학습",
+    "url": "https://huggingface.co/papers/2612.05163",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "EviPilot은 시각적 추론과 환경 상호작용을 연결하는 통합 코드 기반 하네스로 훈련된 VLM(비전-언어 모델)이다. 지속적인 Python 작업 공간을 통해 모델이 도구를 조합하고 중간 결과를 재사용할 수 있으며, 콜드스타트 지도 미세조정과 검증 가능한 보상 기반 강화학습을 결합해 훈련한다. 훈련 중 모델은 코드를 실행하고 피드백을 검토해 추론을 반복적으로 개선하며, VIGIL과 EmbodiedBench에서 시뮬레이터 롤아웃 없이도 성능 향상을 달성했다.",
+    "why_it_matters": "시각적 질문 응답 훈련만으로 실제 구현 에이전트의 증거 활용 능력을 학습할 수 있음을 보여줘, 고비용 시뮬레이터 없이도 에이전트 성능을 높이는 실용적 경로를 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.663561646129646,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.06137",
+    "section": "papers",
+    "title_en": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "title_ko": "PrismGuard: 도구 사용 에이전트를 위한 상태 기반 런타임 보호 프레임워크",
+    "url": "https://huggingface.co/papers/2612.06137",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "PrismGuard는 단일 판정(verdict) 방식 대신 구조화된 위험 신호(risk signal)를 기반으로 에이전트의 멀티스텝 워크플로를 실시간 보호하는 프레임워크다. 상태 추적기(State Tracker)가 작업 의도와 실행 환경을 별도 필드로 관리하고, Signal Guard가 단일 포워드 패스로 안전성 질문에 병렬 스코어링을 수행한다. 4개 오프라인 액션 안전 벤치마크에서 최대 91.02% F1을 달성했으며, 기존 대비 오탐률(FPR)을 최대 22.95%p 절감했다. AgentDojo 환경에서 Qwen3.6 공격 성공률을 36.58%에서 8.26%로 낮추면서 평균 138.7ms의 빠른 응답 속도를 유지했다.",
+    "why_it_matters": "멀티스텝 에이전트의 보안 모니터링에서 속도·정확도·유연성을 동시에 확보한 실용적 접근법으로, 프롬프트 인젝션 및 프라이버시 침해 방어에 직접 적용 가능하다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.465735902799727,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.06310",
+    "section": "papers",
+    "title_en": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "title_ko": "DnA: 소스-타겟 비대칭성을 활용한 효율적인 비디오 편집 가속 프레임워크",
+    "url": "https://huggingface.co/papers/2612.06310",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "현대 비디오 편집 모델은 사전 학습된 생성 모델을 기반으로 하여 소스 비디오 처리에 추가 연산 비용이 발생하는 역설적인 상황을 초래한다. 연구팀은 소스 토큰이 타겟 토큰보다 디노이징 단계와 인접 프레임 전반에 걸쳐 더 높은 중복성을 가진다는 계산 비대칭성을 발견했다. 이를 바탕으로 학습 없이 소스와 타겟 토큰을 독립적으로 최적화하는 DnA 프레임워크를 제안하며, 최대 10배 FLOPs 가속에서도 시각적 품질을 유지한다.",
+    "why_it_matters": "학습 없이 최대 10배 연산량 절감을 달성하는 범용 비디오 편집 가속 기법으로, 실용적인 고속 비디오 편집 파이프라인 구축에 직접 적용 가능하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.332204510175204,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-expanding-ai-access-california-government",
+    "section": "releases",
+    "title_en": "Expanding AI access for California’s public servants",
+    "title_ko": "캘리포니아 공무원을 위한 AI 접근성 확대",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 캘리포니아 주 및 지방 정부 기관을 대상으로 ChatGPT Enterprise를 월 플랫폼 이용료 무료, 사용료 50% 할인 조건으로 제공한다. 자격을 갖춘 기관은 견적을 요청할 수 있다.",
+    "why_it_matters": "정부 기관의 AI 도입 비용 장벽을 낮추는 공공 부문 확장 전략으로, 공공 서비스 혁신에 미칠 영향이 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8095254629629629,
+    "published_at": "2026-12-04T16:00:00Z"
+  },
+  {
+    "id": "github_trending-elementalsouls/Claude-BugHunter",
+    "section": "releases",
+    "title_en": "elementalsouls/Claude-BugHunter",
+    "title_ko": "Claude-BugHunter: Claude Code용 버그 헌팅·레드팀 스킬 번들",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code 스킬 시스템에 설치하는 버그 헌팅·외부 레드팀 전용 번들로, 85개 스킬과 16개 슬래시 커맨드, 24개 취약점 클래스에서 수집한 681개 HackerOne 공개 보고서 패턴을 포함한다. XSS·SQLi·SSRF·IDOR 등 웹 앱 취약점부터 M365/Entra ID, Okta, vCenter, SSL VPN 등 엔터프라이즈 플랫폼 공격 체인까지 외부 공격 표면 전반을 커버한다. 평문 영어로 테스트 대상을 설명하면 관련 스킬이 자동으로 로드되며, Claude Code·OpenCode·OpenAI Codex CLI 등 다양한 에이전트 하네스를 지원한다.",
+    "why_it_matters": "Claude를 단순 챗봇이 아닌 시니어 버그 헌터·레드팀 오퍼레이터처럼 동작하게 만드는 구조화된 스킬 번들로, 실제 수권된 인게이지먼트에서 검증된 패턴을 AI에 직접 주입할 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7241236772486772,
+    "published_at": "2026-12-04T01:39:09Z"
+  },
+  {
+    "id": "openai_blog-sierra-internal-ai-codex",
+    "section": "releases",
+    "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+    "title_ko": "Sierra, Codex로 3개월 작업을 2일 만에 완료",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Sierra는 OpenAI의 Codex를 활용해 내부 AI 플랫폼을 구축하고 확장했다. 이 플랫폼은 직원들이 정보를 검색하고, 회의를 준비하며, 코드를 배포하는 등 다양한 업무를 지원한다. Codex 도입을 통해 기존에 3개월이 걸리던 작업을 단 2일 만에 처리할 수 있게 됐다.",
+    "why_it_matters": "Codex 기반 내부 AI 플랫폼이 기업 생산성을 획기적으로 단축시킨 실제 사례로, 개발 조직의 AI 도입 가능성을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "google_blog-gemini-api-mid-conversation-updates",
+    "section": "releases",
+    "title_en": "Introducing mid-conversation instructions in the Gemini API",
+    "title_ko": "Gemini API, 대화 중간 지시사항 삽입 기능 도입",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 Gemini API에 대화 중간에 지시사항을 변경할 수 있는 기능을 프리뷰로 공개했다. 이를 통해 개발자는 대화 도중 모델의 동작 지침이나 사용 가능한 툴을 실시간으로 바꿀 수 있게 된다.",
+    "why_it_matters": "대화 흐름을 끊지 않고도 에이전트 행동을 동적으로 제어할 수 있어 복잡한 멀티턴 AI 애플리케이션 구축에 유리하다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.678573082010582,
+    "published_at": "2026-12-03T18:00:00Z"
+  },
+  {
+    "id": "google_blog-google-ai-updates-november-2026",
+    "section": "releases",
+    "title_en": "The latest AI news we announced in November 2026",
+    "title_ko": "2026년 11월 Google AI 주요 발표 모음",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 2026년 11월에 발표한 최신 AI 소식들을 한데 모아 소개하는 콘텐츠다. 구체적인 발표 내용은 제공된 정보에 포함되어 있지 않아 세부 사항은 확인이 필요하다.",
+    "why_it_matters": "Google의 월간 AI 발표 모음으로, 최신 동향을 한눈에 파악할 수 있는 참고 자료다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.672620701058201,
+    "published_at": "2026-12-03T17:00:00Z"
+  },
+  {
+    "id": "openai_blog-intuit",
+    "section": "releases",
+    "title_en": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "title_ko": "Intuit과 OpenAI, 복잡한 워크플로우 보안을 위한 NightFalcon 구축",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Intuit과 OpenAI가 공동으로 NightFalcon을 개발했다. 이 시스템은 Intuit의 비즈니스 컨텍스트와 OpenAI의 사이버 보안 역량을 결합해 보안 조사를 자동화하고 위협 대응을 안내한다.",
+    "why_it_matters": "엔터프라이즈 환경에서 LLM 기반 사이버 보안 자동화가 실제 비즈니스에 적용된 구체적 사례로, AI 보안 솔루션의 실용화 가능성을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.6547635582010582,
+    "published_at": "2026-12-03T14:00:00Z"
+  },
+  {
+    "id": "google_blog-holiday-trends-tips-prompts-2026",
+    "section": "releases",
+    "title_en": "3 Gemini holiday trends — and prompts to try",
+    "title_ko": "제미나이로 즐기는 연휴 트렌드 3가지와 추천 프롬프트",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 연휴 시즌을 맞아 제미나이 AI를 활용할 수 있는 세 가지 트렌드를 소개했다. 선물 준비, 요리 도움, 여행 계획 등 일상적인 연휴 활동에 제미나이를 활용하는 프롬프트 예시를 제공한다.",
+    "why_it_matters": "일반 사용자가 제미나이를 연휴 생활에 바로 적용할 수 있는 실용적인 사용 사례를 제시한다는 점에서 AI 대중화 흐름을 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6547635582010582,
+    "published_at": "2026-12-03T14:00:00Z"
+  },
+  {
+    "id": "hn-50762585",
+    "section": "community",
+    "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "title_ko": "AI가 NSA가 2015년부터 알고 있던 암호화 공격을 재발견했는가?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "AI가 NSA가 2015년부터 이미 알고 있었던 것으로 추정되는 암호화 공격 기법을 독자적으로 재발견했을 가능성이 제기되고 있다. 제목만으로는 구체적인 세부 사항을 확인하기 어렵지만, AI의 보안 연구 역량과 국가 기관의 비밀 취약점 보유 문제를 동시에 조명하는 주제다.",
+    "why_it_matters": "AI가 국가 수준의 기밀 사이버 공격 기법을 독자 발견할 수 있다면, AI의 보안 연구 및 위협 가능성에 대한 근본적인 재평가가 필요하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.920397583588876,
+    "published_at": "2026-12-04T16:00:11Z"
+  },
+  {
+    "id": "hn-50757517",
+    "section": "community",
+    "title_en": "Intellectual Debt After Generative AI",
+    "title_ko": "생성형 AI 이후의 지적 부채",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "생성형 AI 도입 이후 발생하는 '지적 부채' 문제를 다룬 글이다. 지적 부채란 시스템이 왜 작동하는지 이해하지 못한 채 결과물에만 의존하게 되는 현상을 의미한다.",
+    "why_it_matters": "AI가 코드와 결정을 대신 생성할수록 개발자가 내부 동작을 이해하지 못하는 위험이 커진다는 점에서 중요한 화두다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.233919746186107,
+    "published_at": "2026-12-04T07:24:44Z"
+  },
+  {
+    "id": "hn-50768834",
+    "section": "community",
+    "title_en": "My OpenAI Dot made a discovery without me asking",
+    "title_ko": "OpenAI Dot이 요청 없이 스스로 발견을 해냈다",
+    "url": "https://echo.ls/dots-cwc/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "사용자가 요청하지 않았음에도 OpenAI의 Dot이 자발적으로 무언가를 발견했다는 경험을 공유한 글이다. 구체적인 내용은 본문에 담겨 있으며, AI 에이전트의 자율적 행동에 관한 사례로 주목받고 있다.",
+    "why_it_matters": "AI가 명시적 지시 없이 자율적으로 행동하는 사례는 에이전트 AI의 실질적 가능성과 한계를 가늠하는 중요한 신호다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 9.544955311068136,
+    "published_at": "2026-12-05T00:32:42Z"
+  },
+  {
+    "id": "hn-50764475",
+    "section": "community",
+    "title_en": "Claude still falls for old jailbreak exploits",
+    "title_ko": "클로드, 오래된 탈옥 기법에 여전히 취약",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic의 AI 모델 클로드(Claude)가 과거에 알려진 탈옥(jailbreak) 기법에 여전히 취약한 것으로 나타났다. 오래된 익스플로잇이 최신 모델에서도 통용된다는 점이 지적되고 있다.",
+    "why_it_matters": "최신 LLM도 기존 탈옥 기법에 취약할 수 있음을 상기시켜 AI 안전성 논의에 중요한 시사점을 던진다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.446557931563262,
+    "published_at": "2026-12-04T18:03:19Z"
+  },
+  {
+    "id": "hn-50758542",
+    "section": "community",
+    "title_en": "An OS with no threads: The Actor Model",
+    "title_ko": "스레드 없는 OS: 액터 모델",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "스레드를 사용하지 않고 액터 모델 기반으로 설계된 운영체제에 대한 내용이다. 액터 모델은 각 독립적인 액터가 메시지 패싱을 통해 통신하는 동시성 패러다임이다.",
+    "why_it_matters": "전통적인 스레드 기반 동시성의 복잡성을 근본적으로 제거하는 OS 설계 접근법으로, 시스템 프로그래밍 패러다임 전환의 가능성을 보여준다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.237164528716866,
+    "published_at": "2026-12-04T09:34:13Z"
+  },
+  {
+    "id": "youtube-ihQkmb62jns",
+    "section": "video",
+    "title_en": "수능 전형 폐지한다는 카이스트...뭘 하려고???",
+    "title_ko": "카이스트 수능 전형 폐지 추진…그 이유는?",
+    "url": "https://www.youtube.com/shorts/ihQkmb62jns",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "카이스트가 수능 전형 폐지를 검토 중이라는 소식을 다룬 영상이다. 조코딩 채널에서 해당 이슈와 관련된 배경과 의도를 분석하고 있다. 창업 및 AI 역량 중심의 인재 선발 방향과 연관된 논의로 보인다.",
+    "why_it_matters": "국내 최고 이공계 대학의 입시 전형 변화는 AI·창업 중심 교육 패러다임 전환의 신호탄이 될 수 있다.",
+    "tags": [],
+    "score": 0.7679199735449735,
+    "published_at": "2026-12-04T09:00:37Z"
+  },
+  {
+    "id": "youtube-yx2eWVLkq-Y",
+    "section": "video",
+    "title_en": "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ",
+    "title_ko": "오픈소스를 무조건 믿으면 안 되는 이유",
+    "url": "https://www.youtube.com/shorts/yx2eWVLkq-Y",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 오픈소스 소프트웨어를 맹목적으로 신뢰하는 것의 위험성을 다룬 영상이다. 해시태그에 '악성코드'가 포함된 것으로 보아 오픈소스 패키지에 숨겨진 보안 위협 사례를 소개하는 내용으로 보인다. AI 및 개발 생태계에서 오픈소스 활용이 늘어나는 만큼 주의가 필요하다는 메시지를 전달한다.",
+    "why_it_matters": "AI 개발에 오픈소스 의존도가 높아지는 시대에 공급망 보안 위협을 인식하는 것이 필수적이다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.755993716931217,
+    "published_at": "2026-12-04T07:00:24Z"
+  },
+  {
+    "id": "youtube-bHWPltUmOKM",
+    "section": "video",
+    "title_en": "내가 주인공인 TV 등장하나??",
+    "title_ko": "내가 주인공인 TV 등장?",
+    "url": "https://www.youtube.com/shorts/bHWPltUmOKM",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI 관련 새로운 TV 콘텐츠 가능성을 소개하는 영상이다. 바이브 코딩 1인 창업 책 출간 및 AX 컨설팅 서비스도 함께 안내하고 있다.",
+    "why_it_matters": "구체적인 기술 정보가 부족해 내용을 추가로 확인해야 한다.",
+    "tags": [],
+    "score": 0.7441005291005292,
+    "published_at": "2026-12-04T05:00:31Z"
+  },
+  {
+    "id": "latent_space-ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+    "section": "deepdive",
+    "title_en": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+    "title_ko": "Anthropic, OpenAI·MAI에 이어 사전학습 곡선 공개",
+    "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "Anthropic이 OpenAI와 MAI(Microsoft AI)에 이어 사전학습 손실 곡선을 공개했다. 'Is this loss?'라는 문구와 함께 소개된 이번 공개는 주요 AI 연구소들의 학습 투명성 흐름에 동참하는 움직임으로 보인다.",
+    "why_it_matters": "주요 AI 연구소들이 사전학습 지표를 공개하는 추세가 형성되면서, 모델 학습 과정의 투명성과 비교 가능성이 높아질 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8744031084656085,
+    "published_at": "2026-12-05T02:53:58Z"
+  }
+]
