@@ -1,0 +1,374 @@
+[
+  {
+    "id": "hf-2612.07890",
+    "section": "papers",
+    "title_en": "CodeV: Taming Video Generation via Agentic Coding",
+    "title_ko": "CodeV: 에이전트 코딩으로 정밀한 비디오 생성 제어 실현",
+    "url": "https://huggingface.co/papers/2612.07890",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "CodeV는 코드 기반 시공간 프록시 생성과 디퓨전 기반 포토리얼리스틱 비디오 합성을 결합한 프레임워크다. 계층적 에이전트 오케스트레이션과 제약 인식 적응형 개선 메커니즘을 통해 복잡한 액션·카메라·장면 상태 제약을 정확히 해석하고 반영한다. 자체 벤치마크 CodeVid-Bench 실험에서 오픈소스 최신 모델을 크게 앞서며 주요 클로즈드소스 모델과 동등한 성능을 달성했다.",
+    "why_it_matters": "영상 생성에서 세밀한 동작·카메라·장면 일관성 제어는 미해결 과제였는데, 에이전트 코딩 방식으로 이를 돌파해 실용적 영상 제작 워크플로에 직접 적용 가능성을 높인다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 4.401197381662156,
+    "published_at": "2026-12-03T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.07395",
+    "section": "papers",
+    "title_en": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+    "title_ko": "MiniMax Sparse Attention 2: 하드웨어 효율적인 장문 컨텍스트 모델링",
+    "url": "https://huggingface.co/papers/2612.07395",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "MiniMax가 하드웨어 제약에 맞게 공동 설계된 Sparse Attention 기법인 MSA2를 발표했다. 공유 KV MQA, 블록 단위 인덱싱, 2-layer 룩어헤드 등을 통해 연산·통신·메모리 접근을 최적화했다. MiniMax-M4에 전면 적용된 MSA2는 이전 버전 대비 토큰당 KV 캐시를 4배 줄이고, FP8 프리필 및 디코딩에서 각각 4.48배, 8배의 스파스 어텐션 TFLOP/s를 달성했다.",
+    "why_it_matters": "이론적 FLOPs 절감을 실제 GPU 처리 속도 향상으로 이어지게 한 구체적 설계 방법론으로, 대규모 장문 컨텍스트 LLM 추론 효율화에 직접 적용 가능하다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.258096538021482,
+    "published_at": "2026-12-03T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.04936",
+    "section": "papers",
+    "title_en": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "title_ko": "Copanion: 신뢰할 수 있는 자율 AI 연구 에이전트 프레임워크",
+    "url": "https://huggingface.co/papers/2612.04936",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "자율 연구 에이전트의 고질적 문제인 국소 탐색 정체, 환각 결과 생성, 연구 진행 감시 어려움을 해결하기 위해 Copanion을 제안한다. 자기 개선(Self-Improvement), 감사 가능성(Auditability), 인간 주도권(Human Agency)이라는 세 가지 원칙을 기반으로, 경험 기반 방법 진화·구조화된 증거 계약·인터랙티브 UI 보고서를 통합했다. 실험 결과, 논문 리뷰 점수 7.0% 향상, 추론 정확도 Codex 대비 25% 향상, 증거 감사 시 파일 읽기 51.7% 감소 등 성과를 보였다.",
+    "why_it_matters": "자율 AI 연구 에이전트의 신뢰성과 감사 가능성을 체계적으로 확보한 최초 프레임워크 중 하나로, AI-driven 과학 연구의 실용적 도입을 앞당길 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.178053830347945,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.03822",
+    "section": "papers",
+    "title_en": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+    "title_ko": "Inverse VFX: 텍스트와 비디오에서 실행 가능한 이펙트 트리 복원",
+    "url": "https://huggingface.co/papers/2612.03822",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "생성 모델이 설득력 있는 3D/4D 에셋을 만들어내지만, 게임과 영화의 실시간 VFX는 여전히 편집 불가능한 픽셀 출력 문제를 안고 있다. 이 연구는 텍스트 설명과 선택적 비디오 프레임을 입력받아 Unreal Engine, Unity, Godot에서 네이티브 이펙트로 컴파일되는 '이펙트 트리' 프로그램을 복원하는 역문제(inverse problem)로 접근한다. 소규모 튜토리얼 이펙트를 재조합해 대규모 학습 데이터를 생성하고 오픈 LLM을 파인튜닝했으며, 렌더링 결과를 프롬프트 체크리스트로 평가하는 VFX-Bench 벤치마크도 함께 공개했다. 파인튜닝된 모델은 미조정 백본보다 훨씬 많은 이펙트 요소를 복원했고, 프론티어 에이전트는 네이티브 에이전트 대비 약 1/4의 처리 시간으로 동등하거나 더 나은 결과를 달성했다.",
+    "why_it_matters": "VFX 생성 결과를 편집 가능한 프로그램 형태로 출력함으로써 게임·영화 엔진과의 실제 통합 가능성을 열어준 점이 핵심이다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 4.044522437723423,
+    "published_at": "2026-12-01T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.07628",
+    "section": "papers",
+    "title_en": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+    "title_ko": "PokéWorld: 수 시간 분량의 롤플레잉 게임을 위한 비디오 월드 모델 학습",
+    "url": "https://huggingface.co/papers/2612.07628",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "포켓몬 에메랄드를 활용해 수 시간에 걸친 게임플레이의 장기 맥락을 처리할 수 있는 비디오 월드 모델 PokéWorld를 제안했다. 기존 표준 학습 방식은 수 분~수 시간 전 선택이 현재 화면에 영향을 미치는 게임 로직을 처리하는 데 실패했다. 이를 해결하기 위해 단기 클립 사전학습, 상태 유지 학습, 쌍 롤아웃 학습의 3단계 학습 레시피를 도입했으며, 파트너 포켓몬 회상률이 31%에서 91%로, 히스토리 점수가 1%에서 86%로 크게 향상됐다.",
+    "why_it_matters": "장기 맥락 일관성은 비디오 월드 모델의 핵심 난제인데, 이 연구는 수 시간 분량의 게임 플레이 기반 벤치마크와 학습 방법론으로 그 격차를 실질적으로 줄인 첫 사례다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 3.995732273553991,
+    "published_at": "2026-12-03T19:00:00Z"
+  },
+  {
+    "id": "github_trending-jundot/omlx",
+    "section": "releases",
+    "title_en": "jundot/omlx",
+    "title_ko": "oMLX: Apple Silicon을 위한 LLM 추론 서버 (macOS 메뉴바 앱)",
+    "url": "https://github.com/jundot/omlx",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "oMLX는 Apple Silicon Mac에서 LLM을 로컬로 실행하기 위한 추론 서버로, 연속 배칭(continuous batching)과 RAM·SSD 2단계 KV 캐시를 지원한다. macOS 네이티브 SwiftUI 메뉴바 앱으로 서버를 관리하며, OpenAI/Anthropic 호환 API를 제공해 기존 클라이언트와 바로 연결할 수 있다. 텍스트 LLM, VLM, 임베딩, 리랭커 등 다양한 모델 타입을 하나의 서버에서 멀티 모델로 서빙하며, 웹 기반 어드민 대시보드에서 모델 다운로드·벤치마크·채팅을 모두 처리할 수 있다.",
+    "why_it_matters": "Apple Silicon Mac을 로컬 AI 추론 서버로 활용하려는 개발자에게 vLLM 수준의 KV 캐시 관리와 간편한 GUI를 동시에 제공하는 오픈소스 솔루션이다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7804298941798942,
+    "published_at": "2026-12-06T11:06:43Z"
+  },
+  {
+    "id": "github_trending-unslothai/unsloth",
+    "section": "releases",
+    "title_en": "unslothai/unsloth",
+    "title_ko": "Unsloth: LLM·확산 모델을 로컬에서 실행·학습하는 데스크톱 앱",
+    "url": "https://github.com/unslothai/unsloth",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Unsloth는 Windows, macOS, Linux에서 LLM과 확산 모델을 로컬로 실행하고 파인튜닝할 수 있는 데스크톱 앱이다. GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등 다양한 모델 포맷을 지원하며, NVIDIA·AMD·Intel GPU 및 CPU 환경 모두에서 동작한다. 파인튜닝 시 기존 대비 최대 2배 빠른 속도와 최대 80% 적은 VRAM 사용량을 제공하며, RAG·에이전트·브라우저 조작 등 다양한 기능도 내장하고 있다.",
+    "why_it_matters": "코드 없이도 로컬에서 최신 LLM을 실행·학습·배포할 수 있는 올인원 환경을 제공해, 개발자의 AI 실험 진입 장벽을 크게 낮춘다.",
+    "tags": [
+      "LLM",
+      "RAG",
+      "에이전트"
+    ],
+    "score": 0.7804298941798942,
+    "published_at": "2026-12-06T11:06:43Z"
+  },
+  {
+    "id": "openai_blog-joint-statement-recent-advances-cryptography",
+    "section": "releases",
+    "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "title_ko": "OpenAI·Anthropic, 양자 내성 암호화 표준 조기 채택 촉구 공동 성명 발표",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI와 Anthropic이 현재 온라인에서 사용되는 일부 암호화 방식에 취약점이 있음을 공동으로 밝혔다. 두 회사는 이에 대한 대응으로 NIST의 포스트 양자 암호화(PQC) 표준의 신속한 채택을 지지한다고 선언했다. NIST의 포스트 양자 표준은 해당 취약점의 영향을 받지 않는 것으로 확인됐다.",
+    "why_it_matters": "AI 선도 기업들이 암호화 취약점을 공식 경고하며 양자 내성 표준으로의 전환을 촉구한 것은 사이버 보안 전반에 중요한 신호다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 0.6250016534391535,
+    "published_at": "2026-12-05T09:00:00Z"
+  },
+  {
+    "id": "openai_blog-expanding-ai-access-california-government",
+    "section": "releases",
+    "title_en": "Expanding AI access for California’s public servants",
+    "title_ko": "캘리포니아 공공기관 종사자를 위한 AI 접근 확대",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 캘리포니아 주 및 지방 정부 기관을 대상으로 ChatGPT Enterprise를 월 플랫폼 이용료 무료 및 사용량 50% 할인 혜택으로 제공한다. 자격을 갖춘 공공기관은 별도 견적 요청을 통해 혜택을 받을 수 있다.",
+    "why_it_matters": "공공 부문에 대한 대규모 AI 도입이 본격화되는 신호탄으로, 정부 서비스 혁신의 방향을 가늠할 수 있는 사례다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.5238111772486773,
+    "published_at": "2026-12-04T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-sierra-internal-ai-codex",
+    "section": "releases",
+    "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+    "title_ko": "Sierra, Codex로 3개월 작업을 2일 만에 완료",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Sierra는 OpenAI의 Codex를 활용해 내부 AI 플랫폼을 구축하고 확장했다. 이 플랫폼은 직원들이 정보를 검색하고, 회의를 준비하며, 코드를 배포하는 등 다양한 업무를 지원한다. Codex 도입을 통해 기존 3개월이 걸리던 작업을 단 2일 만에 처리할 수 있게 됐다.",
+    "why_it_matters": "Codex 기반 내부 AI 플랫폼이 기업 생산성을 획기적으로 단축시킬 수 있음을 실증한 사례로, 개발 조직의 AI 도입 가속화에 강력한 근거를 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.4285730820105821,
+    "published_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "google_blog-gemini-api-mid-conversation-updates",
+    "section": "releases",
+    "title_en": "Introducing mid-conversation instructions in the Gemini API",
+    "title_ko": "Gemini API, 대화 중간 지시사항 삽입 기능 도입",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 Gemini API에 대화 중간에 지시사항을 변경할 수 있는 기능을 프리뷰로 공개했다. 이를 통해 개발자는 대화가 진행되는 도중에도 시스템 지시사항이나 도구 설정을 동적으로 변경할 수 있다.",
+    "why_it_matters": "대화 흐름을 끊지 않고 실시간으로 모델 동작을 제어할 수 있어 복잡한 멀티턴 에이전트 구현이 한층 유연해진다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.3928587962962963,
+    "published_at": "2026-12-03T18:00:00Z"
+  },
+  {
+    "id": "google_blog-google-ai-updates-november-2026",
+    "section": "releases",
+    "title_en": "The latest AI news we announced in November 2026",
+    "title_ko": "2026년 11월 Google AI 주요 발표 모음",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 2026년 11월에 발표한 최신 AI 소식들을 한데 모아 정리한 콘텐츠입니다. 구체적인 발표 내용은 제공된 정보에 포함되어 있지 않아 세부 사항은 확인이 필요합니다.",
+    "why_it_matters": "Google의 월간 AI 발표 모음으로, 최신 AI 트렌드와 기술 방향성을 한눈에 파악할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.38690641534391534,
+    "published_at": "2026-12-03T17:00:00Z"
+  },
+  {
+    "id": "hn-50784883",
+    "section": "community",
+    "title_en": "Making open-source models reliable research assistants for mathematicians",
+    "title_ko": "수학자를 위한 신뢰할 수 있는 오픈소스 AI 연구 보조 도구 만들기",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈소스 모델을 수학 연구에 실질적으로 활용할 수 있도록 신뢰성을 높이는 방법을 다루는 내용이다. 수학자들이 AI를 연구 보조 도구로 사용할 때 발생하는 신뢰성 문제를 해결하는 데 초점을 맞추고 있다.",
+    "why_it_matters": "수학 연구처럼 정확성이 극도로 중요한 분야에서 오픈소스 LLM의 실용적 활용 가능성을 넓히는 시도로 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 10.598015533766546,
+    "published_at": "2026-12-06T16:04:41Z"
+  },
+  {
+    "id": "hn-50783316",
+    "section": "community",
+    "title_en": "Local models are good enough now",
+    "title_ko": "로컬 모델, 이제 충분히 쓸 만하다",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "로컬에서 실행하는 AI 모델의 성능이 실용적인 수준에 도달했다는 주장을 담은 글이다. 클라우드 기반 서비스 없이도 로컬 모델만으로 다양한 작업을 처리할 수 있게 됐음을 시사한다.",
+    "why_it_matters": "프라이버시·비용·오프라인 환경을 중시하는 개발자에게 로컬 모델 도입의 현실적 타당성을 재점검하게 하는 계기가 된다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 10.378286734916259,
+    "published_at": "2026-12-06T12:32:50Z"
+  },
+  {
+    "id": "hn-50779419",
+    "section": "community",
+    "title_en": "The bitter lesson for agent memory",
+    "title_ko": "에이전트 메모리에 관한 쓴 교훈",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "에이전트 메모리와 관련된 'Bitter Lesson' 관점의 논의를 다루는 글이다. 상세한 내용은 제공되지 않았으나, AI 에이전트의 메모리 설계 방향에 대한 인사이트를 담고 있는 것으로 보인다.",
+    "why_it_matters": "에이전트 메모리 설계는 장기 자율 AI 시스템 구축의 핵심 과제 중 하나다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 9.991165629025515,
+    "published_at": "2026-12-06T00:06:28Z"
+  },
+  {
+    "id": "hn-50787397",
+    "section": "community",
+    "title_en": "NSA weighing restrictions on AI-powered cryptography work",
+    "title_ko": "NSA, AI 기반 암호화 작업에 제한 검토 중",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "미국 국가안보국(NSA)이 AI를 활용한 암호화 관련 작업에 제한을 가하는 방안을 검토 중인 것으로 알려졌다. 구체적인 내용은 공개되지 않았으나, AI와 암호학의 결합에 대한 보안 당국의 우려를 반영한 것으로 보인다.",
+    "why_it_matters": "국가 안보 기관이 AI 기반 암호화 연구에 제동을 걸 경우, 관련 기술 개발과 보안 생태계 전반에 영향을 미칠 수 있다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 9.286143460593914,
+    "published_at": "2026-12-06T20:29:13Z"
+  },
+  {
+    "id": "hn-50788769",
+    "section": "community",
+    "title_en": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "title_ko": "Claude, 버그 리포트 준비에 사용자 토큰 소모 논란",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Claude가 Anthropic을 위한 버그 리포트를 준비하는 과정에서 사용자 자신의 토큰을 소비한다는 사실이 알려져 논란이 되고 있다. 사용자 입장에서는 자신이 비용을 지불하는 토큰이 Anthropic의 내부 목적에 사용되는 셈이다.",
+    "why_it_matters": "사용자가 비용을 부담하는 토큰이 서비스 제공자의 이익을 위해 소비된다는 점에서 투명성과 동의 문제가 제기된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.846198815497425,
+    "published_at": "2026-12-06T22:53:09Z"
+  },
+  {
+    "id": "youtube-quVcVuLR42I",
+    "section": "video",
+    "title_en": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+    "title_ko": "[IT 뉴스] 디자이너 AI·코인 암호학 위기·Qwen4·Gemini 4 Live·MiniMax M4·Groktimus 등 주요 소식",
+    "url": "https://www.youtube.com/watch?v=quVcVuLR42I",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "디자이너 AI 도구 공개, 양자컴퓨팅으로 인한 암호화폐 암호학 위기 이슈, Alibaba의 Qwen4-35B-A3B 모델, Google Gemini 4 Live, MiniMax M4, xAI의 Groktimus 등 다양한 AI 및 IT 뉴스를 다룬다. 영상은 최신 AI 모델 출시와 블록체인 보안 위협 등 폭넓은 주제를 포괄한다.",
+    "why_it_matters": "Qwen4, Gemini 4 Live, MiniMax M4 등 최신 LLM 모델 동향을 한 번에 파악할 수 있어 AI 개발자에게 유용하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7836888227513228,
+    "published_at": "2026-12-06T11:39:34Z"
+  },
+  {
+    "id": "youtube-ihQkmb62jns",
+    "section": "video",
+    "title_en": "수능 전형 폐지한다는 카이스트...뭘 하려고???",
+    "title_ko": "카이스트, 수능 전형 폐지 추진…그 배경은?",
+    "url": "https://www.youtube.com/shorts/ihQkmb62jns",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "카이스트가 수능 전형을 폐지하는 방향을 검토 중이라는 소식을 다룬 영상이다. 조코딩 채널에서 해당 변화의 배경과 의도를 살펴보는 내용으로 구성되어 있다.",
+    "why_it_matters": "국내 최고 이공계 대학의 입시 방식 변화는 AI·개발 분야 인재 선발 방향에도 영향을 줄 수 있다.",
+    "tags": [],
+    "score": 0.48220568783068785,
+    "published_at": "2026-12-04T09:00:37Z"
+  },
+  {
+    "id": "youtube-yx2eWVLkq-Y",
+    "section": "video",
+    "title_en": "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ",
+    "title_ko": "오픈소스를 무조건 믿으면 안 되는 이유",
+    "url": "https://www.youtube.com/shorts/yx2eWVLkq-Y",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 오픈소스 소프트웨어를 맹목적으로 신뢰하는 것의 위험성을 다룬 영상이다. 해시태그에 '악성코드'가 포함된 것으로 보아, 오픈소스 패키지에 악성코드가 숨겨질 수 있는 보안 위협을 주제로 다루는 것으로 보인다. AI 및 개발 생태계에서 오픈소스 활용이 늘어나는 만큼 주의가 필요하다는 메시지를 전달한다.",
+    "why_it_matters": "AI·개발 도구로 오픈소스 의존도가 높아지는 시대에, 검증되지 않은 패키지의 보안 위협을 개발자가 반드시 인식해야 한다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.4702794312169313,
+    "published_at": "2026-12-04T07:00:24Z"
+  },
+  {
+    "id": "simon_willison-llm-ui-smells",
+    "section": "deepdive",
+    "title_en": "LLM UI Smells & How to Avoid Them",
+    "title_ko": "LLM이 만들어내는 UI의 패턴과 이를 피하는 방법",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Claude 같은 LLM을 UI 디자인에 활용할수록, LLM이 반복적으로 생성하는 특유의 UI 패턴들이 눈에 띄기 시작한다. 대문자 소제목, 파일 처리 관련 불필요한 안내 문구, 색상 테두리가 있는 카드 UI, 과장된 마케팅 문체 등이 대표적인 예다. Taylor Finley가 이러한 'LLM UI Smell'을 정리한 Gist를 공개했으며, 이를 에이전트에 붙여 넣어 직접 감사(audit)를 실행할 수도 있다.",
+    "why_it_matters": "LLM으로 UI를 생성할 때 반복되는 클리셰 패턴을 인식하고 제거하면 더 자연스럽고 품질 높은 결과물을 얻을 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8902099867724867,
+    "published_at": "2026-12-07T05:33:18Z"
+  }
+]
