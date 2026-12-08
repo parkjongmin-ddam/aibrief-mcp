@@ -1,0 +1,369 @@
+[
+  {
+    "id": "hf-2612.05429",
+    "section": "papers",
+    "title_en": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "title_ko": "Vidu S3: 실시간 캐릭터 인터랙션·영상 편집·코드 기반 게임 생성 모델",
+    "url": "https://huggingface.co/papers/2612.05429",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Vidu S3는 캐릭터 인터랙션, 영상 편집, 코드 기반 게임 생성을 위한 세 가지 모델 패밀리로 구성된다. 대규모 MoE(혼합 전문가) 백본을 사용하며, 일반 소비자용 GPU에서 실시간으로 1080p 영상을 출력한다. S3-Avatar는 음성·텍스트·시각 참조로 캐릭터 영상을 생성하고, S3-Editing은 스트리밍 영상의 의상·스타일·배경 등을 실시간 편집하며, S3-Game은 게임 설명을 입력받아 에이전트가 코드를 작성하고 플레이 가능한 게임 월드를 렌더링한다. 모델 가중치와 코드는 2026년 12월 7일부터 Hugging Face와 GitHub에 공개될 예정이다.",
+    "why_it_matters": "소비자용 GPU에서 실시간 1080p 생성이 가능한 멀티모달 영상 모델로, 게임·방송·콘텐츠 제작 분야에 즉각적인 실용성을 제시한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.912654885736052,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.11222",
+    "section": "papers",
+    "title_en": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "title_ko": "서울 드라이브 모델: 실제 도로를 프로그래밍 가능한 주행 세계로 변환",
+    "url": "https://huggingface.co/papers/2612.11222",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "서울 드라이브 모델은 도시 규모의 교통 시뮬레이션과 비디오 생성을 결합한 주행 월드 모델입니다. LLM 서버 에이전트가 자연어 가상 시나리오 요청을 실행 가능한 프로그램으로 변환하고 시뮬레이션 결과를 바탕으로 이를 수정하며, 클라이언트 에이전트들은 주변 차량을 자율적으로 운행합니다. 도로 외관뿐 아니라 신호 변화·교통 흐름·운전자 반응까지 실제 서울의 교통 역학을 반영하여, 구급차 접근 시 차량들이 어떻게 비켜주는지 같은 가상 질문에 답할 수 있습니다.",
+    "why_it_matters": "단순 외관 재현을 넘어 실제 도시 교통 역학을 시뮬레이션하는 첫 번째 프로그래밍 가능한 주행 월드 모델로, 자율주행 및 도시 교통 정책 연구에 새로운 가능성을 제시합니다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.477336814478207,
+    "published_at": "2026-12-06T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.05701",
+    "section": "papers",
+    "title_en": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "title_ko": "체화 지능의 수준(LoEI): 자가 진화 로봇을 향한 비전과 로드맵",
+    "url": "https://huggingface.co/papers/2612.05701",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "연구팀은 배포된 로봇 시스템이 능력을 습득·유지하는 방식을 설명하는 6단계 체화 지능 프레임워크(LoEI)를 제안했다. 이 프레임워크는 프로그래밍 방식의 제어부터 학습 과정 자체의 개선까지를 다루며, 태스크 범위와 학습 자율성을 함께 평가한다. 24개 시스템을 감사한 결과, 지속적인 자율 개선을 완전히 충족하는 공개 증거를 갖춘 시스템은 없었으며 주로 물리적 실험 기간이 짧거나 대조군이 부족했다. 로드맵은 서비스 중 학습과 오프라인 학습의 비교, 자기 주도 학습 주기를 통한 기술 보존 등의 실험을 제안한다.",
+    "why_it_matters": "자가 진화 로봇의 체계적 평가 기준이 없던 상황에서, LoEI는 현재 로봇 AI의 한계를 명확히 진단하고 발전 방향을 제시하는 첫 표준화 프레임워크다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 5.304065093204169,
+    "published_at": "2026-12-02T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.10935",
+    "section": "papers",
+    "title_en": "ManyUp: Multi-View Any Feature Upsampling",
+    "title_ko": "ManyUp: 멀티뷰 기반 범용 피처 업샘플링 프레임워크",
+    "url": "https://huggingface.co/papers/2612.10935",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ManyUp은 사전 학습된 시각적 기반 모델(VFM)의 2D 피처를 3D 기하 구조 위에 올리는 과정에서 발생하는 낮은 해상도와 뷰 간 불일치 문제를 동시에 해결하는 프레임워크다. 3D 포인트맵을 명시적 기하 브릿지로 활용해 각 고해상도 픽셀 쿼리가 모든 뷰에서 K개의 가장 가까운 3D 패치에 어텐션하는 멀티뷰 3D 이웃 어텐션 방식을 사용한다. 한 번 학습 후 미지의 VFM에도 제로샷으로 일반화되며, 오픈 보캐블러리 세그멘테이션·로봇 조작 정책 학습 등 다양한 2D·3D 태스크에서 기존 베이스라인을 꾸준히 능가한다.",
+    "why_it_matters": "어떤 VFM과도 결합 가능한 범용 멀티뷰 피처 업샘플링 기술로, 3D 씬 이해와 로보틱스 응용에 즉시 활용 가능한 제로샷 일반화 능력을 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.526360524616162,
+    "published_at": "2026-12-03T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.07585",
+    "section": "papers",
+    "title_en": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+    "title_ko": "UniGaussianGPT: 3D 가우시안 장면의 통합 자기회귀 이해 및 생성 프레임워크",
+    "url": "https://huggingface.co/papers/2612.07585",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "UniGaussianGPT는 3D 가우시안 장면을 단계별로 구성하면서 동시에 의미론적 인식을 수행하는 통합 자기회귀 프레임워크다. 각 셀이 객체 단편을 보유하며, 공유 인과 상태의 특징 토큰마다 카테고리를 예측해 추가 토큰 없이 의미 정보를 부여한다. 렌더링이 잘 닿지 않는 occluded 표면 문제는 완전한 타깃과 3D 속성 감독을 통해 해결했으며, 3D-FRONT 벤치마크에서 시맨틱 분할·시각적 충실도·레이아웃 일관성 모두 최고 성능을 달성했다.",
+    "why_it_matters": "3D 장면 생성과 의미 인식을 단일 자기회귀 모델로 통합해, 별도의 세그멘테이션 모델 없이도 구조적으로 완전한 3D 장면을 생성할 수 있는 가능성을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.401197381662156,
+    "published_at": "2026-12-03T19:00:00Z"
+  },
+  {
+    "id": "google_blog-kaggle-ai-evaluation-intensive-course-january-2027",
+    "section": "releases",
+    "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "title_ko": "Google과 Kaggle, AI 평가 집중 과정 출시",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google과 Kaggle이 새로운 AI 평가(Evaluation) 집중 학습 프로그램을 공동으로 선보인다. 해당 과정은 AI 모델 평가 역량을 집중적으로 키울 수 있도록 설계되었다.",
+    "why_it_matters": "AI 모델 품질 평가는 실무에서 필수 역량으로, Google·Kaggle의 공식 프로그램을 통해 체계적으로 학습할 수 있는 기회다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8214302248677249,
+    "published_at": "2026-12-07T18:00:00Z"
+  },
+  {
+    "id": "github_trending-jundot/omlx",
+    "section": "releases",
+    "title_en": "jundot/omlx",
+    "title_ko": "oMLX: Apple Silicon Mac을 위한 LLM 추론 서버",
+    "url": "https://github.com/jundot/omlx",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "oMLX는 Apple Silicon Mac에서 LLM을 로컬로 실행하기 위한 추론 서버로, 연속 배칭(continuous batching)과 RAM/SSD 2계층 KV 캐시를 지원한다. macOS 메뉴바 앱으로 서버를 간편하게 관리할 수 있으며, OpenAI 및 Anthropic API와 호환되어 기존 도구와 바로 연동된다. 텍스트 LLM, 비전-언어 모델, 임베딩, 리랭커 등 다양한 모델 타입을 단일 서버에서 멀티모델로 서빙할 수 있다.",
+    "why_it_matters": "Mac 사용자가 클라우드 없이 로컬에서 고성능 LLM 서빙 환경을 구축할 수 있는 올인원 오픈소스 솔루션이다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7692824074074074,
+    "published_at": "2026-12-07T09:14:21Z"
+  },
+  {
+    "id": "github_trending-unslothai/unsloth",
+    "section": "releases",
+    "title_en": "unslothai/unsloth",
+    "title_ko": "Unsloth: LLM 로컬 실행 및 파인튜닝을 위한 데스크톱 앱",
+    "url": "https://github.com/unslothai/unsloth",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Unsloth는 Windows, macOS, Linux에서 LLM과 디퓨전 모델을 로컬로 실행하고 파인튜닝할 수 있는 데스크톱 앱이다. GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등 다양한 모델 포맷을 지원하며, LoRA·QLoRA·GRPO 등 여러 학습 방식도 갖추고 있다. 파인튜닝 시 기존 대비 최대 2배 빠른 속도와 최대 80% 적은 VRAM 사용이 가능하다고 밝히고 있으며, RAG, 에이전트, 웹 검색 기능도 내장되어 있다.",
+    "why_it_matters": "클라우드 없이 로컬에서 최신 LLM을 실행·파인튜닝할 수 있는 올인원 환경을 제공해, 개인 개발자도 손쉽게 모델 커스터마이징이 가능하다.",
+    "tags": [
+      "LLM",
+      "RAG",
+      "에이전트"
+    ],
+    "score": 0.7692824074074074,
+    "published_at": "2026-12-07T09:14:21Z"
+  },
+  {
+    "id": "openai_blog-joint-statement-recent-advances-cryptography",
+    "section": "releases",
+    "title_en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "title_ko": "OpenAI·Anthropic, 양자 내성 암호화 전환 촉구 공동 성명 발표",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI와 Anthropic은 현재 온라인에서 사용되는 일부 암호화 기술의 취약점을 발견했다고 보고했다. 두 회사는 이에 대응해 NIST의 양자 내성(post-quantum) 암호화 표준의 빠른 도입을 지지하는 공동 성명을 발표했다. NIST의 표준은 이번에 발견된 취약점의 영향을 받지 않는 것으로 확인됐다.",
+    "why_it_matters": "AI 선도 기업 두 곳이 현행 암호화 취약점을 공식 경고하며 양자 내성 표준 전환을 촉구한 것은 사이버 보안 전반에 중요한 신호다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 0.4821445105820106,
+    "published_at": "2026-12-05T09:00:00Z"
+  },
+  {
+    "id": "openai_blog-expanding-ai-access-california-government",
+    "section": "releases",
+    "title_en": "Expanding AI access for California’s public servants",
+    "title_ko": "캘리포니아 공무원을 위한 AI 접근 확대",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 캘리포니아 주 및 지방 정부 기관을 대상으로 ChatGPT Enterprise를 월 플랫폼 이용료 무료와 사용량 50% 할인 혜택으로 제공한다. 자격을 갖춘 기관은 견적을 요청할 수 있다.",
+    "why_it_matters": "공공 부문의 AI 도입 확산을 위한 OpenAI의 정부 협력 사례로, 공공 서비스 디지털 전환 흐름을 가속화할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.3809540343915343,
+    "published_at": "2026-12-04T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-sierra-internal-ai-codex",
+    "section": "releases",
+    "title_en": "Sierra completes 3 months of work in 2 days with Codex",
+    "title_ko": "Sierra, Codex로 3개월 작업을 2일 만에 완료",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Sierra는 OpenAI의 Codex를 활용해 내부 AI 플랫폼을 구축하고 확장했습니다. 이 플랫폼은 직원들이 정보를 찾고, 회의를 준비하며, 코드를 배포하는 등 다양한 업무를 지원합니다. 기존에 3개월이 걸리던 작업을 단 2일 만에 처리하는 성과를 거뒀습니다.",
+    "why_it_matters": "Codex 기반 내부 플랫폼이 기업 생산성을 획기적으로 높일 수 있음을 실제 사례로 입증했다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.2857159391534392,
+    "published_at": "2026-12-04T00:00:00Z"
+  },
+  {
+    "id": "google_blog-gemini-api-mid-conversation-updates",
+    "section": "releases",
+    "title_en": "Introducing mid-conversation instructions in the Gemini API",
+    "title_ko": "Gemini API에 대화 중 지시사항 변경 기능 도입",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 Gemini API에 대화 중간에 지시사항을 변경할 수 있는 기능을 프리뷰로 선보였다. 이 기능을 통해 개발자는 대화가 진행되는 도중에도 시스템 지시사항과 도구 설정을 동적으로 변경할 수 있다.",
+    "why_it_matters": "멀티턴 대화에서 컨텍스트에 따라 AI 동작을 실시간으로 조정할 수 있어 에이전트 개발 유연성이 크게 향상된다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.2500016534391535,
+    "published_at": "2026-12-03T18:00:00Z"
+  },
+  {
+    "id": "hn-50793627",
+    "section": "community",
+    "title_en": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "title_ko": "인터넷 없이도 OK: 오프그리드 산장을 위한 LoRa 통신",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "인터넷이 연결되지 않는 오지의 산장에서 LoRa 무선 기술을 활용해 통신 문제를 해결하는 프로젝트를 소개한다. LoRa는 저전력 장거리 무선 통신 기술로 오프그리드 환경에 적합하다.",
+    "why_it_matters": "인터넷 인프라가 없는 오지에서도 LoRa를 활용한 통신 솔루션이 가능함을 보여주는 실용적 사례다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.935385668162258,
+    "published_at": "2026-12-07T10:46:20Z"
+  },
+  {
+    "id": "hn-50793983",
+    "section": "community",
+    "title_en": "Critical Vulnerability Chain in TeamViewer Clients",
+    "title_ko": "TeamViewer 클라이언트에서 치명적 취약점 체인 발견",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "TeamViewer 클라이언트에서 치명적인 취약점 체인이 발견되었다. 자세한 설명은 제공되지 않았으나, 제목으로 미루어 복수의 취약점이 연계되어 심각한 보안 위협을 초래할 수 있는 것으로 보인다.",
+    "why_it_matters": "원격 접속 도구로 널리 사용되는 TeamViewer의 치명적 취약점은 전 세계 수많은 기업과 개인 사용자에게 직접적인 보안 위협이 될 수 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.826085941298711,
+    "published_at": "2026-12-07T11:35:17Z"
+  },
+  {
+    "id": "hn-50802204",
+    "section": "community",
+    "title_en": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "title_ko": "알푀게, ABC 추측·보이타 추측 등 주요 정수론 난제 증명 주장",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "수학자 알푀게(Alpöge)가 ABC 추측, 보이타 추측 등 정수론의 주요 미해결 난제들에 대한 증명을 주장하고 나섰다. 이 추측들은 수십 년간 수학계의 핵심 난제로 꼽혀왔다.",
+    "why_it_matters": "ABC 추측은 현대 정수론의 근간에 해당하는 문제로, 증명이 검증될 경우 수학사적 사건이 될 수 있다.",
+    "tags": [],
+    "score": 9.130326493462725,
+    "published_at": "2026-12-07T23:34:06Z"
+  },
+  {
+    "id": "hn-50779738",
+    "section": "community",
+    "title_en": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "title_ko": "OpenRouter의 GPT-4/3.5 엔드포인트가 실제로는 GPT-4.1 mini/4o로 라우팅되는 문제",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "OpenRouter에서 GPT-4 및 GPT-3.5 엔드포인트를 호출하면 실제로는 GPT-4.1 mini 또는 GPT-4o로 요청이 전달되는 것이 확인됐다. 사용자가 의도한 모델과 실제 사용 모델이 다를 수 있어 신뢰성 문제가 제기되고 있다.",
+    "why_it_matters": "모델 명칭과 실제 라우팅이 불일치하면 비용·성능·재현성 모두 예측 불가능해져 프로덕션 환경에서 심각한 문제가 될 수 있다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 8.065813142676799,
+    "published_at": "2026-12-06T00:55:53Z"
+  },
+  {
+    "id": "hn-50803387",
+    "section": "community",
+    "title_en": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "title_ko": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
+    "url": "https://zhoujingyu.com/nedo/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Neural Deformable Optimizer는 천(cloth) 시뮬레이션을 위한 학습 기반 반복 솔버다. 기존의 수치 해석 방식 대신 신경망을 활용해 변형 가능한 물체의 시뮬레이션 문제를 풀어낸다.",
+    "why_it_matters": "물리 시뮬레이션에 딥러닝을 접목해 연산 효율과 정확도를 동시에 개선할 가능성을 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 7.069966421512814,
+    "published_at": "2026-12-08T02:03:23Z"
+  },
+  {
+    "id": "youtube-ZwPlpD-bK9A",
+    "section": "video",
+    "title_en": "👮‍♂️🚨 AI 협박하면 경찰이 잡으러 온다 ㄷㄷ",
+    "title_ko": "AI를 협박하면 경찰이 출동한다?",
+    "url": "https://www.youtube.com/shorts/ZwPlpD-bK9A",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "AI에게 협박성 발언을 하면 실제 경찰이 개입할 수 있다는 내용을 다룬 영상이다. 조코딩 채널에서 AI 관련 사회·법적 이슈를 소개하고 있다.",
+    "why_it_matters": "AI 사용 시 발언의 법적 책임 문제가 현실화되고 있음을 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.9107275132275132,
+    "published_at": "2026-12-08T09:00:07Z"
+  },
+  {
+    "id": "youtube-6PRWRafJxMU",
+    "section": "video",
+    "title_en": "AI가 불러온 비트코인 떡락사태 ㄷㄷ",
+    "title_ko": "AI가 촉발한 비트코인 급락 사태",
+    "url": "https://www.youtube.com/shorts/6PRWRafJxMU",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI와 관련된 비트코인 급락 사태를 다룬 영상이다. 구체적인 내용은 영상 본문에서 확인할 수 있으며, AI 기술이 암호화폐 시장에 미친 영향을 주제로 한다.",
+    "why_it_matters": "AI가 금융·암호화폐 시장에 직접적인 영향을 줄 수 있다는 점에서 개발자와 투자자 모두 주목할 만한 사례다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8958597883597884,
+    "published_at": "2026-12-08T06:30:15Z"
+  },
+  {
+    "id": "youtube-S402tNrNeg4",
+    "section": "video",
+    "title_en": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+    "title_ko": "NSA, AI 규제에 개입…미국 정부, AI의 심각성 인식",
+    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "미국 NSA가 프론티어 AI 모델의 암호화 연구에 제한을 검토 중이며, OpenAI도 내부적으로 암호 해독 관련 수학 연구를 차단하는 조치를 취했다. Anthropic은 프론티어 모델의 역량 측정 및 개발 속도 조절을 위한 제안을 발표했고, Dario Amodei는 관련 에세이를 통해 AI 발전 속도 조율의 필요성을 강조했다. 내부 모델 평가 결과는 가까운 미래가 얼마나 예측 불가능한지를 시사하고 있다.",
+    "why_it_matters": "정부 기관과 AI 선도 기업이 초지능 도래에 앞서 인간의 통제권 확보를 위한 구체적 행동에 나서기 시작했다는 점에서 AI 거버넌스의 중요한 변곡점이다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "인프라"
+    ],
+    "score": 0.8076074735449735,
+    "published_at": "2026-12-07T15:40:40Z"
+  },
+  {
+    "id": "latent_space-ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+    "section": "deepdive",
+    "title_en": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+    "title_ko": "2026 NeurIPS 현장 리포트 및 주목할 논문 4편",
+    "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "2026년 12월 7일, 시드니에서 열린 NeurIPS 2026 현장 노트와 함께 alphaXiv와의 에피소드에서 소개된 주목할 만한 논문 4편이 정리됐다. 또한 2026년 상위 100대 AI 논문 목록도 함께 다뤄졌다.",
+    "why_it_matters": "NeurIPS 2026 현장 인사이트와 주요 논문 동향을 한눈에 파악할 수 있는 연간 요약 콘텐츠다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8836193783068783,
+    "published_at": "2026-12-08T04:26:52Z"
+  }
+]
