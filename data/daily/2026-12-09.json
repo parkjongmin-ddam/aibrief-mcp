@@ -1,0 +1,368 @@
+[
+  {
+    "id": "hf-2612.09708",
+    "section": "papers",
+    "title_en": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "title_ko": "ZGCM-1.5-27B: 벤치마크 최적화(Benchmaxxing)의 성과와 한계에 대한 완전 공개 연구",
+    "url": "https://huggingface.co/papers/2612.09708",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Qwen3.8-27B 기반의 완전 공개 모델 ZGCM-1.5-27B를 소개하며, 공개 벤치마크를 활용해 능력 격차를 진단하고 새로운 태스크를 구성하는 '벤치마크 최대화(benchmaxxing)' 방식을 연구했다. 소프트웨어 엔지니어링, 터미널 운영, 과학·전문 워크플로우 등 다양한 태스크로 훈련한 결과, 분포 내 평가에서 Ornith-1.5-122B, Nex-N2.5-397B를 능가했다. 또한 AI4AI 인프라 최적화와 양자화 인식 훈련으로 훈련 속도 3.23배, MXFP4 추론 속도 3.16배 향상을 달성했다. 모델 가중치, 학습 데이터, 환경, 인프라 코드를 모두 공개한다.",
+    "why_it_matters": "벤치마크 점수 향상이 실제 사용자 경험(더 긴 추론, 중복 툴 호출 등)을 저하시킬 수 있다는 구체적 한계를 완전 공개 모델로 실증한 점이 포스트 트레이닝 연구에 중요한 시사점을 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.174387269895637,
+    "published_at": "2026-12-05T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.12517",
+    "section": "papers",
+    "title_en": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "title_ko": "말하면서 생각하는 풀듀플렉스 음성 모델: 앵커-프로듀서 아키텍처 Sophon-Realtime v2",
+    "url": "https://huggingface.co/papers/2612.12517",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "음성 어시스턴트는 1초 내에 응답을 시작해야 하지만 복잡한 질문은 더 긴 추론 시간이 필요하다. Sophon-Realtime v2는 TV 앵커와 프로듀서의 역할 분담 구조를 차용해, 단일 27B 모델이 '앵커'로서 말을 이어가는 동시에 '프로듀서'로서 내부적으로 추론을 진행한다. 커밋 정책을 통해 충분한 근거가 마련되기 전까지는 수치나 결론을 발화하지 않도록 제어하여, Big Bench Audio 정확도를 83.1%에서 97.6%로 높이고 발언 철회율을 11.6%에서 2.2%로 낮췄다. 29B 공개 모델은 공개 리더보드에서 모든 OpenAI 실시간 모델을 상회하며, 가중치·코드·평가 스크립트가 Apache-2.0으로 공개됐다.",
+    "why_it_matters": "말하면서 동시에 추론하는 풀듀플렉스 음성 AI의 정확도와 지연 시간을 모두 획기적으로 개선한 오픈소스 아키텍처로, 실시간 음성 어시스턴트 개발에 직접 활용 가능하다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.871201010907891,
+    "published_at": "2026-12-07T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.12838",
+    "section": "papers",
+    "title_en": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "title_ko": "RSI-Exam 1.0: LLM 에이전트의 재귀적 자기개선 능력을 평가하는 새 벤치마크",
+    "url": "https://huggingface.co/papers/2612.12838",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "RSI-Exam 1.0은 LLM 에이전트가 이미 작동하는 연구 방법을 얼마나 잘 개선할 수 있는지 측정하는 벤치마크로, 50개 기관 130명 이상의 도메인 전문가가 기여한 6개 분야 80개 태스크로 구성된다. 각 태스크에서 에이전트는 최대 12시간 동안 방법을 개선하며, 최종 평가는 숨겨진 입력에서의 일반화 성능으로 측정된다. 가장 강력한 시스템인 GPT-6.2 Astra with Codex도 100점 만점에 평균 48.7점을 기록해 아직 개선 여지가 크고, 모든 시스템이 숨겨진 입력에서 가시적 입력보다 낮은 점수를 보였다.",
+    "why_it_matters": "단순 태스크 완료가 아닌 '보이지 않는 입력으로의 일반화'를 기준으로 에이전트의 자기개선 능력을 엄밀히 평가하는 최초 체계적 벤치마크로, AI 연구 자동화의 실질적 한계를 드러낸다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.761200115693562,
+    "published_at": "2026-12-07T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.11712",
+    "section": "papers",
+    "title_en": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "title_ko": "단일 이미지에서 3D 프로그램을 한 번의 추론으로 생성하는 Code Any Shape",
+    "url": "https://huggingface.co/papers/2612.11712",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Code-Any-Shape는 단일 이미지로부터 편집 가능한 3D 프로그램 코드를 단일 순방향 패스(feedforward)로 생성하는 비전-언어 모델이다. 범용 기하학 언어 GeoFunc와 19.8만 카테고리, 61.7만 개의 이미지-3D-코드 삼중쌍 데이터셋 CAS-600K를 구축했다. 지도 학습 파인튜닝과 강화학습을 결합해 학습한 결과, 반복적 렌더링 비교 방식의 에이전트 대비 약 200배 낮은 비용으로 동등한 성능을 달성하며, 주요 벤치마크에서 최첨단 성능을 기록했다.",
+    "why_it_matters": "3D 형상 생성을 구조적·편집 가능한 코드로 표현하면서도 고비용 반복 에이전트 없이 단일 패스로 처리해, 실용적인 3D 콘텐츠 제작 파이프라인에 혁신을 가져올 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.688879454113936,
+    "published_at": "2026-12-06T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.13005",
+    "section": "papers",
+    "title_en": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "title_ko": "MetroMesh: 희소 항공 뷰에서 도시 3D 메시 생성",
+    "url": "https://huggingface.co/papers/2612.13005",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "MetroMesh는 소수의 항공 이미지만으로 도시 전체의 3D 메시를 생성하는 모델이다. 도시를 겹치는 청크 단위로 나눠 복셀 점유도를 먼저 생성한 뒤 텍스처 메시를 만들고 이를 조립하는 방식을 사용한다. 핵심 기법인 'Masked Voxel Completion'은 고층 건물 뒤 미관측 영역을 완성하도록 모델을 학습시키며, 훈련에 없던 3개 도시에서 최고 기준선 대비 Chamfer 거리를 26~66% 줄였다.",
+    "why_it_matters": "기존 방식처럼 밀집 관측 없이도 새로운 도시의 3D 메시를 빠르게 생성할 수 있어 도시 디지털 트윈 및 자율주행 시뮬레이션에 직접 활용 가능하다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 4.58351893845611,
+    "published_at": "2026-12-07T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-vulnerability-response-with-ai",
+    "section": "releases",
+    "title_en": "Scaling a coordinated response to critical vulnerabilities",
+    "title_ko": "OpenAI, Codex를 활용한 치명적 취약점 대응 체계 확장",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 Codex를 활용해 소프트웨어 제품 전반의 취약점 대응을 조율하고 위험을 평가하는 체계를 구축했다. 패치가 배포되기 전 단계에서도 방어 테스트를 수행할 수 있도록 지원한다. 이를 통해 치명적 취약점에 대한 신속하고 조직적인 대응이 가능해졌다.",
+    "why_it_matters": "LLM 기반 코드 에이전트가 실제 보안 취약점 대응 파이프라인에 통합되는 구체적 사례로, AI의 사이버보안 실무 적용 가능성을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8214302248677249,
+    "published_at": "2026-12-08T18:00:00Z"
+  },
+  {
+    "id": "google_blog-nano-banana-3-search",
+    "section": "releases",
+    "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "title_ko": "구글 검색에서 Nano Banana 3로 이미지 생성 및 편집 가능",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 최신 이미지 모델인 Nano Banana 3를 구글 검색에 통합했다. 이 모델은 단계별 정밀 편집 기능과 투명 배경 지원을 제공한다. 구글 검색 내에서 직접 이미지를 생성하고 수정할 수 있게 된다.",
+    "why_it_matters": "구글 검색에 고급 이미지 생성·편집 기능이 직접 탑재되어 별도 툴 없이도 AI 이미지 작업이 가능해진다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8154778439153438,
+    "published_at": "2026-12-08T17:00:00Z"
+  },
+  {
+    "id": "github_trending-rohitg00/ai-engineering-from-scratch",
+    "section": "releases",
+    "title_en": "rohitg00/ai-engineering-from-scratch",
+    "title_ko": "처음부터 배우는 AI 엔지니어링: 542개 레슨의 무료 오픈소스 커리큘럼",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "'AI Engineering from Scratch'는 20개 단계, 542개 레슨으로 구성된 MIT 라이선스의 무료 AI 엔지니어링 학습 커리큘럼이다. 수학 기초부터 LLM, RAG, 에이전트, 멀티에이전트 시스템, 프로덕션 인프라까지 아우르며 Python, TypeScript, Rust, Go, Julia 등 다양한 언어로 구현 예제를 제공한다. 웹사이트, AI 튜터(코딩 에이전트 연동), 로컬 코드 실행 등 세 가지 학습 방식을 지원하며, 레슨마다 재사용 가능한 프롬프트·스킬·에이전트·MCP 서버 아티팩트를 산출한다.",
+    "why_it_matters": "LLM·RAG·에이전트 전 영역을 처음부터 직접 구현하며 배울 수 있는 체계적인 무료 커리큘럼으로, AI 엔지니어를 목표로 하는 한국 개발자에게 실질적인 로드맵을 제공한다.",
+    "tags": [
+      "LLM",
+      "RAG",
+      "에이전트"
+    ],
+    "score": 0.7828141534391535,
+    "published_at": "2026-12-08T11:30:45Z"
+  },
+  {
+    "id": "github_trending-unslothai/unsloth",
+    "section": "releases",
+    "title_en": "unslothai/unsloth",
+    "title_ko": "Unsloth: LLM 로컬 실행·파인튜닝을 위한 데스크톱 앱",
+    "url": "https://github.com/unslothai/unsloth",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Unsloth는 Windows, macOS, Linux에서 LLM과 디퓨전 모델을 로컬로 실행하고 파인튜닝할 수 있는 데스크톱 앱이다. Qwen4, DeepSeek-V4.1, Gemma 4, MiniMax-H3 등 최신 모델을 지원하며 GGUF, MLX, FP8 등 다양한 포맷을 다룬다. 파인튜닝 시 기존 대비 최대 2배 빠른 속도와 최대 80% 적은 VRAM 사용을 표방하며, LoRA, QLoRA, GRPO, DPO 등 다양한 학습 방식을 지원한다. RAG, 웹 검색, 에이전트 연동(Claude Code, Codex, MCP), OpenAI 호환 API 서빙까지 통합 제공한다.",
+    "why_it_matters": "코드 없이도 최신 LLM을 로컬에서 실행·파인튜닝·에이전트 연동까지 한 번에 처리할 수 있어, 개인 개발자와 연구자의 AI 실험 진입 장벽을 크게 낮춘다.",
+    "tags": [
+      "LLM",
+      "RAG",
+      "에이전트"
+    ],
+    "score": 0.7828141534391535,
+    "published_at": "2026-12-08T11:30:45Z"
+  },
+  {
+    "id": "openai_blog-perplexity-builds-and-secures-codex",
+    "section": "releases",
+    "title_en": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "title_ko": "Perplexity, Codex와 Daybreak로 AI 검색을 구축하고 보안을 강화하다",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Perplexity는 OpenAI의 Codex와 Daybreak를 활용해 소프트웨어를 개발하고 보안을 강화하고 있다. 사용자들은 GPT-6 Astra와 GPT-6 Sol을 통해 복잡한 작업을 수행할 수 있으며, Perplexity 엔지니어들은 Codex와 Daybreak를 이용해 소프트웨어를 구축하고 있다.",
+    "why_it_matters": "AI 검색 플랫폼이 최신 LLM 도구를 개발·보안 워크플로우에 통합하는 실제 사례를 보여준다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7619064153439153,
+    "published_at": "2026-12-08T08:00:00Z"
+  },
+  {
+    "id": "openai_blog-millennium-expands-openai-access",
+    "section": "releases",
+    "title_en": "Millennium expands access to OpenAI models and expertise",
+    "title_ko": "밀레니엄, OpenAI 모델 및 전문 인력 접근 확대 계약 체결",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "글로벌 투자사 밀레니엄이 OpenAI와 다년간 계약을 체결하고 ChatGPT 및 Codex에 대한 접근을 확대한다. 계약의 일환으로 OpenAI 엔지니어들이 밀레니엄 팀과 직접 협력하게 된다.",
+    "why_it_matters": "금융 투자 분야에서 OpenAI 모델의 기업 도입이 심화되고 있음을 보여주는 사례로, AI와 금융의 결합 트렌드를 가늠할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7440492724867724,
+    "published_at": "2026-12-08T05:00:00Z"
+  },
+  {
+    "id": "google_blog-kaggle-ai-evaluation-intensive-course-january-2027",
+    "section": "releases",
+    "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "title_ko": "Google과 Kaggle의 새로운 AI 평가 집중 과정 참여 안내",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google과 Kaggle이 공동으로 AI 평가(Evaluation) 집중 교육 과정을 새롭게 선보였다. 해당 프로그램은 AI 모델 평가 역량을 키우고자 하는 개발자와 데이터 과학자를 대상으로 한다.",
+    "why_it_matters": "AI 모델의 품질을 측정하고 검증하는 평가 역량은 실무에서 점점 중요해지고 있어, Google·Kaggle의 공식 교육 과정은 주목할 만한 학습 기회다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.678573082010582,
+    "published_at": "2026-12-07T18:00:00Z"
+  },
+  {
+    "id": "hn-50810966",
+    "section": "community",
+    "title_en": "Nano Banana 3",
+    "title_ko": "나노 바나나 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'Nano Banana 3'라는 제목의 소식이 Hacker News에 공유되었습니다. 제공된 설명이 없어 구체적인 내용을 확인할 수 없습니다.",
+    "why_it_matters": "정보가 충분하지 않아 중요도를 판단하기 어렵습니다.",
+    "tags": [],
+    "score": 11.0745643805539,
+    "published_at": "2026-12-08T17:03:55Z"
+  },
+  {
+    "id": "hn-50809071",
+    "section": "community",
+    "title_en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "title_ko": "도널드 크누스의 강연 'Claude와 컴퓨터 프로그래밍의 예술' 리뷰",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "도널드 크누스가 AI 모델 Claude와 관련된 강연을 진행했으며, 이에 대한 논의가 화제가 되고 있다. 상세 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "컴퓨터 과학의 전설 크누스가 최신 LLM인 Claude를 직접 다룬 강연이라는 점에서 학계와 개발자 커뮤니티의 주목을 받고 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.943875772902768,
+    "published_at": "2026-12-08T14:48:53Z"
+  },
+  {
+    "id": "hn-50806994",
+    "section": "community",
+    "title_en": "Local LLM development is here?",
+    "title_ko": "로컬 LLM 개발 시대가 왔나?",
+    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "로컬 환경에서의 LLM 개발 가능성에 대한 논의를 다루는 글이다. 클라우드 의존 없이 로컬에서 LLM을 활용하는 방향에 대한 관심이 높아지고 있음을 시사한다.",
+    "why_it_matters": "로컬 LLM 개발이 실용화된다면 비용·프라이버시·인터넷 의존성 문제를 동시에 해결할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.795462021953382,
+    "published_at": "2026-12-08T11:43:29Z"
+  },
+  {
+    "id": "hn-50810899",
+    "section": "community",
+    "title_en": "State of AI, 2026",
+    "title_ko": "AI 현황 보고서 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "2026년 AI 현황을 다루는 보고서나 글로 보인다. 제목 외 추가 설명이 제공되지 않아 세부 내용은 확인할 수 없다.",
+    "why_it_matters": "AI 트렌드 전반을 조망하는 현황 보고서는 업계 방향성 파악에 참고가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.669024570599717,
+    "published_at": "2026-12-08T17:00:16Z"
+  },
+  {
+    "id": "hn-50813672",
+    "section": "community",
+    "title_en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "title_ko": "암호학 연구에서 LLM 사용 제한은 잘못됐다",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "이 글은 암호학 연구 분야에서 LLM 사용을 제한하는 것에 반대하는 주장을 담고 있다. 제목의 'Un cri de Cœur chiffré'(암호화된 절규)라는 표현에서 알 수 있듯, 저자는 강한 감정적 호소와 함께 LLM 규제에 반발하고 있다.",
+    "why_it_matters": "암호학 등 전문 연구 영역에서 LLM 활용 제한 논의가 확산되는 가운데, 연구 자유와 도구 접근성에 대한 논쟁을 촉발한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.296969100241425,
+    "published_at": "2026-12-08T19:57:30Z"
+  },
+  {
+    "id": "youtube-3xGf9axR4hc",
+    "section": "video",
+    "title_en": "애플워치에까지 들어온 클로드",
+    "title_ko": "애플워치에 클로드(Claude) AI가 탑재되다",
+    "url": "https://www.youtube.com/shorts/3xGf9axR4hc",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 클로드(Claude) AI가 애플워치에 적용된 사례를 소개하는 영상이다. 바이브 코딩 등 AI 활용 개발 트렌드를 다루는 콘텐츠로 보인다. 구체적인 구현 방식이나 기술 세부 사항은 영상 본문에서 확인할 수 있다.",
+    "why_it_matters": "웨어러블 기기에까지 LLM이 확산되는 흐름을 보여주는 사례로, AI 활용 범위의 확장을 가늠할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.9107589285714286,
+    "published_at": "2026-12-09T09:00:26Z"
+  },
+  {
+    "id": "youtube-XBtoUWN9Q4g",
+    "section": "video",
+    "title_en": "감정 표현 미쳐버린(p) TTS의 등장",
+    "title_ko": "감정 표현이 뛰어난 새로운 TTS 등장",
+    "url": "https://www.youtube.com/shorts/XBtoUWN9Q4g",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 감정 표현 능력이 크게 향상된 TTS(텍스트 음성 변환) 기술을 소개하는 영상이다. #fish 태그로 미루어 Fish Audio 등 관련 TTS 서비스와 연관된 내용으로 보인다. 구체적인 기술 세부 사항은 영상 본편에서 다루는 것으로 보인다.",
+    "why_it_matters": "감정 표현이 자연스러운 TTS는 AI 기반 콘텐츠 제작과 서비스 품질을 한 단계 높일 수 있어 개발자들의 주목이 필요하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8988756613756613,
+    "published_at": "2026-12-09T07:00:39Z"
+  },
+  {
+    "id": "youtube-lhQtNUOCnu0",
+    "section": "video",
+    "title_en": "클로드 사용량까지 따라잡은 구글 근황 ㄷㄷ",
+    "title_ko": "구글 AI 사용량, 클로드(Claude)를 따라잡다",
+    "url": "https://www.youtube.com/shorts/lhQtNUOCnu0",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "유튜버 조코딩이 구글 AI의 사용량이 앤트로픽의 클로드 수준까지 성장했다는 근황을 소개한다. 영상은 AI 시장에서 구글의 존재감이 빠르게 커지고 있음을 다룬다.",
+    "why_it_matters": "AI 어시스턴트 시장에서 구글이 클로드와 대등한 사용량을 기록했다는 점은 AI 경쟁 구도 변화를 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8869444444444444,
+    "published_at": "2026-12-09T05:00:23Z"
+  },
+  {
+    "id": "simon_willison-datasette",
+    "section": "deepdive",
+    "title_en": "datasette 1.0a48",
+    "title_ko": "Datasette 1.0a48 릴리스 — 테이블 필터 자동완성·드래그앤드롭 임포트 등 추가",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Datasette 1.0a48 알파 버전이 출시됐다. 외래 키 및 공통 값에 대한 자동완성 검색을 지원하는 새 테이블 필터 폼, 개선된 제한 API 토큰 생성 UI, 웹 UI에서 신뢰된 저장 쿼리 생성 기능이 추가됐다. 또한 CSV/TSV/JSON 파일을 데이터베이스 페이지에 드래그앤드롭으로 바로 임포트할 수 있으며, 특정 도메인에 대한 CORS 허용 설정도 가능해졌다.",
+    "why_it_matters": "데이터 탐색·관리 도구 Datasette가 비개발자도 쉽게 쓸 수 있는 UI 기능을 대거 보강하며 1.0 정식 출시에 한 걸음 더 다가섰다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.8921445105820106,
+    "published_at": "2026-12-09T05:52:48Z"
+  }
+]
