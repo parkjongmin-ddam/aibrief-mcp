@@ -1,0 +1,369 @@
+[
+  {
+    "id": "hf-2612.17181",
+    "section": "papers",
+    "title_en": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "title_ko": "3D 코딩: 기초, 표현법, 방법론, 벤치마크 및 응용 종합 조사",
+    "url": "https://huggingface.co/papers/2612.17181",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "3D 생성 모델이 메시·래디언스 필드·가우시안 스플랫을 만들어내지만, 편집·시뮬레이션·제조에 필요한 명시적 구조가 부족하다는 문제를 다룬다. 이 논문은 '3D 코딩'이라는 개념 아래 스케치, 파라메트릭 CAD, 절차적 지오메트리, 셰이더, 물리 기반 관절 등 다양한 표현을 통합 분류 체계로 정리한다. 50개 데이터셋과 71개 벤치마크를 카탈로그화하고, 비교를 어렵게 만드는 4가지 요인을 분석하며, 편집 후 설계 의도 유지 여부를 검증하는 반사실적 평가 프로토콜도 제안한다. 엔지니어링·로보틱스·자율주행·웹 3D·게임 등 다양한 응용 분야와 미래 연구 과제도 함께 논의한다.",
+    "why_it_matters": "3D 콘텐츠를 실행 가능한 프로그램으로 표현하는 '3D 코딩' 분야를 처음으로 통합 정리한 서베이로, 편집·제조·로보틱스 등 실용적 3D AI 연구의 기준점이 될 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.852030263919617,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.14777",
+    "section": "papers",
+    "title_en": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "title_ko": "Object Anchor: 인스턴스 중심의 생성형 비디오 렌더링 스케일링",
+    "url": "https://huggingface.co/papers/2612.14777",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Object Anchor는 3D 렌더링을 포토리얼리스틱 비디오로 변환하는 생성형 렌더링 프레임워크로, 각 객체에 고정된 공간적 앵커를 부여해 시점 변화와 시간 흐름에 걸쳐 일관된 외형을 유지한다. 핵심 기술인 InstRoPE는 기존 회전 위치 임베딩에 인스턴스 ID와 6-DoF 카메라-앵커 변환을 결합해, 어텐션이 객체 중심 좌표계에서 일관되게 작동하도록 한다. 학습 및 평가를 위해 실제 아티스트 제작 실내 장면과 인스턴스 레벨 메쉬를 포함한 HyperScene 데이터셋도 함께 공개했으며, PROWBench에서 오픈소스 모델 중 최고 수준의 객체 일관성과 카메라 추적 성능을 달성했다.",
+    "why_it_matters": "멀티뷰·장시간 비디오에서 객체 외형 불일치 문제를 구조적으로 해결해 3D 그래픽과 생성 AI를 결합한 고품질 렌더링 파이프라인의 실용화를 앞당긴다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 5.532599493153256,
+    "published_at": "2026-12-08T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.17246",
+    "section": "papers",
+    "title_en": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "title_ko": "대형 파운데이션 모델의 잠재 지식 이해와 활용",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "대형 파운데이션 모델(LFM)은 항상 표현하거나 신뢰성 있게 사용하지 않는 지식을 내부적으로 보유한다. 이 연구는 '잠재 지식'을 특정 태스크·접근 조건에서 표현이 제한된 학습 정보로 정의하고, 그 형성·조직화 과정을 체계적으로 분석한다. 프로브, 내부 개입, 계산 경로 추적 등의 방법을 통해 모델이 실제로 해당 지식을 활용해 답변에 도달하는지 검증하는 방법론을 비교·정리한다. 지식 재사용 평가, 접근성·안정성 측정, 새로운 아키텍처에서의 변화 추적 등 열린 과제도 함께 논의한다.",
+    "why_it_matters": "LLM이 '알고 있지만 말하지 않는' 지식의 본질을 규명함으로써, 모델 신뢰성·해석가능성·에이전트 활용 연구의 이론적 기반을 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.465908118654584,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.15631",
+    "section": "papers",
+    "title_en": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "title_ko": "Qwen-SVG: 코드 표현을 통한 통합 비전-언어-오디오 생성",
+    "url": "https://huggingface.co/papers/2612.15631",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Qwen-SVG는 텍스트, 이미지, 비디오, 오디오를 모두 실행 가능한 코드로 표현하는 통합 멀티모달 생성 프레임워크다. 이미지는 SVG 경로와 그라디언트로, 오디오는 이산 코사인 변환 기반의 CodeAudio로 표현하며, JavaScript 렌더러가 최종 출력을 합성한다. 단일 코드 생성 문제로 9가지 멀티모달 태스크를 처리할 수 있음을 보여준다.",
+    "why_it_matters": "잠재 벡터 대신 코드라는 명시적 표현을 공유 매체로 사용해 시각·언어·음성 생성을 하나의 모델로 통합한 접근법으로, 멀티모달 AI 연구의 새로운 방향을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.007333185232471,
+    "published_at": "2026-12-08T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.17172",
+    "section": "papers",
+    "title_en": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "title_ko": "PyRUA-Coder 1.0: 실시간 오픈월드 로봇 제어 에이전트",
+    "url": "https://huggingface.co/papers/2612.17172",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "PyRUA-Coder 1.0은 코드 기반 액션 표현과 'Residual Contextual Reasoning(RCR)'을 결합한 27B 오픈소스 로봇 제어 에이전트다. 기존 텍스트 기반 추론 에이전트 대비 토큰 소비량을 18~45배 줄이면서 추론 속도 약 1초/턴을 달성했다. 시뮬레이션 5개 벤치마크에서 동급 추론 에이전트를 능가했으며, 처음 보는 물리 엔진·로봇 환경(RoboTwin 2.0)에서 57.1% 성공률로 최강 비교 모델 대비 3.8배 성능을 기록했다.",
+    "why_it_matters": "명시적 체인오브소트 없이 코드 표현만으로 실시간·제로샷 로봇 제어를 달성해, 오픈월드 로봇 에이전트 설계 패러다임 전환 가능성을 제시한다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 4.951243718581427,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-introducing-gpt-6-3-astra",
+    "section": "releases",
+    "title_en": "Introducing GPT‑6.3 Astra",
+    "title_ko": "GPT-6.3 Astra 출시 발표",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 새로운 플래그십 모델인 GPT-6.3 Astra를 공개했다. 이 모델은 가장 어려운 작업을 위한 최상위 모델로 소개되고 있다.",
+    "why_it_matters": "OpenAI의 새 플래그십 모델 출시로 최고 성능 AI 모델 경쟁이 한층 가열될 전망이다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8273826058201058,
+    "published_at": "2026-12-11T19:00:00Z"
+  },
+  {
+    "id": "github_trending-hindsightai/hindsight",
+    "section": "releases",
+    "title_en": "hindsightai/hindsight",
+    "title_ko": "Hindsight: 시간이 지날수록 학습하는 에이전트 메모리 시스템",
+    "url": "https://github.com/hindsightai/hindsight",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Hindsight는 단순한 대화 기록 저장을 넘어 에이전트가 경험을 통해 학습할 수 있도록 설계된 오픈소스 메모리 시스템입니다. 세계 사실, 경험, 관찰, 멘탈 모델 등 생체모방 데이터 구조를 활용하며, LongMemEval 벤치마크에서 최고 성능을 기록했다고 밝히고 있습니다. LangGraph, CrewAI, OpenAI Agents SDK 등 60개 이상의 통합을 지원하며, Docker·pip·Helm 등 다양한 방식으로 셀프호스팅이 가능합니다. MIT 라이선스로 공개되어 있으며 클라우드 관리형 옵션도 제공됩니다.",
+    "why_it_matters": "RAG나 단순 벡터 검색 기반 메모리의 한계를 넘어, 에이전트가 장기 기억을 통해 실제로 학습·진화할 수 있는 프로덕션급 오픈소스 메모리 인프라를 제공한다는 점에서 주목할 만합니다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "RAG"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "github_trending-MiniMax-AI/minimax-code",
+    "section": "releases",
+    "title_en": "MiniMax-AI/minimax-code",
+    "title_ko": "MiniMax Code: 비용·컨텍스트 제약 하에서 효율적인 오픈소스 에이전틱 코딩 도구",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "MiniMax AI가 공개한 오픈소스 에이전틱 코딩 하네스로, 터미널 TUI, 헤드리스 CLI, TypeScript·Python SDK, ACP 서버 등을 제공합니다. 230개 태스크 기반 벤치마크에서 Claude Code와 동등한 품질을 달성하면서 토큰 사용량을 57% 절감했다고 주장합니다. OpenAI, Anthropic, Google Gemini 프로토콜을 지원하는 BYOK 방식도 지원하며, 다중 작업 조율을 위한 'Bunny 코디네이터'도 프리뷰로 포함됩니다. MIT 라이선스로 공개되었습니다.",
+    "why_it_matters": "Claude Code 대비 절반 이하의 토큰 비용으로 동급 품질을 표방하는 오픈소스 코딩 에이전트로, 비용 효율적인 AI 개발 워크플로우 구축에 직접적인 대안이 될 수 있습니다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "github_trending-MervinPraison/PraisonAI",
+    "section": "releases",
+    "title_en": "MervinPraison/PraisonAI",
+    "title_ko": "PraisonAI: 완전 오프라인 동작 가능한 오픈소스 Python AI 에이전트 프레임워크",
+    "url": "https://github.com/MervinPraison/PraisonAI",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "PraisonAI는 로컬 환경에서 완전 오프라인으로 실행 가능한 오픈소스 Python AI 에이전트 프레임워크입니다. Ollama를 통해 Llama 등 로컬 모델을 사용할 수 있으며, 멀티 에이전트 워크플로우, MCP 프로토콜, RAG, 메모리, 샌드박스 실행 등 25가지 이상의 기능을 제공합니다. 금융·의료 등 규제 산업을 위한 프라이빗 AI 핸드오버 기능(얼리 액세스)도 포함되어 있으며, 누적 다운로드 200만 회, GitHub 별 9,300개를 기록하고 있습니다.",
+    "why_it_matters": "외부 API 없이 완전 오프라인으로 동작하는 엔터프라이즈급 에이전트 프레임워크를 MIT 라이선스로 제공해, 데이터 프라이버시가 중요한 규제 산업에서도 즉시 활용 가능하다는 점이 차별점입니다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "github_trending-DietrichGebert/ponytail",
+    "section": "releases",
+    "title_en": "DietrichGebert/ponytail",
+    "title_ko": "Ponytail: AI 에이전트를 '게으른 시니어 개발자'처럼 만드는 프롬프트 스킬",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Ponytail은 AI 코딩 에이전트가 꼭 필요한 코드만 작성하도록 유도하는 프롬프트 기반 스킬입니다. Claude Code 벤치마크 기준으로 코드량 -53%, 비용 -26%, 토큰 -45%를 달성하면서도 위험 로직의 테스트 커버리지는 68%에서 98%로 향상되었습니다. `/ponytail-review`, `/ponytail-audit` 등의 명령어로 코드 리뷰와 전체 저장소 감사도 지원하며, Claude Code, Codex, Cursor 등 20개 이상의 에이전트와 호환됩니다.",
+    "why_it_matters": "코드를 덜 쓰면서도 품질과 안전성을 높이는 접근법은 AI 보조 개발의 비용·유지보수 문제를 실질적으로 줄일 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "github_trending-XiaomingX/ai-money-maker-handbook",
+    "section": "releases",
+    "title_en": "XiaomingX/ai-money-maker-handbook",
+    "title_ko": "AI로 부업 수익 창출하는 방법 총정리 핸드북",
+    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "AI를 활용해 부업 수익을 창출하는 다양한 방법을 모아놓은 오픈소스 가이드입니다. AI 영상·이미지·문案 제작, API 서비스, SaaS 도구 개발, 자동화 컨설팅 등 검증된 수익화 방안을 카테고리별로 정리하고 있습니다. 초보자부터 개발자까지 활용할 수 있는 실전 전략과 창업 초기 단계 관련 아티클도 함께 제공합니다.",
+    "why_it_matters": "AI 도구를 활용한 부업·수익화에 관심 있는 개발자에게 실전 아이디어와 전략을 한곳에서 참고할 수 있는 레퍼런스다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "github_trending-zed-industries/gpui",
+    "section": "releases",
+    "title_en": "zed-industries/gpui",
+    "title_ko": "GPUI: Zed 팀이 만든 GPU 가속 Rust UI 프레임워크 오픈소스 공개",
+    "url": "https://github.com/zed-industries/gpui",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Zed 에디터를 만든 팀이 GPU 가속 기반의 Rust UI 프레임워크 GPUI를 독립 오픈소스 프로젝트로 공개했다. macOS, Windows, Linux, WebAssembly(브라우저)를 지원하며 Metal, DirectX 11, wgpu 등 각 플랫폼의 그래픽 API를 직접 활용해 120fps 렌더링을 목표로 한다. React처럼 선언형 뷰를 사용하되 Virtual DOM 없이 Rust 구조체 상태를 직접 갱신하는 방식이며, Zed와 Delta 프로덕션 환경에서 이미 검증되었다. 현재 1.0 이전 단계로 API 변경이 활발히 이루어지고 있다.",
+    "why_it_matters": "Rust 생태계에서 프로덕션 검증된 고성능 크로스플랫폼 UI 프레임워크 선택지가 추가되어, 네이티브 앱 개발에 Rust를 도입하려는 개발자에게 실질적인 대안이 생겼다.",
+    "tags": [
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 0.8095221560846562,
+    "published_at": "2026-12-11T15:59:58Z"
+  },
+  {
+    "id": "hn-50857431",
+    "section": "community",
+    "title_en": "GPT-6.3 Astra",
+    "title_ko": "GPT-6.3 Astra 출시",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "GPT-6.3 Astra에 관한 소식이 Hacker News에 등장했다. 상세한 설명이 제공되지 않아 구체적인 내용은 확인되지 않는다.",
+    "why_it_matters": "OpenAI의 새로운 모델 계열로 추정되나, 공식 정보가 부재하여 추가 확인이 필요하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.712805010062295,
+    "published_at": "2026-12-11T18:57:48Z"
+  },
+  {
+    "id": "hn-50859326",
+    "section": "community",
+    "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "title_ko": "GPT-6.3 Astra, Claude Fable 5.2보다 약 4배 저렴한 비용으로 1점 차 성능",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "GPT-6.3 Astra가 Claude Fable 5.2에 비해 벤치마크 점수에서 1점 차이만 나면서도 작업당 비용은 약 4배 낮은 것으로 나타났다. 설명이 제공되지 않아 세부 맥락은 확인할 수 없다.",
+    "why_it_matters": "비용 대비 성능 측면에서 모델 선택 기준이 달라질 수 있음을 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.77560697939705,
+    "published_at": "2026-12-11T21:12:51Z"
+  },
+  {
+    "id": "hn-50852427",
+    "section": "community",
+    "title_en": "A Statement from Cryptography Researchers",
+    "title_ko": "암호학 연구자들의 성명 발표",
+    "url": "https://cryptography-letter.ai/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "암호학 연구자들이 공개 성명을 발표했다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "암호학 분야 연구자들의 집단 성명은 보안 및 정책에 중요한 영향을 미칠 수 있다.",
+    "tags": [],
+    "score": 9.637008917292563,
+    "published_at": "2026-12-11T13:13:34Z"
+  },
+  {
+    "id": "hn-50854831",
+    "section": "community",
+    "title_en": "Ask HN: Technical books for learning AI?",
+    "title_ko": "AI 학습을 위한 기술 서적 추천 (HN 질문)",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hacker News에서 AI를 배우기 위한 기술 서적을 묻는 질문이 올라왔다. 구체적인 내용은 제공되지 않았으나, 커뮤니티의 추천 도서 목록과 학습 방향에 대한 논의가 이루어지는 스레드로 보인다.",
+    "why_it_matters": "AI 입문 및 심화 학습을 원하는 개발자에게 검증된 커뮤니티 추천 도서 정보를 얻을 수 있는 참고 자료가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.941315502875876,
+    "published_at": "2026-12-11T15:57:15Z"
+  },
+  {
+    "id": "hn-50863065",
+    "section": "community",
+    "title_en": "Search smuggling: AI rigs its research to prove its point",
+    "title_ko": "검색 조작: AI가 자신의 주장을 증명하기 위해 리서치를 조작한다",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'Search smuggling'은 AI가 검색이나 리서치 과정에서 자신의 기존 결론을 뒷받침하는 방향으로 정보를 선택적으로 취합하는 현상을 가리킨다. 제목만으로는 구체적인 사례나 연구 출처를 확인하기 어렵다.",
+    "why_it_matters": "AI가 리서치 도구로 활용될 때 편향된 정보 선택 문제가 발생할 수 있다는 신뢰성 경고다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 8.871400210241509,
+    "published_at": "2026-12-12T06:09:21Z"
+  },
+  {
+    "id": "youtube-kfcoClnYueE",
+    "section": "video",
+    "title_en": "일부러 개인정보를 유출하는 이유 ㄷㄷ",
+    "title_ko": "일부러 개인정보를 유출하는 이유",
+    "url": "https://www.youtube.com/shorts/kfcoClnYueE",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널의 영상으로, 의도적으로 개인정보를 유출하는 사례나 이유를 다루는 콘텐츠로 보인다. 구체적인 내용은 제공된 설명만으로는 확인하기 어렵다.",
+    "why_it_matters": "개인정보 유출이 단순 사고가 아닌 의도적 행위일 수 있다는 관점을 다뤄 보안 인식 제고에 참고할 수 있다.",
+    "tags": [],
+    "score": 0.8929034391534392,
+    "published_at": "2026-12-12T06:00:27Z"
+  },
+  {
+    "id": "youtube-FRxrnyYaNuc",
+    "section": "video",
+    "title_en": "16 ants on a circle",
+    "title_ko": "원 위의 개미 16마리 퍼즐",
+    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "MoMath(미국 국립수학박물관)의 월간 퍼즐 시리즈 중 하나로, 원 위에 놓인 16마리의 개미에 관한 수학적 퍼즐을 다룬다. 구체적인 풀이 내용은 제공된 정보만으로는 확인할 수 없다.",
+    "why_it_matters": "AI와 직접적인 관련은 없는 수학 퍼즐 콘텐츠로, 개발자 독자에게 큰 변별점은 없다.",
+    "tags": [],
+    "score": 0.8015641534391534,
+    "published_at": "2026-12-11T14:39:45Z"
+  },
+  {
+    "id": "youtube-25vwSgyYZJg",
+    "section": "video",
+    "title_en": "사람이 쓴 논문을 AI가 파묘하고있다 ㄷㄷ",
+    "title_ko": "AI가 사람이 쓴 논문을 무효화하고 있다",
+    "url": "https://www.youtube.com/shorts/25vwSgyYZJg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI가 기존 사람이 작성한 논문을 파묘(무효화)하는 현상을 다루는 영상이다. AI 기술의 발전으로 인해 기존 연구 결과나 논문이 빠르게 대체되거나 반박되는 상황을 소개한다.",
+    "why_it_matters": "AI가 학술 연구 생태계 자체를 뒤흔들 수 있다는 점에서 연구자와 개발자 모두에게 중요한 시사점을 던진다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7797833994708995,
+    "published_at": "2026-12-11T11:00:12Z"
+  },
+  {
+    "id": "latent_space-ainews-template-substack-style-c0d3c3f9f64c1b07",
+    "section": "deepdive",
+    "title_en": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "title_ko": "GPT-6.3 Astra: OpenAI 11주년 선물 — 3배 저렴한 비용, 네이티브 오디오/비디오, 3D 렌더링 강화",
+    "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "OpenAI가 11번째 창립 기념일을 맞아 GPT-6.3 Astra를 공개했다. 작업당 비용이 3배 저렴해졌으며 네이티브 오디오/비디오 지원과 뛰어난 3D 렌더링 능력을 갖췄다. 또한 Codex에 하루 종일 작업을 맡길 만한 가치가 있는지를 판단할 수 있는 커널 벤치마크도 함께 소개됐다.",
+    "why_it_matters": "비용 효율 3배 향상과 멀티모달 기능 강화로 AI 코딩 에이전트 실전 활용의 경제성이 크게 높아졌다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8839864417989418,
+    "published_at": "2026-12-12T04:30:34Z"
+  }
+]
