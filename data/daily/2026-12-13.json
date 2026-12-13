@@ -1,0 +1,315 @@
+[
+  {
+    "id": "hf-2612.17181",
+    "section": "papers",
+    "title_en": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "title_ko": "3D 코딩: 기초, 표현, 방법론, 벤치마크 및 응용",
+    "url": "https://huggingface.co/papers/2612.17181",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "현대 3D 생성 모델은 메시, 레이디언스 필드, 가우시안 스플랫을 생성하지만 편집·시뮬레이션·제조에 필요한 명시적 구조가 부족하다. 3D 코딩은 공간·동적 콘텐츠를 실행 가능한 프로그램으로 표현하며, 스케치·파라메트릭 CAD·절차적 지오메트리·셰이더·물리 기반 아티큘레이션 등을 포괄한다. 이 논문은 3D 코딩에 대한 통합 분류 체계를 제시하고, 50개 데이터셋과 71개 벤치마크를 목록화하며, 보고된 점수 비교를 어렵게 만드는 4가지 요인과 반사실적 평가 프로토콜을 제안한다.",
+    "why_it_matters": "3D 생성 AI를 편집 가능하고 제조·로보틱스에 실제 활용 가능한 수준으로 끌어올리기 위한 첫 통합 프레임워크로, 연구 커뮤니티의 파편화된 평가 기준 문제를 정면으로 다룬다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.890349128221754,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.14777",
+    "section": "papers",
+    "title_en": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "title_ko": "Object Anchor: 인스턴스 중심의 생성형 비디오 렌더링 스케일링",
+    "url": "https://huggingface.co/papers/2612.14777",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Object Anchor는 3D 렌더링을 포토리얼한 비디오로 변환하는 생성형 렌더링 프레임워크로, 각 객체에 고정된 공간 앵커를 부여해 뷰와 시간에 걸친 일관된 객체 외관을 유지한다. 핵심 기술인 InstRoPE는 기존 회전 위치 임베딩에 인스턴스 ID와 6-DoF 카메라-앵커 변환을 추가해 객체 중심 좌표계에서 일관된 어텐션 추론을 가능하게 한다. 학습 및 평가를 위해 실내 장면의 인스턴스 수준 메시와 애너테이션을 포함한 HyperScene 데이터셋도 구축했으며, MiniMax-H3와 Wan2.1-I2V-14B 모델에서 PROWBench 기준 오픈소스 모델 중 최고 수준의 객체 일관성을 달성했다.",
+    "why_it_matters": "3D 그래픽의 공간 제어와 비디오 생성 모델의 사실성을 결합하면서 객체 일관성 문제를 해결해, 생성형 렌더링 분야의 실용성을 크게 높인다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 5.543294782270004,
+    "published_at": "2026-12-08T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.17246",
+    "section": "papers",
+    "title_en": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "title_ko": "대형 파운데이션 모델의 잠재 지식 이해와 활용",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "대형 파운데이션 모델(LFM)은 항상 표현하거나 신뢰성 있게 사용하지 않는 지식을 내부에 보유한다. 이 연구는 '잠재 지식'을 특정 태스크·접근 조건에서 표현이나 사용이 제한된 학습 정보로 정의하고, 그 형성·조직 방식을 추적한다. 행동 비교, 프로브, 개입 실험 등 다양한 방법론을 통해 모델이 실제로 해당 지식을 활용하는지 여부를 검증하는 프레임워크를 제시한다. 지식 유도(elicitation)와 새로운 학습의 구별, 아키텍처 변화에 따른 추적 등 미해결 과제도 함께 논의한다.",
+    "why_it_matters": "LLM이 '알고 있으나 말하지 않는' 지식의 메커니즘을 체계적으로 분석함으로써, 모델 신뢰성·해석 가능성·에이전트 활용 연구의 이론적 토대를 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.477336814478207,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.17172",
+    "section": "papers",
+    "title_en": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "title_ko": "PyRUA-Coder 1.0: 실시간 오픈월드 로봇 제어 에이전트",
+    "url": "https://huggingface.co/papers/2612.17172",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "PyRUA-Coder 1.0은 코드 기반 액션 표현과 'Residual Contextual Reasoning(RCR)'을 결합한 27B 오픈 로봇 에이전트다. 명시적 추론 대신 코드 라인에 의미 주석을 추가하는 방식으로, 동일 크기 추론 에이전트 대비 토큰 소비를 18~45배 줄이면서 추론 속도 약 1초/턴을 달성했다. 5개 시뮬레이션 벤치마크에서 최강 비전-언어-액션 모델의 3.8배 성능(57.1% 성공률)을 기록하고, 처음 보는 실물 듀얼암 로봇에도 제로샷으로 실시간 동작한다.",
+    "why_it_matters": "명시적 추론 없이도 코드 표현만으로 실시간·제로샷 로봇 제어가 가능함을 입증해, 오픈월드 로봇 에이전트의 실용화 가능성을 크게 높였다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 5.382026634673881,
+    "published_at": "2026-12-09T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.15631",
+    "section": "papers",
+    "title_en": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "title_ko": "Qwen-SVG: 코드 표현을 통한 통합 비전-언어-오디오 생성",
+    "url": "https://huggingface.co/papers/2612.15631",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Qwen-SVG는 텍스트, 이미지, 비디오, 오디오 생성을 단일 코드 생성 문제로 통합한 모델이다. SVG 경로·그래디언트로 이미지를, JavaScript 렌더러와 MDCT 기반 CodeAudio로 음성·효과음·음악을 표현한다. 9가지 멀티모달 태스크에서 공통 코드 생성 프레임워크의 유효성을 검증했다.",
+    "why_it_matters": "코드를 공유 표현으로 삼아 멀티모달 생성을 단일 프레임워크로 통합한 접근은 LLM 기반 멀티모달 연구의 새로운 방향을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.1588830833596715,
+    "published_at": "2026-12-08T19:00:00Z"
+  },
+  {
+    "id": "github_trending-zed-industries/gpui",
+    "section": "releases",
+    "title_en": "zed-industries/gpui",
+    "title_ko": "GPUI: Zed가 만든 Rust용 GPU 가속 오픈소스 UI 프레임워크",
+    "url": "https://github.com/zed-industries/gpui",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "GPUI는 Zed 에디터 팀이 개발한 Rust용 GPU 가속 UI 프레임워크로, macOS·Windows·Linux·WebAssembly(브라우저)를 지원합니다. Metal, DirectX 11, wgpu 등 각 플랫폼의 그래픽 API를 직접 사용해 120fps 렌더링을 목표로 하며, React와 유사한 선언형 뷰 방식을 Virtual DOM 없이 구현합니다. Apache-2.0 라이선스로 공개되어 있으며, 현재 Zed와 Delta 프로젝트에서 실제 프로덕션에 사용 중입니다.",
+    "why_it_matters": "Rust 생태계에서 프로덕션 검증된 고성능 크로스플랫폼 UI 프레임워크가 오픈소스로 독립 분리되어 Rust 앱 개발 선택지가 넓어졌다.",
+    "tags": [
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 0.8050512566137566,
+    "published_at": "2026-12-12T15:14:54Z"
+  },
+  {
+    "id": "github_trending-BaaRai/ARTEX",
+    "section": "releases",
+    "title_en": "BaaRai/ARTEX",
+    "title_ko": "ARTEX: LLM 기반 자율 침투 테스트 플랫폼",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "ARTEX는 셀프 호스팅 방식의 LLM 구동 자율 침투 테스트 플랫폼으로, 단순 채팅 래퍼가 아닌 플래너-워커 멀티 에이전트 구조로 실제 도구를 실행합니다. 이중 그래프(자산 그래프 + 탐색 그래프) 아키텍처를 통해 모든 취약점 발견 사항을 실제 HTTP 트래픽 증거와 연결해 감사 추적을 제공합니다. Anthropic, OpenAI 호환 엔드포인트, 로컬 Ollama 등 다양한 LLM을 지원하며, 인간 개입 승인 게이트·스코프 제어·토큰 예산 등 자율성 제어 기능도 갖추고 있습니다. AGPL-3.0 오픈소스로, Autumn-27/ARTEX의 커뮤니티 계속 프로젝트입니다.",
+    "why_it_matters": "LLM 에이전트가 실제 보안 도구를 자율 실행하고 증거 기반 취약점 보고서를 생성하는 오픈소스 침투 테스트 자동화 플랫폼으로, AI 에이전트의 실용적 보안 적용 사례를 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.8050512566137566,
+    "published_at": "2026-12-12T15:14:54Z"
+  },
+  {
+    "id": "github_trending-NousResearch/hermes-agent",
+    "section": "releases",
+    "title_en": "NousResearch/hermes-agent",
+    "title_ko": "NousResearch, 자가 학습 AI 에이전트 'Hermes Agent' 오픈소스 공개",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Nous Research가 자기 개선 루프를 내장한 AI 에이전트 Hermes Agent를 MIT 라이선스로 오픈소스 공개했다. 경험을 통해 스킬을 생성·개선하고, 세션 간 대화 기억을 유지하며, Telegram·Discord·Slack 등 다양한 메시징 플랫폼과 연동된다. OpenAI, Anthropic, OpenRouter 등 300개 이상의 LLM 모델을 지원하며, $5짜리 VPS부터 GPU 클러스터까지 다양한 환경에서 실행 가능하다. 병렬 서브에이전트 실행, 크론 스케줄링, MCP 통합 등 고급 기능도 갖추고 있다.",
+    "why_it_matters": "자가 학습 루프와 멀티플랫폼 지원을 갖춘 오픈소스 에이전트 프레임워크로, 개발자가 직접 배포·확장 가능한 프로덕션급 AI 에이전트를 구축하는 현실적인 선택지가 될 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.8050512566137566,
+    "published_at": "2026-12-12T15:14:54Z"
+  },
+  {
+    "id": "github_trending-DietrichGebert/ponytail",
+    "section": "releases",
+    "title_en": "DietrichGebert/ponytail",
+    "title_ko": "Ponytail: AI 에이전트를 '게으른 시니어 개발자'처럼 만드는 프롬프트 스킬",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Ponytail은 AI 코딩 에이전트가 불필요한 코드를 작성하지 않도록 유도하는 프롬프트 기반 스킬입니다. Claude Code 등 20개 이상의 에이전트를 지원하며, 벤치마크 기준 코드량 53% 감소, 비용 26% 절감, 소요 시간 41% 단축 효과를 보였습니다. 기존 코드·표준 라이브러리·플랫폼 기능을 먼저 활용하고, 꼭 필요한 최소한의 코드만 작성하는 '사다리 원칙'을 적용합니다. /ponytail-review, /ponytail-audit 등 다양한 명령어로 코드 리뷰와 레포지토리 감사도 지원합니다.",
+    "why_it_matters": "LLM 기반 코딩 에이전트의 과도한 코드 생성 문제를 프롬프트 하나로 실질적으로 줄여, 비용·품질·보안을 동시에 개선할 수 있다는 점에서 실무 활용 가치가 높습니다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.8050512566137566,
+    "published_at": "2026-12-12T15:14:54Z"
+  },
+  {
+    "id": "github_trending-twobirdsfly/Hentai-Park",
+    "section": "releases",
+    "title_en": "twobirdsfly/Hentai-Park",
+    "title_ko": "Hentai-Park: 크로스플랫폼 성인 콘텐츠 통합 클라이언트",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Hentai-Park는 이미지, 영상, ASMR, 소설, 게임 등 다양한 성인 콘텐츠를 한곳에서 검색·열람할 수 있는 오픈소스 클라이언트입니다. Android(권장), iOS, Windows 등 멀티 플랫폼을 지원하며, 오프라인 다운로드·구독 추적·개인정보 보호 기능을 제공합니다. AGPL-3.0 라이선스로 공개되어 있으며, 콘텐츠는 제3자 사이트에서 가져옵니다.",
+    "why_it_matters": "AI 개발 주제와 직접적인 관련이 없는 성인 콘텐츠 집계 앱으로, 개발자 커뮤니티 참고 가치가 낮습니다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.8050512566137566,
+    "published_at": "2026-12-12T15:14:54Z"
+  },
+  {
+    "id": "openai_blog-introducing-gpt-6-3-astra",
+    "section": "releases",
+    "title_en": "Introducing GPT‑6.3 Astra",
+    "title_ko": "GPT‑6.3 Astra 출시 발표",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 새로운 플래그십 모델인 GPT‑6.3 Astra를 공개했다. 이 모델은 가장 까다로운 작업을 위해 설계된 최상위 모델로 소개되었다.",
+    "why_it_matters": "OpenAI의 새로운 플래그십 모델 출시로 AI 성능의 새로운 기준이 제시될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6845254629629629,
+    "published_at": "2026-12-11T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-mozilla-firefox-security",
+    "section": "releases",
+    "title_en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "title_ko": "Mozilla, GPT-6 Cyber로 Firefox 버그 146개 발견",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Mozilla는 GPT-6 Cyber를 활용한 약 3주간의 테스트를 통해 Firefox에서 146개의 버그를 발견했다. 브라우저 엔지니어들이 발견된 내용을 검토하고 수정 사항이 사용자에게 전달되기 전에 직접 검증한다.",
+    "why_it_matters": "LLM 기반 사이버 보안 도구가 실제 대규모 오픈소스 프로젝트의 버그 탐지에 실질적 성과를 낸 첫 사례로, AI 활용 보안 테스트의 가능성을 입증한다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.5714302248677249,
+    "published_at": "2026-12-11T00:00:00Z"
+  },
+  {
+    "id": "hn-50867875",
+    "section": "community",
+    "title_en": "The abc conjecture [pdf]",
+    "title_ko": "abc 추측 [PDF]",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "abc 추측에 관한 PDF 문서가 공유되었다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "수학의 미해결 난제 중 하나인 abc 추측에 관한 자료로, 수학 및 암호학 분야 종사자에게 관심 대상이 될 수 있다.",
+    "tags": [],
+    "score": 10.476669560574283,
+    "published_at": "2026-12-12T18:11:14Z"
+  },
+  {
+    "id": "hn-50872883",
+    "section": "community",
+    "title_en": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "title_ko": "전자기 오류 주입으로 스마트홈 기기 펌웨어 추출하기",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "전자기 오류 주입(EMFI) 기법을 활용해 스마트홈 기기의 펌웨어를 추출하는 방법을 다룬 글이다. 이 기술은 하드웨어 보안 연구에서 사용되는 고급 공격 기법 중 하나다.",
+    "why_it_matters": "IoT 및 스마트홈 기기의 하드웨어 수준 보안 취약점을 이해하는 데 중요한 실전 사례다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 6.7899601708972535,
+    "published_at": "2026-12-13T04:34:55Z"
+  },
+  {
+    "id": "youtube-kEWVKWukX-I",
+    "section": "video",
+    "title_en": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+    "title_ko": "GPT-6.3 Astra·나노바나나3·Anthropic 모델7 등 최신 AI 소식 총정리",
+    "url": "https://www.youtube.com/watch?v=kEWVKWukX-I",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "GPT-6.3 Astra, 나노바나나 3, Anthropic의 새 모델(model 7), Claude Duet, Muse 한국 출시, 뇌 신호를 읽는 AI, MAI 신모델 등 다양한 AI 관련 최신 소식을 다루는 IT 뉴스 영상이다. 구체적인 세부 내용은 영상 본문에서 확인할 수 있다.",
+    "why_it_matters": "LLM 및 AI 에이전트 분야의 신규 모델·서비스 출시 동향을 한눈에 파악할 수 있는 종합 뉴스 큐레이션이다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.9244907407407408,
+    "published_at": "2026-12-13T11:18:51Z"
+  },
+  {
+    "id": "youtube-kfcoClnYueE",
+    "section": "video",
+    "title_en": "일부러 개인정보를 유출하는 이유 ㄷㄷ",
+    "title_ko": "일부러 개인정보를 유출하는 이유",
+    "url": "https://www.youtube.com/shorts/kfcoClnYueE",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 개인정보를 의도적으로 유출하는 사례 또는 개념을 다루는 영상이다. 구체적인 내용은 영상 본문에서 확인할 수 있으며, AI 및 보안 관련 주제를 다루는 것으로 보인다.",
+    "why_it_matters": "개인정보 보안과 AI 활용의 경계에 대한 인식을 높이는 데 참고할 수 있다.",
+    "tags": [],
+    "score": 0.7500462962962963,
+    "published_at": "2026-12-12T06:00:27Z"
+  },
+  {
+    "id": "youtube-FRxrnyYaNuc",
+    "section": "video",
+    "title_en": "16 ants on a circle",
+    "title_ko": "원 위의 개미 16마리 퍼즐",
+    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "미국 수학 박물관(MoMath)의 월간 수학 퍼즐 시리즈 중 하나로, 원 위에 놓인 16마리의 개미에 관한 문제를 다룬다.",
+    "why_it_matters": "AI와 직접적인 관련은 없으나, 논리·수학적 사고력을 키우는 퍼즐 콘텐츠로 개발자의 문제 해결 능력 향상에 참고할 수 있다.",
+    "tags": [],
+    "score": 0.6587070105820105,
+    "published_at": "2026-12-11T14:39:45Z"
+  },
+  {
+    "id": "simon_willison-sign-in-with-bluesky",
+    "section": "deepdive",
+    "title_en": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "title_ko": "Datasette에 Bluesky 로그인 기능 추가 — AT Protocol 인증 플러그인 소개",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Datasette용 신규 플러그인 `datasette-auth-atproto`가 출시되어 Bluesky 또는 AT Protocol 기반 ID로 로그인하는 기능을 지원한다. 기존 GitHub OAuth 플러그인과 달리 별도의 서드파티 OAuth 제공자 설정 없이 플러그인 설치만으로 바로 동작한다. 영상에서는 해당 플러그인과 함께 Datasette의 권한(Permissions) 시스템도 함께 소개한다.",
+    "why_it_matters": "서드파티 OAuth 설정 없이 Bluesky ID만으로 Datasette 인증을 구현할 수 있어 셀프호스팅 데이터 공유 환경의 접근 제어가 크게 간편해진다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.8566369047619047,
+    "published_at": "2026-12-12T23:54:53Z"
+  }
+]
