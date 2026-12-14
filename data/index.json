@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-14",
+    "total": 20,
+    "counts": {
+      "community": 4,
+      "deepdive": 1,
+      "papers": 5,
+      "releases": 7,
+      "video": 3
+    }
+  },
+  {
     "date": "2026-12-13",
     "total": 18,
     "counts": {
