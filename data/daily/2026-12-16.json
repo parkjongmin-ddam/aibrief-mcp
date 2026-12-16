@@ -1,361 +1,368 @@
 [
   {
-    "id": "hf-2612.18501",
+    "id": "hf-2612.22573",
     "section": "papers",
-    "title_en": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "title_ko": "OpenPhysics-Bench: 물리학 프론티어에서 자율 AI 연구 능력 측정",
-    "url": "https://huggingface.co/papers/2612.18501",
+    "title_en": "360°-JEPA: Latent Prediction Is All You Need",
+    "title_ko": "360°-JEPA: 잠재 예측만으로 파노라마 시각 인코더 적응",
+    "url": "https://huggingface.co/papers/2612.22573",
     "sources": [
       "hf"
     ],
-    "summary_ko": "OpenPhysics-Bench는 물리학 7개 하위 분야에 걸친 50개 연구 과제(41개 미해결 문제 포함)로 구성된 벤치마크로, 자율 AI 에이전트가 미지의 최적 해가 없는 오픈 문제에서 과학적 진전을 이룰 수 있는지 측정한다. 20가지 모델-하네스 구성으로 1,200회 자율 연구 실행(과제당 6시간)을 진행한 결과, AI 에이전트는 41개 미해결 문제 중 30개에서 기존 연구 참조치를 뛰어넘었다. 실험을 통해 독립 검증된 35개의 새로운 과학적 결과가 도출됐으며, 여기에는 양자 오류 정정 코드 테이블 최적 거리 확립, 주기적 삼체 궤도 존재 증명, 맥스웰이 추측한 것보다 많은 평형점을 가진 5개 등전하 배치 구성 등이 포함된다.",
-    "why_it_matters": "자율 AI 에이전트가 미해결 물리학 연구 문제에서 실질적이고 검증 가능한 과학적 진전을 이룰 수 있음을 처음으로 체계적으로 입증한 벤치마크다.",
+    "summary_ko": "360°-JEPA는 수정되지 않은 시각 인코더를 레이블 없는 360° 파노라마에 적응시키는 방법으로, 물리적 광선 정렬을 기반으로 모멘텀 티처의 표현을 예측하는 단순한 목표 함수를 사용한다. 85,000장의 파노라마를 단 1.5 GPU-시간에 처리하며, DINOv3-L 기준으로 극점 의미론적 보존을 두 배 이상 개선하고 깊이 정확도를 10포인트 이상 향상시킨다. 16개의 다양한 사전학습 백본 중 15개에서 회전 세그멘테이션 성능을 개선하며, 21M~6.7B 파라미터의 6가지 DINOv3 모델에서 단조롭게 성능이 향상된다. 또한 14개 트랙의 파노라마 표현 평가 벤치마크인 360RepBench도 함께 소개한다.",
+    "why_it_matters": "추가 아키텍처 변경 없이 기존 시각 인코더를 파노라마 도메인에 효율적으로 적응시킬 수 있어, 자율주행·VR 등 360° 비전 응용에서 즉시 활용 가능성이 높다.",
     "tags": [
-      "에이전트"
+      "LLM"
     ],
-    "score": 5.61512051684126,
-    "published_at": "2026-12-10T19:00:00Z"
+    "score": 5.859812404361672,
+    "published_at": "2026-12-13T19:00:00Z"
   },
   {
-    "id": "hf-2612.19038",
+    "id": "hf-2612.22396",
     "section": "papers",
-    "title_en": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-    "title_ko": "ArcheOne-3D: 자연어 명령으로 3D 객체를 정밀하게 위치 추적하는 멀티모달 LLM",
-    "url": "https://huggingface.co/papers/2612.19038",
+    "title_en": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "title_ko": "HiDream Video: 물리적 인과 지능을 갖춘 차세대 영상 생성 모델",
+    "url": "https://huggingface.co/papers/2612.22396",
     "sources": [
       "hf"
     ],
-    "summary_ko": "ArcheOne-3D는 기존 2D 중심의 멀티모달 LLM 패러다임을 확장하여, 이미지와 자연어 명령을 입력받아 3D 바운딩 박스를 직접 출력하는 3D 네이티브 모델이다. 858K 이미지·깊이 맵, 469만 개 3D 박스, 850만 개 명령-응답 쌍으로 구성된 대규모 데이터셋을 구축해 학습에 활용했다. 7가지 명령 유형과 4개 그라운딩 벤치마크에서 기존 단안 3D 그라운딩 전문 모델을 능가했으며, RoboTwin2.0 로봇 작업에서 성공률을 4.2% 향상시켰다.",
-    "why_it_matters": "자연어 명령 기반 3D 객체 인식 능력은 로봇·자율주행 등 물리 세계와 상호작용하는 AI 시스템의 공간 지능 발전에 직결된다.",
+    "summary_ko": "HiDream Video는 시각적 충실도를 넘어 물리적 역학과 인과적 결과를 충실히 재현하는 영상 생성 모델 시리즈다. HiDream-O1-Video는 다단계 인과 바인딩과 멀티모달 강화학습을 통해 1080p, 5~20초 영상을 생성하며 VBench 리더보드에서 총점 89.74로 1위를 기록했다. HiDream-A1은 에이전트 기반 접근으로 코딩 에이전트가 실행 가능한 환경을 구성하고 엔티티 상태·물리 파라미터·행동 규칙을 수정하며 지속적인 월드 상태를 유지한다. 평가를 위해 38개 태스크 패밀리, 1,064개 에피소드로 구성된 API World Bench도 새롭게 공개했다.",
+    "why_it_matters": "단순 화질 경쟁을 넘어 인과 추론과 에이전트 제어가 가능한 영상 생성 패러다임을 제시해, 시뮬레이션·게임·로보틱스 등 실세계 응용에 직접적인 영향을 미칠 수 있다.",
     "tags": [
       "LLM",
       "에이전트"
     ],
-    "score": 5.23410650459726,
-    "published_at": "2026-12-10T19:00:00Z"
-  },
-  {
-    "id": "hf-2612.21728",
-    "section": "papers",
-    "title_en": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-    "title_ko": "AuxGeoWAM: 보조 기하학적 디노이징을 활용한 로봇 조작 세계 행동 모델",
-    "url": "https://huggingface.co/papers/2612.21728",
-    "sources": [
-      "hf"
-    ],
-    "summary_ko": "AuxGeoWAM은 로봇 조작 학습을 위한 세계 행동 모델(WAM)에 보조 기하학 확산 트랜스포머를 추가해 시각적 특징 기반으로 XYZ 포인트 맵을 디노이징한다. 훈련 시에는 기하학적 그래디언트가 백본을 감독하지만, 추론 시에는 보조 브랜치를 제거해 추가적인 기하학 입력 없이도 성능을 유지한다. LIBERO에서 99.25%, RoboTwin 2.0에서 93.17% 성공률을 달성했으며, 실제 환경 픽앤플레이스 작업에서는 75.0%로 최강 베이스라인 대비 22.5%p 높은 성능을 기록했다.",
-    "why_it_matters": "추론 시 별도 센서 없이도 3D 기하학적 감독 효과를 훈련에만 활용해 로봇 조작 정책의 정밀도를 크게 향상시킨 실용적 접근법이다.",
-    "tags": [
-      "에이전트"
-    ],
-    "score": 4.7841896339182615,
+    "score": 5.02535169073515,
     "published_at": "2026-12-13T19:00:00Z"
   },
   {
-    "id": "hf-2612.19433",
+    "id": "hf-2612.22951",
     "section": "papers",
-    "title_en": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-    "title_ko": "OpenOCRv2: 오픈소스 범용 OCR 시스템의 2.0 시대를 향하여",
-    "url": "https://huggingface.co/papers/2612.19433",
+    "title_en": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "title_ko": "JiT-World: 사용자가 이동하는 곳마다 실시간으로 생성되는 에이전틱 월드 모델",
+    "url": "https://huggingface.co/papers/2612.22951",
     "sources": [
       "hf"
     ],
-    "summary_ko": "OpenOCRv2는 텍스트 감지와 인식을 결합한 범용 OCR 시스템으로, 1200만 장 이상의 다양한 이미지를 자동화된 데이터 엔진으로 처리해 9M+ 감지 이미지와 90M+ 인식 크롭을 구축했다. 50M 미만의 파라미터로 35개 태스크에서 8개 전용 OCR 시스템 및 7개 VLM과 비교해 AR 파이프라인이 29개 태스크에서 상위 3위 안에 드는 성능을 달성했다. 다국어 지원, 전체 페이지 OCR, 텍스트 그라운딩 등 다양한 인식 패러다임을 커버하면서도 빠른 추론 속도를 유지한다.",
-    "why_it_matters": "경량 파라미터로 VLM 수준의 OCR 정확도를 오픈소스로 달성해 엣지 디바이스 배포 가능성을 열었다는 점에서 실용적 가치가 높다.",
+    "summary_ko": "JiT-World는 사전에 제작된 세계 대신, 사용자가 이동하는 방향으로 실시간 세계를 생성하는 에이전틱 월드 모델이다. 코딩 에이전트가 3D 박스와 NPC 프로그램을 온디맨드로 구성하고, 스트리밍 비디오 모델이 2D 박스를 기반으로 시각적 디테일을 렌더링하는 방식으로 두 접근법을 결합했다. 2D 박스는 실제 영상에서 추적 가능하므로, 고비용의 3D 어노테이션 없이도 비디오 모델 학습이 가능하다. 실험 결과, 온디맨드 세계 생성, 지속적인 NPC 상호작용, 시야 밖 동역학을 하나의 탐험 가능한 세계로 통합하는 데 성공했다.",
+    "why_it_matters": "비디오 모델과 코딩 에이전트의 한계를 각각 보완해 실시간 오픈월드 생성이라는 새로운 가능성을 열었으며, 향후 더 강력한 에이전트·비디오 모델 발전에 따라 직접적인 성능 향상이 기대된다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.970291913552122,
+    "published_at": "2026-12-13T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.11004",
+    "section": "papers",
+    "title_en": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "title_ko": "AV-DuplexBench: 풀-듀플렉스 오디오-비주얼 대화의 상호작용 동역학 벤치마크",
+    "url": "https://huggingface.co/papers/2612.11004",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "AV-DuplexBench는 실제 환경에서의 자연스러운 인간-AI 상호작용을 평가하기 위한 통합 벤치마크로, 어시스턴트 상태(발화 중/침묵), 신호 모달리티(오디오/비주얼), 기대 행동(변경/유지)의 세 가지 차원으로 구성된 2x2x2 분류 체계를 제시한다. 845개의 오디오-비디오 클립에 걸쳐 9가지 상호작용 태스크를 포함하며, 태스크별 지표와 조화 평균을 활용해 종합적인 상호작용 점수를 산출한다. 평가 결과, 현재 모델들은 특히 발화 중 연속적인 시각 스트림 기반 의사결정과 적시 행동 변경·유지 간의 균형에서 큰 성능 격차를 보였다.",
+    "why_it_matters": "풀-듀플렉스 오디오-비주얼 상호작용의 체계적 평가 기준이 없던 공백을 채워, 더 자연스러운 실시간 AI 어시스턴트 개발의 토대를 마련한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.526360524616162,
+    "published_at": "2026-12-14T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.22942",
+    "section": "papers",
+    "title_en": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "title_ko": "Track Action Model: 3D 포인트 트래커를 범용 로봇 조작 정책으로 재활용",
+    "url": "https://huggingface.co/papers/2612.22942",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "TAM(Track Action Model)은 사전 학습된 비디오 디퓨전 기반 3D 포인트 트래커를 로봇 조작 정책으로 전용한 모델이다. 단일 RGB-D 관측과 명령어를 입력받아 초기 장면에 고정된 밀집 3D 씬 모션을 예측하고, 작업 관련 포인트의 모션 잠재 벡터를 활용해 로봇의 포즈 시퀀스와 그리퍼 명령을 생성한다. 합성 데이터만으로 학습했음에도 불구하고 가림, 방해 요소, 액체 붓기 등 실제 환경에서 제로샷 전이에 성공하며 기존 비디오 생성 파이프라인 및 VLM 기반 정책을 능가했다. 단 10개의 시연만으로도 기존 베이스라인이 모두 실패하는 새 작업과 레이아웃에 적응 가능하다.",
+    "why_it_matters": "합성 데이터와 소수의 시연만으로 실세계 로봇 조작에 제로샷 전이가 가능함을 보여줘, 범용 로봇 조작 정책 개발 비용을 크게 낮출 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.526360524616162,
+    "published_at": "2026-12-13T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-deutsche-telekom-iaw",
+    "section": "releases",
+    "title_en": "How Deutsche Telekom turns conversation into connection",
+    "title_ko": "도이체 텔레콤, OpenAI 모델로 실시간 전화 통역 서비스 구축",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "도이체 텔레콤은 OpenAI 모델과 Codex를 활용해 전화 통화에 실시간 AI 번역 기능을 도입했다. 이를 통해 언어 장벽을 허물고 고객 간 소통을 원활하게 만드는 혁신적인 서비스를 구현했다. Codex는 개발 속도를 높이는 데도 활용되어 전반적인 혁신 가속화에 기여했다.",
+    "why_it_matters": "통신사가 LLM 기반 실시간 번역을 실제 전화 인프라에 통합한 사례로, AI의 통신 산업 적용 가능성을 보여준다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 0.8571445105820106,
+    "published_at": "2026-12-16T00:00:00Z"
+  },
+  {
+    "id": "github_trending-NousResearch/hermes-agent",
+    "section": "releases",
+    "title_en": "NousResearch/hermes-agent",
+    "title_ko": "NousResearch의 자가 학습형 AI 에이전트 'Hermes Agent' 오픈소스 공개",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Nous Research가 개발한 Hermes Agent는 경험을 통해 스킬을 생성·개선하고, 세션 간 사용자 모델링과 메모리를 유지하는 자가 학습 루프를 내장한 AI 에이전트다. CLI, Telegram, Discord, Slack, WhatsApp 등 다양한 플랫폼을 지원하며, OpenAI·Anthropic·OpenRouter 등 여러 LLM 제공자와 호환된다. $5 VPS부터 GPU 클러스터, 서버리스 인프라까지 어디서나 실행 가능하며, MIT 라이선스로 오픈소스 공개되었다.",
+    "why_it_matters": "단순 코딩 에이전트를 넘어 지속적 학습·메모리·멀티플랫폼 메시징을 통합한 자가 개선형 에이전트 아키텍처를 오픈소스로 제공한다는 점에서 주목할 만하다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.833234126984127,
+    "published_at": "2026-12-15T19:58:59Z"
+  },
+  {
+    "id": "github_trending-twobirdsfly/Hentai-Park",
+    "section": "releases",
+    "title_en": "twobirdsfly/Hentai-Park",
+    "title_ko": "Hentai-Park: 크로스플랫폼 성인 콘텐츠 통합 클라이언트",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "여러 사이트의 이미지, 영상, 소설, 게임 등 성인 콘텐츠를 한 곳에서 검색·열람·관리할 수 있는 오픈소스 클라이언트다. Android를 주력으로 지원하며 iOS, Windows, Web 등 멀티플랫폼을 목표로 개발 중이다. 오프라인 다운로드, 구독 추적, 개인정보 보호(앱 잠금·시크릿 모드) 등 다양한 기능을 제공한다. AGPL-3.0 라이선스로 공개되어 있다.",
+    "why_it_matters": "분산된 성인 콘텐츠 사이트를 단일 클라이언트로 통합하는 오픈소스 프로젝트로, 크로스플랫폼 지원과 프라이버시 기능을 함께 제공한다는 점에서 주목받고 있다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.833234126984127,
+    "published_at": "2026-12-15T19:58:59Z"
+  },
+  {
+    "id": "github_trending-openai/plugins",
+    "section": "releases",
+    "title_en": "openai/plugins",
+    "title_ko": "OpenAI Codex 플러그인 예제 모음 공개",
+    "url": "https://github.com/openai/plugins",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenAI가 Codex 플러그인 예제들을 모아 GitHub에 공개했다. 각 플러그인은 manifest 파일과 함께 skills, MCP, agents, commands 등 다양한 구성 요소를 포함한다. Figma, Notion, iOS/macOS/웹 앱 개발, Expo, Netlify 등 다양한 도메인을 커버하는 풍부한 예제들이 포함되어 있다.",
+    "why_it_matters": "Codex 플러그인 개발을 시작하려는 개발자에게 실전 참고 자료로 즉시 활용 가능한 공식 예제 모음이다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.833234126984127,
+    "published_at": "2026-12-15T19:58:59Z"
+  },
+  {
+    "id": "openai_blog-dynamic-weird-machine-programming",
+    "section": "releases",
+    "title_en": "Dynamic Weird Machine Programming",
+    "title_ko": "동적 위어드 머신 프로그래밍으로 NGINX 취약점 분석",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 GPT-6 Cyber와 동적 위어드 머신 프로그래밍 기법을 활용해 NGINX HTTP/2 취약점을 분석했다. 이 연구를 통해 일부 보안 취약점이 기존에 알려진 것보다 더 안정적으로 악용될 수 있다는 사실이 밝혀졌다.",
+    "why_it_matters": "LLM이 실제 사이버 보안 취약점 분석 및 익스플로잇 가능성 평가에 활용될 수 있음을 보여주는 사례로, AI 기반 공격·방어 연구에 중요한 함의를 가진다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8214302248677249,
+    "published_at": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "openai_blog-the-judgement-bubble",
+    "section": "releases",
+    "title_en": "The judgement bubble",
+    "title_ko": "판단의 버블: 초지능 AI 시대에도 인간의 판단이 필요한 이유",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "Hemanth Asirvatham과 Elliott Mokski는 초지능 AI가 등장하더라도 조언을 수용하는 데 따르는 비용 때문에 인간의 판단이 여전히 중요한 역할을 한다고 주장한다. AI의 조언을 맹목적으로 따르는 것에는 책임, 맥락 이해, 신뢰 등 다양한 비용이 수반된다. 따라서 AI가 아무리 뛰어나더라도 인간의 판단력이 완전히 대체되지는 않는다는 시각을 제시한다.",
+    "why_it_matters": "초지능 AI 시대에도 인간의 판단이 불가결한 이유를 구조적으로 설명해, AI 도입 전략과 역할 분담에 대한 시사점을 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8214302248677249,
+    "published_at": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "google_blog-google-flow-agent-preview",
+    "section": "releases",
+    "title_en": "A more helpful creative agent in Google Flow",
+    "title_ko": "Google Flow에서 더 강력해진 크리에이티브 에이전트",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 영상 제작 도구인 Google Flow에 더욱 향상된 크리에이티브 에이전트 기능을 추가했다. 공개된 영상을 통해 Flow의 런치 필름 제작 과정을 시연했다.",
+    "why_it_matters": "Google Flow의 에이전트 기능 강화는 영상 크리에이티브 작업에 AI를 활용하려는 개발자와 콘텐츠 제작자에게 주목할 만한 업데이트다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.8214302248677249,
+    "published_at": "2026-12-15T18:00:00Z"
+  },
+  {
+    "id": "hn-50909348",
+    "section": "community",
+    "title_en": "OpenPilot 1.0",
+    "title_ko": "OpenPilot 1.0 정식 출시",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈소스 자율주행 소프트웨어 OpenPilot이 1.0 버전을 출시했다. 이는 프로젝트의 중요한 마일스톤을 의미한다.",
+    "why_it_matters": "오픈소스 자율주행 플랫폼의 첫 정식 버전 출시로, 커뮤니티 기반 자율주행 기술 발전에 주목할 만한 전환점이다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 10.672457687669954,
+    "published_at": "2026-12-15T19:14:36Z"
+  },
+  {
+    "id": "hn-50913048",
+    "section": "community",
+    "title_en": "We call upon Congress to protect open source and open-weight A.I.",
+    "title_ko": "오픈소스 및 오픈웨이트 AI 보호를 위한 미 의회 청원",
+    "url": "https://openintelligence.foundation/protect-open-models/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈소스 및 오픈웨이트 AI를 보호해 달라는 미국 의회를 향한 공개 촉구가 제기됐다. 구체적인 내용은 제공되지 않았으나, AI 규제 논의 속에서 오픈소스 AI 생태계를 지키기 위한 움직임으로 보인다.",
+    "why_it_matters": "AI 규제 입법 과정에서 오픈소스 모델의 법적 지위와 개발 자유가 위협받을 수 있어 커뮤니티의 대응이 주목된다.",
+    "tags": [
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 10.540603035457515,
+    "published_at": "2026-12-16T00:36:57Z"
+  },
+  {
+    "id": "hn-50915069",
+    "section": "community",
+    "title_en": "I figured out how to handle cell phones in my classroom",
+    "title_ko": "교실에서 휴대폰 관리 방법을 찾아냈다",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "교실 내 학생 휴대폰 사용 문제를 해결한 경험을 공유하는 글이다. 제목 외 구체적인 내용은 제공되지 않았다.",
+    "why_it_matters": "AI·기술 분야와 직접적인 연관성이 낮아 개발자 뉴스로서의 변별력이 크지 않다.",
+    "tags": [],
+    "score": 9.693522821346853,
+    "published_at": "2026-12-16T04:54:00Z"
+  },
+  {
+    "id": "hn-50905666",
+    "section": "community",
+    "title_en": "Go Contributions in the LLM Era",
+    "title_ko": "LLM 시대의 Go 언어 기여 방식",
+    "url": "https://go.dev/blog/llm-era",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "LLM 시대에 Go 언어 프로젝트에 기여하는 방식에 관한 글이다. 상세한 설명은 제공되지 않았으나, AI 도구가 오픈소스 기여 문화에 미치는 영향을 다루는 것으로 보인다.",
+    "why_it_matters": "LLM이 오픈소스 개발 기여 방식을 어떻게 변화시키는지 살펴볼 수 있는 주제다.",
     "tags": [
       "LLM",
       "오픈소스"
     ],
-    "score": 4.610917912644224,
-    "published_at": "2026-12-10T19:00:00Z"
+    "score": 9.636526744924456,
+    "published_at": "2026-12-15T14:53:47Z"
   },
   {
-    "id": "hf-2612.18082",
-    "section": "papers",
-    "title_en": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-    "title_ko": "CAMEL 프레임워크: 에이전트 시스템 확장을 위한 종합 멀티 에이전트 플랫폼",
-    "url": "https://huggingface.co/papers/2612.18082",
-    "sources": [
-      "hf"
-    ],
-    "summary_ko": "CAMEL은 멀티 에이전트 시스템의 스케일링 법칙을 탐구하기 위한 연구 인프라로, 진화 가능성·확장성·상태 유지·코드-as-프롬프트의 4가지 핵심 원칙 위에 구축되었다. 플러그앤플레이 방식의 모듈형 컴포넌트를 제공하며 자율 코딩 에이전트와 인간 개발자 모두를 위한 인터페이스를 갖추고 있다. 30개 이상의 벤치마크와 다양한 도메인 애플리케이션에서 범용성과 효과를 검증했으며, Apache-2.0 라이선스로 오픈소스 공개되어 GitHub에서 18,000개 이상의 스타를 받았다.",
-    "why_it_matters": "멀티 에이전트 시스템의 스케일링 법칙을 체계적으로 연구할 수 있는 오픈소스 인프라로, 에이전트 수·환경·진화를 동시에 확장하는 실험적 토대를 제공한다는 점에서 주목할 만하다.",
-    "tags": [
-      "에이전트",
-      "오픈소스",
-      "LLM"
-    ],
-    "score": 4.555348061489413,
-    "published_at": "2026-12-10T19:00:00Z"
-  },
-  {
-    "id": "google_blog-gemini-4-accelerating-science",
-    "section": "releases",
-    "title_en": "How Gemini 4 is helping scientists accelerate their research",
-    "title_ko": "Gemini가 과학자들의 연구를 가속화하는 방법",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "sources": [
-      "google_blog"
-    ],
-    "summary_ko": "Google이 Gemini 모델이 과학 연구 가속화에 어떻게 활용되고 있는지 소개하는 블로그를 게재했다. 구체적인 내용은 제공되지 않았으나, 분자 구조 등 과학 분야에서의 AI 활용 사례를 다루는 것으로 보인다.",
-    "why_it_matters": "Gemini의 과학 연구 적용 사례는 AI가 실제 학문적 성과에 기여하는 방식을 보여주는 중요한 지표다.",
-    "tags": [
-      "LLM"
-    ],
-    "score": 0.8184540343915344,
-    "published_at": "2026-12-15T17:30:00Z"
-  },
-  {
-    "id": "google_blog-ai-science-research-december-2026",
-    "section": "releases",
-    "title_en": "How scientists really use AI, according to new data",
-    "title_ko": "새로운 데이터로 본 과학자들의 AI 실제 활용 방식",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "sources": [
-      "google_blog"
-    ],
-    "summary_ko": "Google이 과학 분야에서의 AI 활용 현황에 관한 초기 인사이트를 담은 보고서를 공개했다. 이 자료는 과학자들이 실제로 AI를 어떻게 사용하는지에 대한 데이터를 기반으로 분석한 내용을 담고 있다.",
-    "why_it_matters": "AI가 과학 연구 현장에서 실제로 어떻게 쓰이는지 데이터 기반으로 파악할 수 있는 드문 공식 자료다.",
-    "tags": [
-      "LLM"
-    ],
-    "score": 0.803573082010582,
-    "published_at": "2026-12-15T15:00:00Z"
-  },
-  {
-    "id": "google_blog-ai-economy-atlas-december-2026",
-    "section": "releases",
-    "title_en": "3 things we learned from 60 million AI interactions",
-    "title_ko": "6천만 건의 AI 상호작용에서 배운 3가지 교훈",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-    "sources": [
-      "google_blog"
-    ],
-    "summary_ko": "Google이 6천만 건의 AI 상호작용 데이터를 분석해 얻은 주요 인사이트를 공개했다. 이 내용은 AI & Economy ATLAS v2.0 2026 보고서의 일환으로 발표되었다.",
-    "why_it_matters": "대규모 실사용 데이터를 기반으로 한 AI 활용 패턴 분석은 기업과 개발자의 AI 전략 수립에 실질적인 근거를 제공한다.",
-    "tags": [
-      "LLM"
-    ],
-    "score": 0.797620701058201,
-    "published_at": "2026-12-15T14:00:00Z"
-  },
-  {
-    "id": "openai_blog-meesho-code-review-codex",
-    "section": "releases",
-    "title_en": "How Meesho lets AI clear low-risk pull requests",
-    "title_ko": "Meesho, AI로 저위험 풀 리퀘스트 자동 승인하는 코드 리뷰 시스템 구축",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "sources": [
-      "openai_blog"
-    ],
-    "summary_ko": "인도 이커머스 기업 Meesho가 GPT-4.1 Sol과 Codex SDK를 활용해 코드 리뷰 자동화 시스템을 구축했다. 이 시스템은 검증된 버그 패턴을 기반으로 저위험 PR을 자동으로 처리하고, 위험도가 높은 변경 사항은 사람 리뷰어에게 플래그를 달아 전달한다. 이를 통해 개발자의 리뷰 부담을 줄이고 코드 품질 관리를 효율화한다.",
-    "why_it_matters": "LLM 기반 코드 리뷰 자동화가 실제 프로덕션 환경에 도입된 사례로, AI와 인간 협업의 실질적 워크플로우 모델을 제시한다.",
-    "tags": [
-      "LLM",
-      "에이전트"
-    ],
-    "score": 0.7619064153439153,
-    "published_at": "2026-12-15T08:00:00Z"
-  },
-  {
-    "id": "openai_blog-enterprise-ai-in-2027",
-    "section": "releases",
-    "title_en": "AI use is accelerating. So is the gap between companies.",
-    "title_ko": "AI 도입 가속화, 기업 간 격차도 함께 벌어지다",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "sources": [
-      "openai_blog"
-    ],
-    "summary_ko": "2026년 기업의 AI 활용이 두 배 이상 증가했으며, 에이전트가 다양한 산업 전반에 확산되고 있다. 선도 기업들이 AI와 협업하는 방식을 분석하고, 2027년 에이전틱 기업 환경에 대비하는 방법을 제시한다. AI를 적극 도입한 기업과 그렇지 않은 기업 사이의 격차는 더욱 뚜렷해지고 있다.",
-    "why_it_matters": "AI 도입 속도에 따라 기업 경쟁력 격차가 급격히 벌어지는 시대가 본격화되었음을 시사한다.",
-    "tags": [
-      "에이전트",
-      "LLM"
-    ],
-    "score": 0.7500016534391534,
-    "published_at": "2026-12-15T06:00:00Z"
-  },
-  {
-    "id": "openai_blog-norad-tracks-santa-2026",
-    "section": "releases",
-    "title_en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "title_ko": "OpenAI와 NORAD, '산타 추적' 행사에 AI 기반 홀리데이 체험 추가",
-    "url": "https://openai.com/index/norad-tracks-santa-2026",
-    "sources": [
-      "openai_blog"
-    ],
-    "summary_ko": "OpenAI와 NORAD가 공동으로 'NORAD Tracks Santa' 행사에 Holiday Workshop을 선보였다. 사용자는 엘프 꾸미기, 나만의 장난감 디자인, 클래식 홀리데이 스토리 재구성 등 세 가지 AI 활동을 즐길 수 있다.",
-    "why_it_matters": "OpenAI가 AI 기술을 대중 친화적 연말 이벤트에 접목해 일반 사용자 접근성을 높이는 사례다.",
-    "tags": [
-      "LLM"
-    ],
-    "score": 0.6904778439153438,
-    "published_at": "2026-12-14T20:00:00Z"
-  },
-  {
-    "id": "openai_blog-meet-skydive",
-    "section": "releases",
-    "title_en": "Meet Skydive",
-    "title_ko": "ChatGPT로 Mac을 직접 조작하는 'Skydive' 공개",
-    "url": "https://openai.com/index/meet-skydive",
-    "sources": [
-      "openai_blog"
-    ],
-    "summary_ko": "Skydive는 ChatGPT가 실시간으로 Mac 화면을 보고 직접 조작할 수 있게 해주는 기능이다. 텍스트 또는 음성 명령으로 지시를 내릴 수 있으며, 작업 중 사용자가 직접 가이드하는 것도 가능하다.",
-    "why_it_matters": "LLM 기반 에이전트가 데스크톱 OS를 직접 제어하는 단계로 진입하며, AI의 실제 업무 자동화 가능성이 크게 확장된다.",
-    "tags": [
-      "LLM",
-      "에이전트"
-    ],
-    "score": 0.678573082010582,
-    "published_at": "2026-12-14T18:00:00Z"
-  },
-  {
-    "id": "hn-50895017",
+    "id": "hn-50911482",
     "section": "community",
-    "title_en": "Skydive",
-    "title_ko": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
+    "title_en": "Gemini Decision 2",
+    "title_ko": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "sources": [
       "hn"
     ],
-    "summary_ko": "제목 외 설명이 제공되지 않아 구체적인 내용을 확인할 수 없습니다.",
-    "why_it_matters": "추가 정보 없이는 중요성을 판단하기 어렵습니다.",
-    "tags": [],
-    "score": 12.015176248880197,
-    "published_at": "2026-12-14T19:02:44Z"
-  },
-  {
-    "id": "hn-50899404",
-    "section": "community",
-    "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "title_ko": "GPT-6.3 Astra, 동영상 제작 및 3D 모델링에서 강력한 성능 발휘",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "sources": [
-      "hn"
-    ],
-    "summary_ko": "GPT-6.3 Astra가 동영상 제작과 3D 모델링 분야에서 뛰어난 성능을 보이고 있다는 소식이 화제가 되고 있다. 구체적인 세부 정보는 확인되지 않는다.",
-    "why_it_matters": "멀티모달 생성 AI의 영상·3D 분야 확장 가능성을 시사한다.",
+    "summary_ko": "Gemini Decision 2에 관한 소식이 Hacker News에 공유되었습니다. 상세한 설명이 제공되지 않아 추가적인 내용을 확인하기 어렵습니다.",
+    "why_it_matters": "구체적인 정보가 부족하여 직접 원문을 확인하는 것이 필요합니다.",
     "tags": [
       "LLM"
     ],
-    "score": 10.74815723809808,
-    "published_at": "2026-12-15T00:41:50Z"
+    "score": 9.525077107305489,
+    "published_at": "2026-12-15T22:07:20Z"
   },
   {
-    "id": "hn-50906896",
-    "section": "community",
-    "title_en": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
-    "title_ko": "아마존, 뉴욕시 배달 보호법(Intro 518)에 반대하는 이메일 캠페인 전개",
-    "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
-    "sources": [
-      "hn"
-    ],
-    "summary_ko": "아마존이 뉴욕시의 '배달 보호법(Intro 518)'에 반대하는 이메일 캠페인을 벌이고 있다. 해당 법안의 구체적인 내용과 캠페인 세부 사항은 제공된 정보만으로는 확인하기 어렵다.",
-    "why_it_matters": "빅테크 기업의 지역 노동·배달 규제 입법에 대한 로비 활동 방식을 보여주는 사례다.",
-    "tags": [],
-    "score": 7.722165463911329,
-    "published_at": "2026-12-15T16:28:08Z"
-  },
-  {
-    "id": "hn-50870037",
-    "section": "community",
-    "title_en": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-    "title_ko": "세계 최고령 야생 조류 '위즈덤', 하와이 섬에서 목격",
-    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-    "sources": [
-      "hn"
-    ],
-    "summary_ko": "세계에서 가장 오래된 야생 조류로 알려진 '위즈덤'이 하와이 섬에서 다시 목격됐다. 위즈덤은 수십 년째 생존이 확인되어 온 상징적인 새다.",
-    "why_it_matters": "AI와 무관한 자연사 뉴스로, 기술 커뮤니티에서 화제가 된 흥미로운 일반 소식이다.",
-    "tags": [],
-    "score": 7.705116716093162,
-    "published_at": "2026-12-12T21:46:23Z"
-  },
-  {
-    "id": "hn-50906936",
-    "section": "community",
-    "title_en": "ChatGPT: Chat, Work and Codex now share usage limits",
-    "title_ko": "ChatGPT: Chat, Work, Codex 이제 사용량 한도 공유",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-    "sources": [
-      "hn"
-    ],
-    "summary_ko": "ChatGPT의 Chat, Work, Codex 기능이 이제 동일한 사용량 한도를 공유하게 되었다. 이전에는 각각 별도의 한도가 적용되었으나, 이번 변경으로 통합 관리 방식으로 전환되었다.",
-    "why_it_matters": "Codex 등 여러 기능을 함께 사용하는 개발자라면 사용량 소진 속도가 빨라질 수 있어 주의가 필요하다.",
-    "tags": [
-      "LLM"
-    ],
-    "score": 6.983920418397245,
-    "published_at": "2026-12-15T16:30:49Z"
-  },
-  {
-    "id": "youtube-70fqh_KXjeY",
+    "id": "youtube-GSQJUgbMGok",
     "section": "video",
-    "title_en": "\"유튜버 끝났다\" 420만 유튜버 지무비 채널 운영 자동화 시켜드렸습니다 (ft..맥북가이버)",
-    "title_ko": "420만 유튜버 채널 운영, AI로 자동화하기 (feat. 맥북가이버 x 지무비)",
-    "url": "https://www.youtube.com/watch?v=70fqh_KXjeY",
+    "title_en": "1시간 녹음을 6초 만에 받아쓴다는 MS 모델??",
+    "title_ko": "1시간 녹음을 6초 만에 받아쓰는 MS의 새 음성인식 모델",
+    "url": "https://www.youtube.com/shorts/GSQJUgbMGok",
     "sources": [
       "youtube"
     ],
-    "summary_ko": "420만 구독자 유튜버 지무비의 영상 제작 고민 4가지를 AI 툴로 해결하는 과정을 담은 영상이다. Hermes 설치·세팅, 자막 정확도 향상, 롱폼에서 쇼츠 자동 생성, AI 내레이션(본인 목소리 복제) 등 실전 워크플로우를 단계별로 소개한다. 웹툰 영상화 비용 절감 방법도 포함되어 있으며, 따라하기 가이드 링크도 제공된다.",
-    "why_it_matters": "영상 크리에이터가 AI 툴로 제작 전 과정을 자동화하는 구체적인 실전 사례를 확인할 수 있다.",
-    "tags": [
-      "에이전트"
-    ],
-    "score": 0.7857771164021163,
-    "published_at": "2026-12-15T12:00:37Z"
-  },
-  {
-    "id": "youtube-MxWl1eoQpMw",
-    "section": "video",
-    "title_en": "시댄스를 압도하는 새로운 영상생성 모델의 등장",
-    "title_ko": "Sora·Kling을 압도하는 새로운 영상 생성 AI 모델 등장",
-    "url": "https://www.youtube.com/shorts/MxWl1eoQpMw",
-    "sources": [
-      "youtube"
-    ],
-    "summary_ko": "기존 영상 생성 모델인 시댄스(CyDance 계열)를 능가한다는 새로운 영상 생성 AI 모델이 소개되었다. 조코딩 채널에서 해당 모델을 다루며 생성형 AI 영상 분야의 최신 동향을 전달하고 있다. 구체적인 모델명이나 벤치마크 수치는 제공된 정보에 포함되어 있지 않다.",
-    "why_it_matters": "영상 생성 AI 경쟁이 격화되는 가운데, 기존 선두 모델을 뛰어넘는 새로운 플레이어의 등장은 개발자와 크리에이터 모두에게 주목할 변화다.",
+    "summary_ko": "마이크로소프트가 1시간 분량의 녹음을 단 6초 만에 받아쓸 수 있다는 음성인식 모델을 공개했다. 조코딩 채널에서 해당 모델의 성능과 활용 가능성을 소개하는 영상이다.",
+    "why_it_matters": "초고속 음성-텍스트 변환 성능은 회의록 자동화, 콘텐츠 제작 등 실무 활용도를 크게 높일 수 있다.",
     "tags": [
       "LLM"
     ],
-    "score": 0.7798280423280424,
-    "published_at": "2026-12-15T11:00:39Z"
+    "score": 0.9137218915343915,
+    "published_at": "2026-12-16T09:30:18Z"
   },
   {
-    "id": "youtube-1PQf4s0IvNc",
+    "id": "youtube-47ST86htR5g",
     "section": "video",
-    "title_en": "에이전트용 이메일이 생긴 Dots",
-    "title_ko": "에이전트 전용 이메일 서비스 'Dots' 등장",
-    "url": "https://www.youtube.com/shorts/1PQf4s0IvNc",
+    "title_en": "내가 뭘 보는지 뇌에서 뽑아낼 수 있다???",
+    "title_ko": "내가 보는 것을 뇌에서 뽑아낼 수 있다? AI로 뇌 신호 해독",
+    "url": "https://www.youtube.com/shorts/47ST86htR5g",
     "sources": [
       "youtube"
     ],
-    "summary_ko": "조코딩 채널에서 AI 에이전트를 위한 전용 이메일 서비스 'Dots'를 소개했다. 에이전트가 이메일 주소를 갖고 커뮤니케이션할 수 있는 기능을 다룬 내용으로 보인다. 자세한 기술 세부사항은 영상 본문을 통해 확인할 수 있다.",
-    "why_it_matters": "AI 에이전트가 독립적인 이메일 주소를 갖게 되면 외부 시스템과의 자율적 소통 범위가 크게 넓어질 수 있다.",
+    "summary_ko": "조코딩 채널에서 AI를 활용해 뇌 신호로부터 시각 정보를 추출하는 기술을 소개하는 영상이다. 메타 등 관련 기술 동향을 다루는 것으로 보인다. 구체적인 기술 세부사항은 영상 본문을 통해 확인할 수 있다.",
+    "why_it_matters": "뇌-컴퓨터 인터페이스와 AI의 결합으로 인간의 시각 경험을 디지털로 해독하는 가능성을 엿볼 수 있는 주제다.",
     "tags": [
-      "에이전트"
+      "LLM"
     ],
-    "score": 0.7678885582010582,
-    "published_at": "2026-12-15T09:00:18Z"
+    "score": 0.9047933201058201,
+    "published_at": "2026-12-16T08:00:18Z"
   },
   {
-    "id": "latent_space-ainews-template-substack-style-6ccd999f58f86e89",
+    "id": "youtube-Qp7Ew7BtTAg",
+    "section": "video",
+    "title_en": "유료 모델까지 이겨버린 오픈소스 음성인식 모델 ㄷㄷ",
+    "title_ko": "유료 모델을 넘어선 오픈소스 음성인식 모델 등장",
+    "url": "https://www.youtube.com/shorts/Qp7Ew7BtTAg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "오픈소스 음성인식 모델이 유료 모델을 능가하는 성능을 보여주고 있다는 내용을 다룬 영상이다. 조코딩 채널에서 해당 오픈소스 모델을 소개하며 실용적인 활용 가능성을 설명한다. 태그에 코히어(Cohere)가 언급된 것으로 보아 관련 모델이 소개된 것으로 보인다.",
+    "why_it_matters": "비용 없이 유료 수준의 음성인식 성능을 구현할 수 있다면 개발자들의 서비스 구축 비용을 크게 줄일 수 있다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.8958878968253968,
+    "published_at": "2026-12-16T06:30:32Z"
+  },
+  {
+    "id": "simon_willison-datasette",
     "section": "deepdive",
-    "title_en": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-    "title_ko": "OpenAI Skydive, 실시간 컴퓨터 사용 속도 10~26배 향상",
-    "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "title_en": "datasette 1.0a49",
+    "title_ko": "Datasette 1.0a49 출시 — 컬럼 추출, API 탐색기, 권한 디버깅 개선",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
     "sources": [
-      "latent_space"
+      "simon_willison"
     ],
-    "summary_ko": "OpenAI의 Skydive 업데이트로 실시간 컴퓨터 사용(Realtime Computer Use) 속도가 기존 대비 10배에서 26배까지 빨라졌다. 이 기술은 사용자와 AI 모델이 동일한 Mac을 동시에 사용할 수 있는 환경을 구현한다. 이로써 AI 에이전트가 실제 데스크톱 환경에서 더욱 빠르고 자연스럽게 작동할 수 있게 된다.",
-    "why_it_matters": "AI 에이전트가 실제 컴퓨터를 실시간으로 제어하는 속도가 대폭 향상되며, 실용적인 컴퓨터 사용 에이전트 시대가 가속화된다.",
+    "summary_ko": "Datasette 1.0a49가 릴리즈되었다. 주요 기능으로 테이블의 하나 이상의 컬럼을 별도 테이블로 추출하고 외래 키로 참조하는 '컬럼 추출' 기능이 추가됐다. 새로운 API 탐색기도 포함되었으며, 권한 체크 추적 및 디버깅 시스템도 개선되었다. 최근 200개의 권한 체크를 추적하고, 실제 사용자 액션에 연관된 체크를 'used'로 표시해 노이즈를 줄였으며, 플러그인에서 활용할 수 있는 새 훅도 제공된다.",
+    "why_it_matters": "데이터 정규화 작업과 권한 디버깅을 UI에서 직접 처리할 수 있어 Datasette 기반 개발 생산성이 향상된다.",
     "tags": [
-      "에이전트",
-      "LLM"
+      "인프라",
+      "오픈소스"
     ],
-    "score": 0.7563392857142857,
-    "published_at": "2026-12-15T07:03:53Z"
+    "score": 0.8899437830687831,
+    "published_at": "2026-12-16T05:30:37Z"
   }
 ]
