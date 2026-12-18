@@ -1,0 +1,372 @@
+[
+  {
+    "id": "hf-2612.21936",
+    "section": "papers",
+    "title_en": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "title_ko": "Embodied-SafeWorld: 체화 AI의 인간 중심 안전성 평가 벤치마크",
+    "url": "https://huggingface.co/papers/2612.21936",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "체화 AI(Embodied AI)가 발전함에 따라 실제 배포 전 안전성 평가가 중요해지고 있으나, 기존 평가는 로봇 동작·물리적 제약 등 기계 중심 안전에 치우쳐 있었다. 이를 보완하기 위해 로봇 행동이 인간 등 이해관계자에게 실질적 해를 끼치는지를 평가하는 '인간 중심 안전성' 개념을 도입한 Embodied-SafeWorld 벤치마크를 제안한다. 9개 위험 카테고리, 6개 태스크 차원에 걸쳐 2만 1,600쌍의 위험·안전 태스크를 구성했으며, 23개 모델을 평가한 결과 광범위한 인간 중심 안전 결함이 발견됐다.",
+    "why_it_matters": "체화 AI가 현실 세계에 배포될수록 인간 피해 가능성에 초점을 맞춘 안전 평가 기준이 필수적임을 보여주는 첫 대규모 벤치마크다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 6.262690188904886,
+    "published_at": "2026-12-13T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.25958",
+    "section": "papers",
+    "title_en": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "title_ko": "PixVerse-Omni: 2K 해상도 90초 영상 생성 가능한 옴니모달 비디오 모델",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "PixVerse-Omni는 단일 백본으로 텍스트·이미지·멀티모달 참조를 활용해 2K 해상도 90초 영상을 네이티브로 생성하는 세계 최초의 비디오 모델이다. Flow-Adaptive Sparse Attention과 Pix-MoE를 통해 100만 토큰 이상의 시공간 컨텍스트를 처리하며, 최대 99% 어텐션 스파시티에서도 품질을 유지한다. 추론 스택 최적화를 통해 풀 프리시전 대비 서빙 연산 비용을 약 60% 절감하면서 오디오비주얼 품질을 보존한다. Artificial Analysis 리더보드에서 텍스트-투-비디오 트랙 1위를 기록했다.",
+    "why_it_matters": "단일 모델로 고해상도 장편 영상 생성·편집과 멀티모달 참조를 동시에 지원하면서 추론 비용도 대폭 낮춰, 상업적 영상 제작 AI의 실용화 기준을 새롭게 제시한다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 5.04305126783455,
+    "published_at": "2026-12-15T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.26075",
+    "section": "papers",
+    "title_en": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "title_ko": "과거와 현재의 조화: 상호보완적 온-폴리시 자기증류를 통한 스트리밍 비디오 이해",
+    "url": "https://huggingface.co/papers/2612.26075",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "스트리밍 비디오 이해(SVU)는 무한한 비디오 스트림에서 고정된 메모리 예산으로 질의에 답해야 하는 과제다. 연구진은 과거 이력 보존이 장기 회상을 돕지만 실시간 인식을 방해한다는 충돌을 발견하고, 이를 해결하기 위해 StreamDuo 프레임워크를 제안했다. StreamDuo는 과거 이벤트를 압축한 캡션 기반 'History 교사'와 최근 프레임 기반 'Realtime 교사' 두 가지 뷰를 구성하고, 증거 기반 라우팅으로 통합 학생 모델에 증류한다. OVO-Bench와 StreamingBench에서 최신 베이스라인 및 스트리밍 메모리 모델을 크게 앞서는 성능을 보였다.",
+    "why_it_matters": "과거 맥락과 현재 인식의 충돌을 자기증류로 해결한 접근법으로, 실시간 비디오 AI 에이전트의 성능 한계를 돌파할 가능성을 제시한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.761200115693562,
+    "published_at": "2026-12-15T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.21769",
+    "section": "papers",
+    "title_en": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+    "title_ko": "Pull-Push 벡터 양자화(PPVQ): 보조 손실 없이 모든 코드 학습",
+    "url": "https://huggingface.co/papers/2612.21769",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "오토리그레시브 이미지 생성에서 사용되는 벡터 양자화(VQ) 토크나이저는 기존에 코드북 손실과 커밋먼트 손실이라는 보조 손실 함수가 필요했으나, 이 손실들이 재구성 손실 그래디언트와 잘 정렬되지 않는 문제가 있었습니다. PPVQ는 가우시안 커널을 통해 재구성 그래디언트를 모든 코드에 직접 전달하는 방식으로, 보조 손실 없이 재구성 손실만으로 전체 토크나이저를 학습합니다. ImageNet 256×256 실험에서 PPVQ는 rFID를 전반적으로 낮췄고, GEAR와 함께 공동 학습 시 gFID를 IBQ 대비 18~30% 개선했습니다.",
+    "why_it_matters": "보조 손실 없이 재구성 손실만으로 VQ 토크나이저를 학습하는 새로운 방법론으로, 이미지 생성 품질과 코드 활용률을 동시에 향상시킬 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.713572066704308,
+    "published_at": "2026-12-14T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.26709",
+    "section": "papers",
+    "title_en": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "title_ko": "AuraWorld: 코드 기반 자가 진화 세계 모델을 위한 에이전트 하네스",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "AuraWorld는 코딩 에이전트가 실행 가능한 프로그램으로 가상 세계를 생성하고, 비디오 확산 모델을 통해 현실적인 렌더링을 구현하는 프레임워크다. 에이전트는 단일 참조 이미지에서 시작해 실행 가능한 세계를 구축하고, 반복적인 라운드를 통해 경량 어댑터를 훈련시켜 렌더러를 지속적으로 개선한다. 각 라운드에서 에이전트는 생성된 프록시-비디오 쌍을 검토·수정해 학습 데이터를 정제하며, 진단된 약점을 기반으로 점점 더 어려운 태스크에 도전해 세계 모델을 발전시킨다. 평가 결과 AuraWorld는 제어 충실도, 세계 일관성, 전반적 품질 면에서 기존 코드 기반 및 인터랙티브 비디오 세계 모델을 능가했다.",
+    "why_it_matters": "코딩 에이전트가 스스로 세계 모델을 설계·개선하는 자가 진화 루프를 구현해, AI 기반 시뮬레이션 환경 구축의 새로운 패러다임을 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.58351893845611,
+    "published_at": "2026-12-15T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-global-post-election-report",
+    "section": "releases",
+    "title_en": "Global post-election report",
+    "title_ko": "글로벌 선거 후 보고서: ChatGPT의 선거 정보 지원 현황",
+    "url": "https://openai.com/index/global-post-election-report",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 2026년 선거에서 ChatGPT가 유권자들에게 신뢰할 수 있는 정보를 제공한 방식을 검토한 보고서를 발표했다. 이 보고서는 AI 오용 방지와 선거 시스템 보호를 위한 노력을 다룬다.",
+    "why_it_matters": "AI가 민주주의 선거 과정에서 정보 신뢰성에 미치는 영향을 공식적으로 평가한 첫 사례로, AI 거버넌스 논의에 중요한 기준점이 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8154778439153438,
+    "published_at": "2026-12-17T17:00:00Z"
+  },
+  {
+    "id": "google_blog-embeddinggemma-biomed",
+    "section": "releases",
+    "title_en": "Introducing EmbeddingGemma for Biomedicine",
+    "title_ko": "바이오메디컬 분야를 위한 EmbeddingGemma 출시",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 바이오메디컬 분야 특화 임베딩 모델인 EmbeddingGemma를 공개했다. 이 모델은 의생명과학 분야의 텍스트 표현 및 검색에 최적화되어 있다.",
+    "why_it_matters": "의료·생명과학 분야 RAG 및 시맨틱 검색 시스템 구축에 활용 가능한 도메인 특화 임베딩 모델이 등장해 관련 AI 애플리케이션 개발이 용이해질 수 있다.",
+    "tags": [
+      "LLM",
+      "RAG"
+    ],
+    "score": 0.8154778439153438,
+    "published_at": "2026-12-17T17:00:00Z"
+  },
+  {
+    "id": "google_blog-ai-creativity-artists-lessons-2026",
+    "section": "releases",
+    "title_en": "What artists taught us about creative tools in 2026",
+    "title_ko": "2026년, 아티스트들이 크리에이티브 툴에 대해 가르쳐준 것들",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글 블로그에서 2026년 아티스트들과 크리에이티브 도구에 관한 내용을 다루는 글이 게재되었다. 다양한 예술 작품들로 구성된 스크롤형 콜라주 형태로 소개되고 있다.",
+    "why_it_matters": "AI 크리에이티브 툴의 실제 예술적 활용 사례를 구글이 정리한 콘텐츠로, 창작 분야에서의 AI 도구 발전 방향을 엿볼 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.797620701058201,
+    "published_at": "2026-12-17T14:00:00Z"
+  },
+  {
+    "id": "github_trending-openai/plugins",
+    "section": "releases",
+    "title_en": "openai/plugins",
+    "title_ko": "OpenAI Codex 플러그인 예제 모음 공개",
+    "url": "https://github.com/openai/plugins",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenAI가 Codex 플러그인 예제를 모은 공식 저장소를 공개했다. Figma, Notion, iOS/macOS 앱 개발, 웹 앱, Expo, Netlify 등 다양한 플러그인이 포함되어 있으며, 각 플러그인은 매니페스트 파일과 함께 스킬, MCP, 에이전트, 커맨드 등 다양한 구성 요소를 지원한다. 마켓플레이스 설정도 포함되어 있어 플러그인 탐색과 배포가 용이하다.",
+    "why_it_matters": "Codex 플러그인 개발의 공식 레퍼런스로, 실무 수준의 다양한 예제를 통해 AI 에이전트 확장 개발의 출발점이 된다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7548809523809523,
+    "published_at": "2026-12-17T06:49:11Z"
+  },
+  {
+    "id": "github_trending-shanraisshan/claude-code-best-practice",
+    "section": "releases",
+    "title_en": "shanraisshan/claude-code-best-practice",
+    "title_ko": "Claude Code 모범 사례 종합 가이드 (GitHub 트렌딩 1위)",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Vibe 코딩에서 에이전틱 엔지니어링으로 나아가기 위한 Claude Code 활용 모범 사례를 집대성한 오픈소스 레포지터리다. 서브에이전트·커맨드·스킬·훅·MCP 서버 등 핵심 개념 정리와 함께 12개 이상의 개발 워크플로우, 84개의 실용 팁, 크로스 모델 연동 방법까지 망라한다. Claude Code 창시자 Boris Cherny와 Anthropic 팀의 직접적인 노하우가 출처로 포함되어 있어 신뢰도가 높다.",
+    "why_it_matters": "Claude Code를 단순 채팅 도구가 아닌 에이전트 오케스트레이션 플랫폼으로 활용하려는 개발자에게 가장 체계적인 레퍼런스 역할을 한다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7548809523809523,
+    "published_at": "2026-12-17T06:49:11Z"
+  },
+  {
+    "id": "github_trending-jamwithai/production-agentic-rag-course",
+    "section": "releases",
+    "title_en": "jamwithai/production-agentic-rag-course",
+    "title_ko": "프로덕션 에이전틱 RAG 시스템 구축 7주 코스",
+    "url": "https://github.com/jamwithai/production-agentic-rag-course",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "arXiv 논문 큐레이터를 직접 구축하며 프로덕션 수준의 RAG 시스템을 7주에 걸쳐 단계적으로 학습하는 오픈소스 코스다. BM25 키워드 검색 기반부터 시작해 하이브리드 검색, 로컬 LLM 연동, Redis 캐싱·Langfuse 모니터링, 그리고 LangGraph 기반 에이전틱 RAG와 텔레그램 봇 통합까지 순차적으로 다룬다. FastAPI, OpenSearch, Apache Airflow, Ollama 등 실제 현업 스택을 활용하며, 모든 과정이 무료로 제공된다.",
+    "why_it_matters": "RAG 튜토리얼 수준을 넘어 검색 기초부터 에이전트 오케스트레이션까지 프로덕션 아키텍처 전 과정을 체계적으로 익힐 수 있는 실전형 커리큘럼이다.",
+    "tags": [
+      "RAG",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7548809523809523,
+    "published_at": "2026-12-17T06:49:11Z"
+  },
+  {
+    "id": "github_trending-vllm-project/vllm-ascend",
+    "section": "releases",
+    "title_en": "vllm-project/vllm-ascend",
+    "title_ko": "vLLM Ascend 플러그인 - 화웨이 Ascend NPU용 vLLM 하드웨어 플러그인",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "vllm-ascend는 화웨이 Ascend NPU에서 vLLM을 원활하게 실행하기 위한 커뮤니티 유지 관리 하드웨어 플러그인입니다. Transformer, MoE, 임베딩, 멀티모달 LLM 등 주요 오픈소스 모델을 Ascend NPU에서 구동할 수 있으며, vLLM의 하드웨어 플러그인 RFC 원칙에 따라 Ascend 백엔드를 vLLM과 분리된 인터페이스로 통합합니다. 최신 안정 버전은 v0.30.0.post2이며 Apache 2.0 라이선스로 제공됩니다.",
+    "why_it_matters": "NVIDIA GPU 없이 화웨이 Ascend NPU에서도 vLLM 기반 LLM 추론 인프라를 구축할 수 있어 GPU 의존도를 낮추는 대안 하드웨어 경로를 제공한다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7548809523809523,
+    "published_at": "2026-12-17T06:49:11Z"
+  },
+  {
+    "id": "hn-50936753",
+    "section": "community",
+    "title_en": "Goodbye Electron: Native desktop and web on Rune",
+    "title_ko": "Electron이여 안녕: Rune의 네이티브 데스크톱 및 웹 지원",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Rune 프로젝트가 Electron 프레임워크를 떠나 네이티브 데스크톱 및 웹 환경을 지원하는 방향으로 전환했다. 구체적인 설명은 제공되지 않았으나, 제목을 통해 Electron 의존성을 제거한 아키텍처 변화임을 알 수 있다.",
+    "why_it_matters": "Electron 대신 네이티브 방식으로의 전환은 성능·메모리 효율 개선에 관심 있는 개발자들에게 주목할 만한 사례다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 10.839758717852376,
+    "published_at": "2026-12-17T15:01:06Z"
+  },
+  {
+    "id": "hn-50940325",
+    "section": "community",
+    "title_en": "Mistral 5 Nano and Flash",
+    "title_ko": "Mistral 5 Nano와 Flash 출시",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Mistral이 새로운 모델인 Mistral 5 Nano와 Flash를 공개했다. 구체적인 세부 사항은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "Mistral의 신규 경량 모델 라인업 확장 소식으로, 오픈소스 LLM 생태계에 영향을 줄 수 있다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 10.830481420409091,
+    "published_at": "2026-12-17T18:33:57Z"
+  },
+  {
+    "id": "hn-50936177",
+    "section": "community",
+    "title_en": "Ask HN: Google disabled my company's billing mail out of the blue",
+    "title_ko": "구글, 예고 없이 한 회사의 결제 관련 이메일 비활성화",
+    "url": "https://news.ycombinator.com/item?id=50936177",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hacker News 사용자가 구글이 갑작스럽게 자사 회사의 결제 관련 메일을 비활성화했다고 제보했다. 사전 통보나 명확한 이유 없이 발생한 일로, 비즈니스 운영에 직접적인 영향을 미쳤다.",
+    "why_it_matters": "핵심 인프라를 구글 서비스에 의존하는 기업이 예고 없는 서비스 중단에 얼마나 취약한지를 보여주는 사례다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 10.248711695435922,
+    "published_at": "2026-12-17T14:24:41Z"
+  },
+  {
+    "id": "hn-50938868",
+    "section": "community",
+    "title_en": "Claude Conjectures",
+    "title_ko": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'Claude Conjectures'라는 제목의 콘텐츠가 Hacker News에 공유되었으나, 상세 설명이 제공되지 않아 구체적인 내용을 확인하기 어렵다.",
+    "why_it_matters": "정보가 부족하여 중요도를 판단하기 어렵다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.129777833060638,
+    "published_at": "2026-12-17T17:05:34Z"
+  },
+  {
+    "id": "hn-50939439",
+    "section": "community",
+    "title_en": "1Password autofill leaked name, email and partial card numbers",
+    "title_ko": "1Password 자동완성 기능, 이름·이메일·카드 번호 일부 유출",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "1Password의 자동완성(autofill) 기능에서 이름, 이메일 주소, 카드 번호 일부가 유출되는 문제가 발생했다. 상세 내용은 제공되지 않았으나 제목만으로도 개인 민감 정보가 노출된 보안 사고임을 알 수 있다.",
+    "why_it_matters": "널리 사용되는 패스워드 매니저의 자동완성 기능에서 민감 정보가 유출된 사례로, 비밀번호 관리 도구 신뢰성에 의문을 제기한다.",
+    "tags": [],
+    "score": 9.539767055929058,
+    "published_at": "2026-12-17T17:43:42Z"
+  },
+  {
+    "id": "youtube-7GZkLqD6qJg",
+    "section": "video",
+    "title_en": "Astra-6.3, Model 7, and Hyper-Acceleration",
+    "title_ko": "GPT-6.3 Astra, Anthropic 모델 7, 그리고 AI 가속화의 현실",
+    "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "OpenAI의 GPT-6.3 Astra와 Anthropic의 내부 Model 7 등 최신 AI 모델의 성능과 한계를 분석합니다. 비밀번호 추측, 손글씨 판독 등 놀라운 능력과 함께 환각(hallucination) 및 상식 부족 문제도 짚어봅니다. Anthropic의 재귀적 자기개선 연구 보고서와 정렬 리스크 업데이트, 그리고 2027년을 앞두고 AI가 AI 개발을 가속화하는 흐름도 다룹니다.",
+    "why_it_matters": "최전선 AI 모델들의 실제 능력과 안전 리스크를 동시에 조명하며, AI 가속화가 2027년 이후 사회에 미칠 영향을 가늠할 수 있는 종합 분석이다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8253108465608465,
+    "published_at": "2026-12-17T18:39:07Z"
+  },
+  {
+    "id": "youtube-eQ_-At8eEyU",
+    "section": "video",
+    "title_en": "대 AI 시대 노마드 코더들의 필수품?",
+    "title_ko": "AI 시대 노마드 코더를 위한 필수 장비?",
+    "url": "https://www.youtube.com/shorts/eQ_-At8eEyU",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI 시대 노마드 코더에게 필요한 아이템을 소개하는 영상입니다. 스타링크 및 스타링크 미니와 관련된 내용으로, 바이브 코딩과 1인 창업에 관심 있는 개발자를 대상으로 합니다.",
+    "why_it_matters": "어디서든 인터넷 연결이 가능한 환경이 AI 활용 1인 개발자에게 핵심 인프라로 부상하고 있음을 시사한다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 0.7797833994708995,
+    "published_at": "2026-12-17T11:00:12Z"
+  },
+  {
+    "id": "youtube-aNhTmFN3EiY",
+    "section": "video",
+    "title_en": "일레븐랩스 잡아버린 구글 음성인식 ㄷㄷ",
+    "title_ko": "구글 음성인식, 일레븐랩스를 넘어서다?",
+    "url": "https://www.youtube.com/shorts/aNhTmFN3EiY",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "구글의 Gemini 기반 음성인식 기술이 일레븐랩스를 능가할 수준이라는 내용을 다룬 영상이다. 조코딩 채널에서 해당 기술을 소개하며 주목을 받고 있다.",
+    "why_it_matters": "구글 Gemini의 음성 기술이 기존 강자인 일레븐랩스를 위협할 수준으로 발전했다면, 음성 AI 시장의 판도가 바뀔 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7708664021164021,
+    "published_at": "2026-12-17T09:30:19Z"
+  },
+  {
+    "id": "latent_space-ainews-claude-conjectures",
+    "section": "deepdive",
+    "title_en": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "title_ko": "Claude의 추측 — AI가 생성한 230만 개 연구 단서에 최대 1억 달러 투자",
+    "url": "https://latent.space/p/ainews-claude-conjectures/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "Anthropic이 AI가 생성한 230만 개의 연구 단서 중 수백 개의 유망한 가설을 검증하기 위해 최대 1억 달러를 투자하는 프로젝트를 진행 중이다. 네 가지 예비 실험 결과가 공개되었으며, 아직 출시되지 않은 Anthropic의 Model 7에 대한 단서도 일부 포함되어 있다. Claude 모델이 스스로 연구 가설을 생성하고 검증하는 AI 주도 과학 연구의 새로운 형태를 보여준다.",
+    "why_it_matters": "AI가 수백만 개의 연구 가설을 스스로 생성·검증하는 Anthropic의 대규모 실험은 AI 주도 과학 발견의 가능성과 방향을 가늠할 수 있는 중요한 사례다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8789219576719577,
+    "published_at": "2026-12-18T03:39:31Z"
+  }
+]
