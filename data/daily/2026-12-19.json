@@ -1,0 +1,373 @@
+[
+  {
+    "id": "hf-2612.23279",
+    "section": "papers",
+    "title_en": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "title_ko": "AASIST4: 음성 딥페이크 탐지의 대규모 연구 — 파운데이션 모델, 데이터, 벤치마크 전반",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "AASIST4는 W2V-BERT 2.0 프론트엔드와 확장된 AASIST 그래프 백엔드를 결합한 음성 딥페이크 탐지 모델로, 42개 코퍼스·40개 이상 언어의 2만 6천 시간 데이터로 학습되었다. 15개 공개 벤치마크에서 풀링 EER 4.05%를 달성해 기존 최고 공개 탐지기(16.3%) 대비 약 4배 낮은 오류율을 기록했다. 80개 이상의 학습 모델 분석을 통해 프론트엔드 선택이 가장 중요하고, 아키텍처보다 학습 데이터가 성능 격차를 결정함을 밝혔다. 모델·코드·데이터와 함께 76개 시스템·34개 데이터셋을 아우르는 오픈 리더보드 'Speech Anti-Spoofing Arena'도 공개했다.",
+    "why_it_matters": "단일 벤치마크에서는 뛰어나 보이지만 실제 환경에서 무너지는 음성 딥페이크 탐지의 한계를 체계적으로 극복하고, 재현 가능한 평가 인프라를 오픈소스로 제공한다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 6.8289456176102075,
+    "published_at": "2026-12-13T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.28817",
+    "section": "papers",
+    "title_en": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "title_ko": "ARC-AGI-3D: 3D 시뮬레이션 환경에서 추상적 목표 기반 태스크 실행 벤치마크",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ARC-AGI-3D는 물리 기반 3D 환경에서 에이전트의 추상적 목표 이해 및 태스크 실행 능력을 평가하는 벤치마크로, 12개 씬·5개 도메인·48개 태스크(96개 변형)를 포함한다. 고수준(High-Level) 평가에서 최상위 에이전트는 45.8%를 해결한 반면 인간은 88.1%를 달성해 여전히 큰 격차가 존재한다. 시각적 탐색이 추상화 격차를 일부 줄이지만, 긴급 상황 대응은 거의 해결되지 않는(4/240) 것으로 나타났다. Native 트랙은 로봇의 관절·그리퍼·센서 등 저수준 제어까지 개방해 자율 시각운동 벤치마킹의 미래 과제를 제시한다.",
+    "why_it_matters": "현존 AI 에이전트가 추상적 지시와 복잡한 3D 물리 환경 사이의 간극을 얼마나 메우지 못하는지 체계적으로 드러내는 도전적 벤치마크다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 5.290459441148391,
+    "published_at": "2026-12-17T09:40:56Z"
+  },
+  {
+    "id": "hf-2612.29160",
+    "section": "papers",
+    "title_en": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "title_ko": "ESPA: 소비자 기기에서 수조 개 파라미터 모델을 구동하는 효율적·안전한 개인 AI 비서",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ESPA는 클라우드 없이 소비자용 노트북·스마트폰에서 초대형 LLM을 온디바이스로 실행하는 개인 AI 비서 시스템이다. 입력 토큰을 청크 단위로 나누고 모델 가중치를 전체 메모리 계층에 분산 배치하는 방식으로, 24GB GPU 노트북에서 1.6조 파라미터 모델, 12GB 메모리 스마트폰에서 7480억 파라미터 모델을 구동한다. LUMI(계층적 전문가 캐싱 엔진), 로그 구조 컨텍스트, FusedSearch 등 세 가지 핵심 기술을 통합해 oMLX 대비 최대 15배 빠른 디코딩과 후속 TTFT를 3초에서 0.1초 미만으로 단축했다. 사용자 데이터는 샌드박스 실행 환경으로 보호되어 프라이버시도 유지된다.",
+    "why_it_matters": "클라우드 의존 없이 수조 파라미터급 모델을 일반 기기에서 실행할 수 있음을 실증해, 온디바이스 AI의 실용적 한계를 대폭 끌어올렸다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "인프라"
+    ],
+    "score": 5.1588830833596715,
+    "published_at": "2026-12-17T12:08:15Z"
+  },
+  {
+    "id": "hf-2612.29238",
+    "section": "papers",
+    "title_en": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "title_ko": "WorldAtlas: 세계 생성 AI를 위한 대규모 통합 벤치마크",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorldAtlas는 영상 합성, 카메라 제어 영상 생성, 3D/4D 생성, 인터랙티브 월드 모델 등 다양한 패러다임을 하나의 프레임워크로 평가하는 통합 벤치마크다. 5,000개의 이미지 조건 사양, 960개의 메모리 입력, 4,961개의 참조 영상을 포함하며 44개 모델/변형에 걸쳐 113회 리더보드 실행을 수행했다. 주요 발견으로, 시각적 품질이 높은 모델일수록 카메라 제어나 물리적 일관성이 약한 경향이 나타났으며, 장시간 롤아웃에서는 액션 정확도와 장면 복원력이 대부분의 모델에서 저하됐다.",
+    "why_it_matters": "시각 품질과 세계 일관성 간의 근본적 트레이드오프를 체계적으로 드러내, 진정한 '세계 지능' 달성을 위한 AI 연구 방향을 재정립한다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 5.04305126783455,
+    "published_at": "2026-12-17T12:43:42Z"
+  },
+  {
+    "id": "hf-2612.29132",
+    "section": "papers",
+    "title_en": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "title_ko": "Recurva: 중첩 루프를 통한 명시적 재귀 자기개선 프레임워크",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Recurva는 AI 시스템이 작업 성능뿐 아니라 개선 메커니즘 자체를 최적화하는 재귀적 자기개선(RSI) 알고리즘을 설계·실행·디버깅·감사할 수 있는 인프라다. 핵심은 알고리즘 독립적인 중첩 루프 프로토콜로, 내부 루프가 자기개선을 수행하고 외부 루프가 그 개선 메커니즘을 최적화한다. 사례 연구로 구현한 Harness²는 CyberGym에서 재현율을 28.47%에서 42.87%로 향상시켰으나, 객관적 피드백이 부재한 Harvey LAB에서는 유의미한 성과를 내지 못해 RSI의 한계와 진단 가능성을 동시에 보여줬다. Recurva는 오픈소스로 공개될 예정이다.",
+    "why_it_matters": "RSI를 암묵적 목표가 아닌 명시적·진단 가능한 실험으로 전환하는 인프라를 제공해, AI 자기개선 연구의 재현성과 투명성을 높일 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 4.871201010907891,
+    "published_at": "2026-12-17T11:56:37Z"
+  },
+  {
+    "id": "google_blog-2026-google-year-in-review",
+    "section": "releases",
+    "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "title_ko": "구글의 2026년 연구 성과 리뷰: 에이전트 시대를 위한 혁신들",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 한 해 동안 이룬 주요 AI 연구 성과들을 돌아보는 리뷰를 발표했다. 로봇공학, 멀티모달 AI, Gemini 및 Gemma 모델 등 다양한 분야의 연구 성과가 포함된 것으로 보인다. 에이전트 시대를 위한 기술적 돌파구들이 주요 내용으로 다뤄진다.",
+    "why_it_matters": "구글의 연간 연구 성과 총정리는 AI 에이전트 및 기반 모델 기술의 현재 방향성을 가늠할 수 있는 중요한 지표다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8095254629629629,
+    "published_at": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-human-oversight-of-ai-research",
+    "section": "releases",
+    "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "title_ko": "루프 안에 머물기: AI 연구 에이전트에 대한 인간 감독 측정",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI 연구 과정에서 인간의 감독 수준을 측정하는 연구를 발표했다. Codex가 실험 설계 시 내리는 결정들을 추적하고, 연구자들이 그 결정을 얼마나 자주 식별할 수 있는지를 평가한다. 이는 에이전트 기반 AI 연구에서 인간이 얼마나 실질적으로 관여하는지를 정량화하려는 시도다.",
+    "why_it_matters": "AI 에이전트가 연구를 주도하는 시대에 인간 감독의 실효성을 측정하는 프레임워크는 안전한 자율 AI 시스템 구축의 핵심 과제다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.7827397486772487,
+    "published_at": "2026-12-18T11:30:00Z"
+  },
+  {
+    "id": "openai_blog-how-we-built-intelligent-ui",
+    "section": "releases",
+    "title_en": "How we built Intelligent UI in ChatGPT",
+    "title_ko": "OpenAI가 ChatGPT에 Intelligent UI를 구축한 방법",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 ChatGPT에 Intelligent UI를 도입하기 위해 새로운 응답 포맷, 서버 사이드 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 설계·구축했다. 이 글에서는 각 구성 요소가 어떻게 협력하여 동적이고 적응형 UI를 제공하는지 설명한다.",
+    "why_it_matters": "LLM 출력을 단순 텍스트가 아닌 구조화된 네이티브 UI로 렌더링하는 아키텍처를 공개함으로써, AI 제품 개발의 새로운 UI 패러다임을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7619064153439153,
+    "published_at": "2026-12-18T08:00:00Z"
+  },
+  {
+    "id": "openai_blog-introducing-gpt-live-1-2",
+    "section": "releases",
+    "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
+    "title_ko": "전이중 영상 지원 GPT-Live-1.2 출시",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 전이중(full-duplex) 영상 기능을 갖춘 GPT-Live-1.2를 ChatGPT와 OpenAI API에 도입했다. 이 모델은 사용자가 공유한 화면이나 영상을 실시간으로 보면서 동시에 듣고 응답할 수 있다.",
+    "why_it_matters": "영상·음성·텍스트를 동시에 처리하는 실시간 멀티모달 AI가 API로 제공됨으로써 대화형 AI 애플리케이션 개발의 가능성이 크게 확장된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7619064153439153,
+    "published_at": "2026-12-18T08:00:00Z"
+  },
+  {
+    "id": "github_trending-openai/plugins",
+    "section": "releases",
+    "title_en": "openai/plugins",
+    "title_ko": "OpenAI Codex 플러그인 공식 예제 저장소 공개",
+    "url": "https://github.com/openai/plugins",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenAI가 Codex 플러그인 예제를 모은 공식 GitHub 저장소를 공개했다. 각 플러그인은 `plugin.json` 매니페스트와 함께 스킬, 에이전트, 커맨드 등 다양한 구성 요소를 포함할 수 있다. Figma, Notion, iOS/macOS/웹 앱 빌드, Expo, Netlify 등 다양한 도메인의 풍부한 예제가 포함되어 있다.",
+    "why_it_matters": "Codex 플러그인 개발 표준 구조와 실전 예제를 한눈에 파악할 수 있어, 개발자가 자체 플러그인을 빠르게 제작하는 데 직접적인 참고가 된다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.75057208994709,
+    "published_at": "2026-12-18T06:05:45Z"
+  },
+  {
+    "id": "github_trending-shanraisshan/claude-code-best-practice",
+    "section": "releases",
+    "title_en": "shanraisshan/claude-code-best-practice",
+    "title_ko": "Claude Code 모범 사례 모음: 바이브 코딩에서 에이전틱 엔지니어링까지",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code를 효과적으로 활용하기 위한 개념(서브에이전트, 커맨드, 스킬, 훅, MCP 등), 개발 워크플로우, 팁·트릭 84개를 정리한 GitHub 레포지터리다. Boris Cherny(Claude Code 창시자), Thariq 등 Anthropic 팀원들의 실전 노하우와 커뮤니티 베스트 프랙티스를 망라한다. 크로스 모델 워크플로우(Codex, Gemini 연동), 스킬 컬렉션, 에이전트 컬렉션 등도 체계적으로 분류·비교한다.",
+    "why_it_matters": "Claude Code를 단순 채팅봇이 아닌 에이전틱 엔지니어링 도구로 활용하려는 개발자에게 가장 포괄적인 실전 레퍼런스 역할을 한다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.75057208994709,
+    "published_at": "2026-12-18T06:05:45Z"
+  },
+  {
+    "id": "github_trending-google-gemini/gemini-skills",
+    "section": "releases",
+    "title_en": "google-gemini/gemini-skills",
+    "title_ko": "Google Gemini API 스킬 라이브러리 공개",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Google이 Gemini API, SDK, 모델/에이전트 연동을 위한 '스킬(Skills)' 라이브러리를 오픈소스로 공개했다. LLM의 학습 시점 이후 변경된 최신 API 사용법·모범 사례를 에이전트에 경량 컨텍스트로 주입하는 기법으로, Gemini 3 Flash에서 87%, Gemini 3.1 Pro에서 96%의 정확한 API 코드 생성률을 달성했다고 밝혔다. RAG, Live API, 임베딩, 비디오 생성 등 다양한 스킬이 포함되어 있으며 Claude Code, Cursor, OpenAI Codex 등 주요 AI 코딩 어시스턴트에 설치해 활용할 수 있다.",
+    "why_it_matters": "LLM의 지식 공백을 메우는 경량 스킬 주입 방식으로, Gemini API 기반 에이전트·앱 개발 시 최신 SDK 변경 사항을 자동으로 반영할 수 있어 개발 생산성을 높일 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "RAG"
+    ],
+    "score": 0.75057208994709,
+    "published_at": "2026-12-18T06:05:45Z"
+  },
+  {
+    "id": "hn-50953587",
+    "section": "community",
+    "title_en": "Gemini Helium",
+    "title_ko": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hacker News에 'Gemini Helium'이라는 제목의 게시물이 등록되었다. 상세 설명이 제공되지 않아 구체적인 내용은 확인하기 어렵다.",
+    "why_it_matters": "정보가 충분하지 않아 중요도를 판단하기 어렵다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.58245879283401,
+    "published_at": "2026-12-18T16:33:12Z"
+  },
+  {
+    "id": "hn-50953345",
+    "section": "community",
+    "title_en": "Anthropic's Rattle Language",
+    "title_ko": "Anthropic의 Rattle 언어",
+    "url": "https://github.com/anthropics/rattle",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 'Rattle'이라는 이름의 언어를 개발한 것으로 알려졌다. 상세한 설명은 제공되지 않아 구체적인 용도나 특징은 확인되지 않는다.",
+    "why_it_matters": "Anthropic이 자체 언어를 개발 중이라는 점에서 AI 인프라 및 개발 도구 생태계에 영향을 줄 수 있다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 10.350659920135712,
+    "published_at": "2026-12-18T16:15:01Z"
+  },
+  {
+    "id": "hn-50948647",
+    "section": "community",
+    "title_en": "Lies, Damned Lies, and AI Benchmarks",
+    "title_ko": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "AI 벤치마크의 신뢰성과 오용 문제를 다루는 글이다. 벤치마크 수치가 실제 성능을 제대로 반영하지 못하거나 오해를 불러일으킬 수 있다는 점을 비판적으로 조명한다.",
+    "why_it_matters": "AI 모델 선택 시 벤치마크 수치를 맹신하면 안 된다는 경고로, 개발자들이 평가 지표를 비판적으로 해석해야 함을 상기시킨다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.821036854720465,
+    "published_at": "2026-12-18T08:44:07Z"
+  },
+  {
+    "id": "hn-50953208",
+    "section": "community",
+    "title_en": "GPT‑Live‑1.2 with full-duplex video",
+    "title_ko": "GPT-Live-1.2, 풀듀플렉스 비디오 지원",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "GPT-Live-1.2가 풀듀플렉스 비디오 기능을 지원하게 되었다는 소식이다. 풀듀플렉스는 송수신이 동시에 이루어지는 방식으로, 실시간 양방향 비디오 상호작용이 가능해짐을 의미한다.",
+    "why_it_matters": "실시간 양방향 비디오 처리 지원은 AI 기반 화상 대화 및 멀티모달 인터랙션의 새로운 가능성을 열 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.644086955240288,
+    "published_at": "2026-12-18T16:04:39Z"
+  },
+  {
+    "id": "hn-50957517",
+    "section": "community",
+    "title_en": "Muse Glimmer 1.5",
+    "title_ko": "Muse Glimmer 1.5 출시",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Muse Glimmer 1.5가 공개되었다. 상세한 설명이 제공되지 않아 구체적인 기능이나 변경 사항은 확인하기 어렵다.",
+    "why_it_matters": "Hacker News에 등재될 만큼 커뮤니티의 주목을 받은 릴리스이나, 추가 정보 확인이 필요하다.",
+    "tags": [],
+    "score": 9.309598109647364,
+    "published_at": "2026-12-18T21:24:54Z"
+  },
+  {
+    "id": "youtube-0eE8pwn2zKI",
+    "section": "video",
+    "title_en": "오픈AI가 직접 알려주는 ChatGPT 사용법",
+    "title_ko": "오픈AI가 직접 알려주는 ChatGPT 올바른 사용법",
+    "url": "https://www.youtube.com/shorts/0eE8pwn2zKI",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 오픈AI가 직접 소개하는 ChatGPT 활용법을 다룬 영상입니다. 영상 세부 내용은 공개된 설명란에 명시되지 않았으나, ChatGPT와 OpenAI 관련 실용적인 사용 팁을 중심으로 구성된 것으로 보입니다.",
+    "why_it_matters": "오픈AI 공식 가이드 기반의 ChatGPT 활용법을 한국어로 접할 수 있는 콘텐츠로, 국내 개발자와 비개발자 모두에게 실용적인 참고 자료가 될 수 있습니다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7857324735449736,
+    "published_at": "2026-12-18T12:00:10Z"
+  },
+  {
+    "id": "youtube-z2fLNjDAVdg",
+    "section": "video",
+    "title_en": "진짜 프롬프트 잘 짜는 방법",
+    "title_ko": "진짜 프롬프트 잘 짜는 방법",
+    "url": "https://www.youtube.com/shorts/z2fLNjDAVdg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 프롬프트를 효과적으로 작성하는 방법을 다루는 영상이다. 바이브 코딩 및 AI 에이전트 활용과 연계된 실용적인 프롬프트 작성법을 소개한다.",
+    "why_it_matters": "프롬프트 설계 능력은 AI 도구를 실무에 활용하는 개발자에게 핵심 역량으로 부상하고 있다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7798263888888889,
+    "published_at": "2026-12-18T11:00:38Z"
+  },
+  {
+    "id": "youtube-phzWKOa1cZk",
+    "section": "video",
+    "title_en": "프롬프트 열심히 짜는게 헛수고인 이유",
+    "title_ko": "프롬프트 열심히 짜는 게 헛수고인 이유",
+    "url": "https://www.youtube.com/shorts/phzWKOa1cZk",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 프롬프트 엔지니어링에 과도하게 공을 들이는 것이 비효율적일 수 있다는 주제를 다룬 영상이다. 바이브 코딩과 AI 에이전트 활용 맥락에서 프롬프트 작성 방식에 대한 새로운 시각을 제시한다.",
+    "why_it_matters": "프롬프트 최적화보다 AI 에이전트 중심의 접근법이 더 효율적일 수 있다는 관점은 개발자의 AI 활용 전략을 재고하게 한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.770899470899471,
+    "published_at": "2026-12-18T09:30:39Z"
+  },
+  {
+    "id": "simon_willison-search-open-data-portals",
+    "section": "deepdive",
+    "title_en": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "title_ko": "Datasette로 공개 데이터 포털 검색 및 데이터 가져오기 (Datasette Advent 18일차)",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Datasette Advent 18일차에 두 가지 새로운 플러그인이 공개됐다. `datasette-import-from-url`은 CSV, TSV, JSON 데이터를 URL로 붙여넣어 테이블에 가져오는 UI를 제공하고, `datasette-open-data-search`는 Socrata 정부 공개 데이터 포털을 검색해 해당 가져오기 폼을 자동으로 채워준다. 두 플러그인 모두 브라우저에서 Datasette Lite를 통해 바로 체험할 수 있다.",
+    "why_it_matters": "정부 공개 데이터를 코드 없이 브라우저에서 바로 Datasette로 가져올 수 있어 데이터 탐색 접근성이 크게 향상된다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.8423627645502645,
+    "published_at": "2026-12-18T21:31:00Z"
+  }
+]
