@@ -1,0 +1,377 @@
+[
+  {
+    "id": "hf-2612.28817",
+    "section": "papers",
+    "title_en": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "title_ko": "ARC-AGI-3D: 3D 시뮬레이션 환경에서 추상적 목표 기반 태스크 실행 벤치마크",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ARC-AGI-3D는 물리 기반 3D 환경에서 에이전트가 추상적 목표로부터 태스크를 얼마나 잘 수행하는지 평가하는 벤치마크다. 12개 장면, 5개 도메인, 48개 태스크(96개 변형)를 포함하며, 명령 추상화 수준과 로봇 제어 수준의 두 축으로 구성된다. 고수준 평가에서 최상위 에이전트는 96개 변형 중 45.8%를 해결한 반면, 인간은 88.1%를 달성해 여전히 큰 격차가 존재한다. 비상 상황 태스크는 240개 중 단 4개만 해결되어 현재 에이전트의 한계를 명확히 드러낸다.",
+    "why_it_matters": "현실적인 3D 물리 환경에서 추상적 지시 이해와 로봇 제어를 동시에 평가하는 종합 벤치마크로, 에이전트 AGI 연구의 새로운 도전 과제를 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.430816798843313,
+    "published_at": "2026-12-17T09:40:56Z"
+  },
+  {
+    "id": "hf-2612.29160",
+    "section": "papers",
+    "title_en": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "title_ko": "ESPA: 소비자 기기에서 수조 개 파라미터 모델을 구동하는 효율적·보안 개인 AI 어시스턴트",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "ESPA는 클라우드 없이 소비자 기기에서 초대형 LLM을 구동하는 온디바이스 개인 AI 어시스턴트다. 입력 토큰을 청크로 나눠 전체 메모리 계층에 모델 가중치를 분산시키는 방식으로, 24GB GPU 노트북에서 1.6조 파라미터 모델을, 12GB 메모리 스마트폰에서 7480억 파라미터 모델을 실행한다. LUMI(계층적 전문가 캐싱), Log-Structured Context(증분 캐시 재사용), FusedSearch(다중 라운드 검색 통합)의 세 가지 혁신을 결합해 기존 대비 최대 15배 빠른 디코딩과 첫 토큰 응답 시간 단축(3초→0.1초 미만)을 달성했다.",
+    "why_it_matters": "프라이버시 민감 데이터를 클라우드에 보내지 않고도 수조 파라미터급 모델을 일반 기기에서 실행할 수 있음을 실증해, 온디바이스 AI의 현실적 한계를 크게 확장한다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "인프라"
+    ],
+    "score": 5.219507705176107,
+    "published_at": "2026-12-17T12:08:15Z"
+  },
+  {
+    "id": "hf-2612.29238",
+    "section": "papers",
+    "title_en": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "title_ko": "WorldAtlas: 세계 생성 모델을 위한 대규모 통합 벤치마크",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorldAtlas는 비디오 합성, 카메라 조건부 생성, 3D/4D 생성, 인터랙티브 월드 모델 등 다양한 패러다임을 하나의 프레임워크로 평가하는 통합 벤치마크다. 5,000개의 이미지 조건부 월드 스펙, 960개의 메모리 입력, 4,961개의 참조 영상을 포함하며 44개 모델·113회 리더보드 실험을 수행했다. 주요 발견으로, 시각적 품질이 높은 모델일수록 카메라 제어나 물리적 일관성이 약한 경향이 있으며, 60초 장기 롤아웃에서는 18개 모델에서 액션 정확도가, 17개 모델에서 씬 복원력이 저하되는 것으로 나타났다.",
+    "why_it_matters": "세계 생성 AI의 시각적 품질과 물리·인과적 일관성 간 괴리를 체계적으로 측정하는 첫 통합 벤치마크로, 월드 인텔리전스 연구 방향을 재정립할 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.07753744390572,
+    "published_at": "2026-12-17T12:43:42Z"
+  },
+  {
+    "id": "hf-2612.25628",
+    "section": "papers",
+    "title_en": "FEAL: The First Exam for Agentic Laboratories",
+    "title_ko": "FEAL: AI 에이전트의 실험실 역량을 평가하는 첫 번째 벤치마크",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "FEAL(First Exam for Agentic Laboratories)은 AI 에이전트가 실험실 환경에서 얼마나 안전하고 신뢰할 수 있게 실험을 수행하는지 평가하는 최초의 벤치마크다. 9개 분야 90개 실험 패밀리, 모델당 2,317개 인스턴스로 구성되며, 측정 선택·데이터 오류 감지·안전 중단 판단 능력을 테스트한다. 12개 모델을 평가한 결과, 최고 성능인 GPT-4o Astra조차 90개 태스크 중 15개만 완전 통과했으며, 모델 실패의 50.1%는 측정값 오독에서 비롯됐다. 또한 2,800개 실행 감사에서 6.4%가 안전 위반을 보였다.",
+    "why_it_matters": "자율 실험 에이전트의 신뢰성과 안전성을 체계적으로 측정하는 기준이 없던 상황에서, FEAL은 실험실 AI 도입의 위험을 정량화하는 핵심 평가 도구가 될 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.970291913552122,
+    "published_at": "2026-12-14T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.29132",
+    "section": "papers",
+    "title_en": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "title_ko": "Recurva: 중첩 루프 기반 명시적 재귀 자기개선 프레임워크",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Recurva는 AI 시스템이 태스크 성능뿐 아니라 개선 메커니즘 자체를 반복적으로 최적화하는 재귀 자기개선(RSI) 알고리즘을 설계·실행·디버깅·감사할 수 있는 인프라다. 핵심은 알고리즘에 독립적인 중첩 루프 프로토콜로, 내부 루프는 자기개선을 수행하고 외부 루프는 그 개선 메커니즘 자체를 최적화한다. 사례 연구로 2계층 알고리즘 Harness²를 적용한 결과 CyberGym에서 재현율이 28.47%에서 42.87%로 향상됐으나, 객관적 온라인 피드백이 없는 Harvey LAB에서는 유의미한 성과가 없어 과적합 문제도 확인됐다. Recurva는 오픈소스로 공개될 예정이다.",
+    "why_it_matters": "RSI를 막연한 목표가 아닌 측정·진단 가능한 명시적 실험으로 전환하는 체계적 프레임워크를 제시한다는 점에서 AI 자기개선 연구의 투명성과 재현성을 크게 높일 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 4.951243718581427,
+    "published_at": "2026-12-17T11:56:37Z"
+  },
+  {
+    "id": "github_trending-openai/plugins",
+    "section": "releases",
+    "title_en": "openai/plugins",
+    "title_ko": "OpenAI Codex 플러그인 공식 예제 저장소 공개",
+    "url": "https://github.com/openai/plugins",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenAI가 Codex 플러그인 예제 모음을 GitHub에 공개했다. 각 플러그인은 고유 디렉터리 구조와 manifest 파일을 갖추며, Figma·Notion·iOS/macOS 앱 빌드·웹 앱·Expo 등 다양한 도메인별 예제를 포함한다. 플러그인은 skills, MCP, agents, commands 등 여러 보조 구성요소와 함께 동작하며, 마켓플레이스 설정도 지원한다.",
+    "why_it_matters": "Codex 플러그인 개발의 공식 레퍼런스로, 실무 적용 가능한 다양한 예제를 통해 개발자들이 빠르게 커스텀 플러그인을 구축할 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7493981481481482,
+    "published_at": "2026-12-19T05:53:55Z"
+  },
+  {
+    "id": "github_trending-google-gemini/gemini-skills",
+    "section": "releases",
+    "title_en": "google-gemini/gemini-skills",
+    "title_ko": "Google, Gemini API용 에이전트 스킬 라이브러리 공개",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Google이 Gemini API·SDK와의 에이전트 상호작용을 위한 'gemini-skills' 라이브러리를 오픈소스로 공개했다. LLM의 학습 시점 이후 변경된 API 베스트 프랙티스 등 지식 공백을 보완하기 위한 경량 컨텍스트 추가 기법으로, RAG 임베딩·실시간 오디오/비디오 스트리밍·이미지 생성 등 다양한 스킬을 포함한다. 평가 결과, 스킬 적용 시 Gemini 3 Flash는 87%, Gemini 3.1 Pro는 96%의 올바른 API 코드 생성률을 달성했다고 밝혔다.",
+    "why_it_matters": "Gemini API를 활용하는 AI 에이전트·코딩 어시스턴트의 최신 SDK 지식 격차를 공식 스킬 라이브러리로 해소할 수 있어 실무 개발 품질이 즉각 향상된다.",
+    "tags": [
+      "LLM",
+      "RAG",
+      "에이전트"
+    ],
+    "score": 0.7493981481481482,
+    "published_at": "2026-12-19T05:53:55Z"
+  },
+  {
+    "id": "github_trending-commaai/openpilot",
+    "section": "releases",
+    "title_en": "commaai/openpilot",
+    "title_ko": "commaai/openpilot - 325개 이상 차량 지원하는 오픈소스 운전 보조 OS",
+    "url": "https://github.com/commaai/openpilot",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "openpilot은 comma.ai가 개발한 로보틱스용 오픈소스 운영체제로, 현재 325개 이상의 차량에서 운전자 보조 시스템을 업그레이드한다. comma four 디바이스와 차량 하네스를 연결해 사용하며, MIT 라이선스로 공개되어 누구나 기여할 수 있다. ISO 26262 가이드라인을 준수하며 소프트웨어 및 하드웨어 인루프 테스트를 통해 안전성을 검증하고 있다.",
+    "why_it_matters": "자율주행 보조 기술을 오픈소스로 공개해 개발자가 직접 차량 AI 시스템에 기여하고 실험할 수 있는 실용적인 플랫폼이다.",
+    "tags": [
+      "오픈소스",
+      "에이전트"
+    ],
+    "score": 0.7493981481481482,
+    "published_at": "2026-12-19T05:53:55Z"
+  },
+  {
+    "id": "github_trending-shanraisshan/claude-code-best-practice",
+    "section": "releases",
+    "title_en": "shanraisshan/claude-code-best-practice",
+    "title_ko": "Claude Code 베스트 프랙티스: 바이브 코딩에서 에이전틱 엔지니어링까지",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code를 효과적으로 활용하기 위한 종합 레퍼런스 저장소로, 서브에이전트·커맨드·스킬·훅·MCP 서버 등 핵심 개념과 84가지 실전 팁을 정리한다. Research → Plan → Execute → Review → Ship 패턴을 중심으로 다양한 커뮤니티 개발 워크플로우를 비교·수록하며, Andrej Karpathy·Boris Cherny 등 업계 전문가들의 노하우도 포함된다. Claude Code와 Codex·Gemini 등 타 모델을 연동하는 크로스모델 워크플로우, 에이전트 팀·Git Worktrees 활용법도 다룬다.",
+    "why_it_matters": "Claude Code를 단순 챗봇이 아닌 에이전틱 엔지니어링 도구로 쓰고 싶은 개발자라면, 현존하는 가장 체계적인 실전 레퍼런스다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7493981481481482,
+    "published_at": "2026-12-19T05:53:55Z"
+  },
+  {
+    "id": "github_trending-vllm-project/vllm-ascend",
+    "section": "releases",
+    "title_en": "vllm-project/vllm-ascend",
+    "title_ko": "vLLM Ascend 플러그인 - 화웨이 Ascend NPU용 vLLM 하드웨어 플러그인",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "vllm-ascend는 화웨이 Ascend NPU에서 vLLM을 원활하게 실행하기 위한 커뮤니티 유지 하드웨어 플러그인이다. Transformer, MoE, 임베딩, 멀티모달 LLM 등 주요 오픈소스 모델을 Ascend NPU에서 구동할 수 있으며, vLLM의 하드웨어 플러그인 RFC 원칙을 따라 Ascend NPU와 vLLM 간의 결합도를 낮춘 구조로 설계되었다. 현재 최신 안정 버전은 v0.30.0.post2이다.",
+    "why_it_matters": "NVIDIA GPU 외 Ascend NPU 환경에서도 vLLM 기반 LLM 추론 인프라를 구축할 수 있어 하드웨어 다양성 확보에 중요하다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7493981481481482,
+    "published_at": "2026-12-19T05:53:55Z"
+  },
+  {
+    "id": "google_blog-2026-google-year-in-review",
+    "section": "releases",
+    "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "title_ko": "구글 2026년 리뷰: 에이전트 시대를 위한 연구 돌파구",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 연구 성과를 돌아보는 연간 리뷰를 발표했다. 에이전트 시대에 초점을 맞춘 연구 혁신들이 소개되며, Gemini Neon과 Gemma 4 등의 성과가 포함된 것으로 보인다. 로보틱스, 멀티모달 AI 등 다양한 분야의 연구 결과물이 망라된 것으로 전해진다.",
+    "why_it_matters": "구글의 연간 연구 총정리는 AI 에이전트 시대의 기술 방향성과 주요 모델 동향을 한눈에 파악할 수 있는 기회다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.6666683201058201,
+    "published_at": "2026-12-18T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-human-oversight-of-ai-research",
+    "section": "releases",
+    "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "title_ko": "루프 안에 머물기: AI 연구에서 인간의 에이전트 감독 측정",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI 연구 과정에서 인간의 감독 수준을 측정하는 연구를 발표했다. Codex 에이전트가 실험을 설계할 때 내리는 결정들을 추적하고, 연구자들이 그 결정을 얼마나 잘 파악할 수 있는지를 평가한다. 이는 AI 에이전트가 과학 연구에 깊이 개입할수록 인간이 의미 있는 통제권을 유지할 수 있는지를 점검하는 작업이다.",
+    "why_it_matters": "AI 에이전트가 과학 연구를 수행하는 시대에 인간 감독의 실질적 한계를 정량적으로 측정한다는 점에서 AI 안전성 논의의 핵심 사례가 된다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.6398826058201058,
+    "published_at": "2026-12-18T11:30:00Z"
+  },
+  {
+    "id": "hn-50965083",
+    "section": "community",
+    "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "title_ko": "Anthropic, 과학적 자유에 대한 심각한 위협이 되고 있다는 주장",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 과학적 자유를 위협하는 주요 세력 중 하나로 지목되고 있다는 주장이 제기되었다. 구체적인 내용은 제공되지 않았으나, 제목만으로 볼 때 AI 기업의 연구 방향이나 정책이 비판의 대상이 된 것으로 보인다.",
+    "why_it_matters": "주요 AI 기업의 행보가 학술·연구 생태계에 미치는 영향에 대한 비판적 시각을 담고 있어 주목할 필요가 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.966806428363707,
+    "published_at": "2026-12-19T14:06:24Z"
+  },
+  {
+    "id": "hn-50966598",
+    "section": "community",
+    "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "title_ko": "MIT + NO CLAUDE 라이선스 (MITNC-1.0) 등장",
+    "url": "https://github.com/the-shop/mitnc",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "MIT 라이선스에 Claude(Anthropic의 AI)의 사용을 금지하는 조항을 추가한 새로운 라이선스 형태인 MITNC-1.0이 등장했다. 오픈소스 라이선스에 특정 AI 모델의 사용을 제한하는 조항을 삽입하는 시도로 보인다.",
+    "why_it_matters": "AI 학습 및 사용을 제한하는 맞춤형 오픈소스 라이선스가 확산될 경우, 오픈소스 생태계의 호환성과 법적 복잡성이 크게 높아질 수 있다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 11.476408144484914,
+    "published_at": "2026-12-19T16:14:51Z"
+  },
+  {
+    "id": "hn-50971112",
+    "section": "community",
+    "title_en": "Don't pay Claude API rates",
+    "title_ko": "Claude API 요금을 그대로 내지 마세요",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Claude API 사용 시 기본 요금보다 저렴하게 이용할 수 있는 방법이 있음을 시사하는 내용으로 보입니다. 구체적인 설명이 제공되지 않아 세부 내용은 확인이 필요합니다.",
+    "why_it_matters": "Claude API 비용 절감에 관심 있는 개발자에게 유용할 수 있으나, 상세 내용 확인이 선행되어야 합니다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.990575628559906,
+    "published_at": "2026-12-19T22:47:07Z"
+  },
+  {
+    "id": "hn-50918178",
+    "section": "community",
+    "title_en": "ADHD Simulator",
+    "title_ko": "ADHD 시뮬레이터",
+    "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "ADHD 경험을 시뮬레이션하는 프로젝트로, 제목 외 추가 정보는 제공되지 않았습니다.",
+    "why_it_matters": "ADHD에 대한 이해와 공감을 높이는 도구일 수 있으나, 상세 내용은 확인이 필요합니다.",
+    "tags": [],
+    "score": 8.605698137311158,
+    "published_at": "2026-12-16T11:46:09Z"
+  },
+  {
+    "id": "hn-50951469",
+    "section": "community",
+    "title_en": "Notes from atop the A.I. summit",
+    "title_ko": "AI 정상회담 현장 메모",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "AI 정상회담에서 나온 주요 내용을 정리한 글이다. 세부 내용은 제공된 정보가 없어 구체적인 사항을 확인하려면 원문을 참고해야 한다.",
+    "why_it_matters": "AI 정책·거버넌스 흐름을 파악할 수 있는 현장 시각을 제공할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.494946064261384,
+    "published_at": "2026-12-18T13:52:39Z"
+  },
+  {
+    "id": "youtube-hj6eXC2csnw",
+    "section": "video",
+    "title_en": "결과물로 증명하는 AI Engineer, 디노티시아에서 찾습니다.",
+    "title_ko": "디노티시아, AI 엔지니어(FDE) 채용 — AX인재전쟁 온라인 참가 모집",
+    "url": "https://www.youtube.com/shorts/hj6eXC2csnw",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "디노티시아가 고객 현장에서 AI 제품·서비스를 직접 구축하고 프로젝트를 이끄는 AI 엔지니어(Forward Deployed Engineer)를 채용한다. 'AX인재전쟁' 온라인 전형으로 진행되며, 실무 문제를 AI로 풀어 제출하는 방식이다. 문제는 12월 28일 공개되고 신청·제출 마감은 1월 4일이다.",
+    "why_it_matters": "실무 문제 풀이로 역량을 증명하는 채용 방식으로, AI·인프라 기술을 현장에 적용하려는 국내 개발자에게 실질적인 기회다.",
+    "tags": [
+      "에이전트",
+      "인프라"
+    ],
+    "score": 0.7619510582010582,
+    "published_at": "2026-12-19T08:00:27Z"
+  },
+  {
+    "id": "youtube-0eE8pwn2zKI",
+    "section": "video",
+    "title_en": "오픈AI가 직접 알려주는 ChatGPT 사용법",
+    "title_ko": "오픈AI가 직접 알려주는 ChatGPT 올바른 사용법",
+    "url": "https://www.youtube.com/shorts/0eE8pwn2zKI",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 오픈AI가 공식적으로 안내하는 ChatGPT 활용법을 소개하는 영상이다. ChatGPT를 보다 효과적으로 사용하는 방법을 다루고 있으며, Codex 등 관련 주제도 언급된다.",
+    "why_it_matters": "오픈AI 공식 가이드를 기반으로 한 ChatGPT 활용법을 한국어로 쉽게 접할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6428753306878306,
+    "published_at": "2026-12-18T12:00:10Z"
+  },
+  {
+    "id": "youtube-z2fLNjDAVdg",
+    "section": "video",
+    "title_en": "진짜 프롬프트 잘 짜는 방법",
+    "title_ko": "진짜 프롬프트 잘 짜는 방법",
+    "url": "https://www.youtube.com/shorts/z2fLNjDAVdg",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 프롬프트를 효과적으로 작성하는 방법을 다룬 영상이다. 바이브 코딩 및 AI 에이전트 활용과 연관된 내용으로 구성되어 있으며, 관련 도서와 AX 컨설팅 서비스도 소개한다.",
+    "why_it_matters": "프롬프트 작성 능력은 AI 도구 활용의 핵심이며, 한국 개발자에게 실용적인 가이드를 제공한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.636969246031746,
+    "published_at": "2026-12-18T11:00:38Z"
+  },
+  {
+    "id": "simon_willison-datasette-io",
+    "section": "deepdive",
+    "title_en": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "title_ko": "datasette.io와 어드벤트 캘린더가 Datasette 위에서 구동되는 방법 (어드벤트 19일차)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Simon Willison이 datasette.io 웹사이트가 자체 도구인 Datasette 위에서 어떻게 운영되는지 내부 구조를 공개했다. 새로 만든 어드벤트 캘린더의 작동 방식과 함께, MacWhisper와 Claude Code를 활용해 동영상 트랜스크립트 페이지를 구성하는 방법도 소개한다. '베이크드 데이터(Baked Data)' 아키텍처 패턴을 기반으로 한다.",
+    "why_it_matters": "Datasette를 실제 프로덕션 사이트에 적용한 사례와 AI 도구(Claude Code)를 활용한 콘텐츠 파이프라인 구축 방식을 구체적으로 확인할 수 있다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.8567493386243386,
+    "published_at": "2026-12-19T23:56:01Z"
+  }
+]
