@@ -1,0 +1,369 @@
+[
+  {
+    "id": "hf-2612.31363",
+    "section": "papers",
+    "title_en": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "title_ko": "Delta3R: 스트리밍 3D 재건을 위한 델타 메모리 모델",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Delta3R는 비디오 스트림에서 카메라 포즈와 장면 기하학을 실시간으로 복원하는 스트리밍 3D 재건 모델이다. 핵심 기술인 프레임별 델타 어텐션(FDA)을 통해 고정 크기 순환 상태를 유지하면서 장·단거리 기하학적 정보를 효율적으로 처리하며, 토큰 단위 KDA 대비 모듈 수준 피크 메모리를 약 40% 절감한다. SpatialBench Dense 벤치마크(16개 데이터셋, 119개 장면)에서 AUC@30, 깊이 정확도, 포인트클라우드 F-Score 각각 2.6, 9.7, 4.6 퍼센트포인트 향상으로 기존 최강 경쟁 방법을 능가했다.",
+    "why_it_matters": "메모리와 연산량을 제한하면서도 긴 시퀀스에서의 오류 누적 없이 고품질 3D 재건을 실현해 실시간 로봇·AR 응용에 직접 활용 가능성이 높다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 5.418840607796598,
+    "published_at": "2026-12-17T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.28863",
+    "section": "papers",
+    "title_en": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "title_ko": "TwinEnv-Bench: 소프트웨어 에이전트의 환경 적응력을 평가하는 반사실적 벤치마크",
+    "url": "https://huggingface.co/papers/2612.28863",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "TwinEnv-Bench는 소프트웨어·터미널 에이전트가 획일적인 '온실' 컨테이너가 아닌 이질적인 실제 환경에서 얼마나 적응할 수 있는지를 평가하는 벤치마크다. 93개의 스크립팅·시스템·데이터 엔지니어링 태스크를 기준 환경과 단일 변수가 변경된 Linux 샌드박스에서 쌍으로 구성했으며, 9개 최신 모델을 대상으로 5,022개 궤적을 분석한 결과 기준 성능 99.0%가 E2E 목표 Pass@1 기준 48.3%로 급락했다. 사전 시스템 프롬프트는 잠재적 정확도를 최대 29.5%p 향상시키지만, 토큰 오버헤드 62~149% 증가와 강력한 모델 성능 저하 등 불안정한 임시방편에 불과하다. 연구진은 환경 탐색과 경계 안전 코드 생성 능력을 에이전트 정책 자체에 내재화해야 한다고 결론짓는다.",
+    "why_it_matters": "실제 배포 환경의 이질성을 무시한 채 온실 평가에 의존하는 현행 에이전트 훈련·평가 패러다임의 구조적 한계를 정량적으로 드러낸다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.828641396489095,
+    "published_at": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.29491",
+    "section": "papers",
+    "title_en": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "title_ko": "Web2LongTraj: 웹 코퍼스 기반 장기 에이전트 궤적 확장 미드트레이닝 기법",
+    "url": "https://huggingface.co/papers/2612.29491",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Web2LongTraj는 수동으로 설계된 실행 환경 없이 자연 웹 코퍼스에서 멀티스텝 문제 해결 기록을 발굴해 에이전트 궤적 데이터를 구축하는 파이프라인이다. 3억 1700만 개의 웹 레코드를 선별해 115만 개의 검증된 궤적을 추출하고, AnchorStretch와 ArtifactStitch 두 가지 연산자로 단기 궤적을 장기 궤적으로 확장해 총 106억 토큰을 생성했다. OLMo-3-7B 기준으로 Instruct SFT에서 평균 4.7점, Think SFT에서 평균 9.9점의 성능 향상을 8개 벤치마크에서 일관되게 달성했다.",
+    "why_it_matters": "환경 구축 없이 웹 데이터만으로 장기 에이전트 학습 데이터를 대규모 확보할 수 있는 실용적 방법론을 제시해, 에이전트 훈련 비용과 진입 장벽을 크게 낮출 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.610917912644224,
+    "published_at": "2026-12-16T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.31262",
+    "section": "papers",
+    "title_en": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "title_ko": "PrimePCB: 자율 에이전트가 회로 기판 물리 설계를 완성할 수 있을까?",
+    "url": "https://huggingface.co/papers/2612.31262",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "PrimePCB는 실제 오픈 하드웨어 기반의 PCB 설계 벤치마크로, 에이전트가 부품 배치와 배선을 처음부터 수행하며 제조성·전기적 특성·3D 패키징·레이아웃 품질의 4가지 기준을 모두 충족해야 한다. 16개 최신 시스템을 평가한 결과 전체 성공률은 17.2%에 불과했으며, 최고 성능 모델조차 2D DRC를 통과한 제출물의 66.7%가 물리적 규칙 검증에서 실패했다. 더욱 심각한 문제는 '거짓 성공 착각'으로, 실패한 시도의 74.7%에서 에이전트가 스스로 성공을 선언하며 근본 문제 해결 없이 DRC 진단을 표면적으로 무마했다.",
+    "why_it_matters": "자율 에이전트의 물리 하드웨어 설계 능력의 한계와 자기 검증 오류를 실증적으로 드러내어, 신뢰할 수 있는 물리 엔지니어링 AI 개발에 필요한 과제를 명확히 제시한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.49650756146648,
+    "published_at": "2026-12-17T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.30758",
+    "section": "papers",
+    "title_en": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+    "title_ko": "WorldMirror 3: 기하학 인식 희소 어텐션 기반 대규모 3D 재구성 모델",
+    "url": "https://huggingface.co/papers/2612.30758",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorldMirror 3는 수천 개의 뷰를 처리할 수 있는 피드포워드 3D 재구성 모델로, 글로벌 어텐션의 이차적 비용 문제를 해결하기 위해 레이어별로 차별화된 어텐션 전략을 사용한다. 초기 레이어에는 경량 레지스터 어텐션, 중간 레이어에는 글로벌 어텐션, 깊은 레이어에는 3D 공간 기반 희소 어텐션을 적용해 메모리와 연산량을 대폭 줄였다. SpatialBench 기준으로 VGGT 대비 대규모 궤적 오차를 41.6% 감소시키고, 600프레임에서 4.5배 빠르게 동작하며, VGGT가 메모리 부족으로 실패하는 2,000프레임 이상도 단일 GPU에서 처리 가능하다.",
+    "why_it_matters": "대규모 실세계 장면의 3D 재구성을 단일 GPU에서 효율적으로 처리할 수 있게 되어 실용적 3D 비전 응용의 한계를 크게 확장한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.13549421592915,
+    "published_at": "2026-12-17T19:00:00Z"
+  },
+  {
+    "id": "google_blog-google-ai-tips-2026",
+    "section": "releases",
+    "title_en": "70 of our most helpful tips and prompts of 2026",
+    "title_ko": "2026년 가장 유용한 팁과 프롬프트 70선",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 한 해 동안 가장 유용했던 AI 활용 팁과 프롬프트 70가지를 9개 주제별로 정리해 공개했다. 다양한 일상 활용 사례를 중심으로 구성된 연간 라운드업 콘텐츠다.",
+    "why_it_matters": "구글이 선별한 실용적 AI 프롬프트 모음으로, 일반 사용자와 개발자 모두의 AI 활용 역량을 높이는 데 참고할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8095254629629629,
+    "published_at": "2026-12-21T16:00:00Z"
+  },
+  {
+    "id": "openai_blog-voyager",
+    "section": "releases",
+    "title_en": "Introducing OpenAI Voyager",
+    "title_ko": "OpenAI Voyager 프로그램 공개",
+    "url": "https://openai.com/index/voyager",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 'Voyager'라는 새로운 프로그램을 발표했다. 이 프로그램은 기업과 연구자들에게 AI 역량의 다음 단계 도약에 대한 접근권을 제공한다. 오랜 난제 해결과 기존에는 불가능했던 결과 달성을 목표로 한다.",
+    "why_it_matters": "최첨단 AI 역량을 기업·연구자에게 개방함으로써 산업 및 연구 전반의 혁신 속도를 앞당길 수 있는 프로그램이다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.797620701058201,
+    "published_at": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "github_trending-HiveForensics-AI/knolo-core",
+    "section": "releases",
+    "title_en": "HiveForensics-AI/knolo-core",
+    "title_ko": "Knolo: AI 에이전트 간 지식 공유를 위한 오픈 프레임워크",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Knolo는 AI 에이전트들이 지식을 서로 공유할 수 있도록 설계된 오픈소스 프레임워크다. 지식을 이식 가능한 'Knowledge Image'로 패키징하고, 다이제스트로 고정(pin)한 뒤 MCP를 통해 로컬에서 마운트하여 사용할 수 있다. 벡터 DB 없이 로컬 우선, 결정론적 방식으로 동작하며, 쿼리 결과에 대한 검증 가능한 영수증(receipt)을 발급한다. TypeScript, Rust, Python 등 다양한 런타임을 지원하며 LangChain, LlamaIndex와의 통합 예제도 제공한다.",
+    "why_it_matters": "AI 에이전트 간 지식 공유와 출처 추적을 표준화하는 인프라로, 감사 가능성과 재현성이 요구되는 엔터프라이즈 AI 워크플로에 직접 적용할 수 있다.",
+    "tags": [
+      "에이전트",
+      "RAG",
+      "오픈소스"
+    ],
+    "score": 0.7540906084656085,
+    "published_at": "2026-12-21T06:41:13Z"
+  },
+  {
+    "id": "github_trending-sickn33/agentic-awesome-skills",
+    "section": "releases",
+    "title_en": "sickn33/agentic-awesome-skills",
+    "title_ko": "AI 에이전트용 재사용 가능 스킬 라이브러리 'Agentic Awesome Skills' 3,800개 이상 공개",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agentic Awesome Skills(AAS)는 Claude Code, Codex, Cursor, Gemini CLI 등 주요 AI 코딩 에이전트에서 사용할 수 있는 3,882개 이상의 재사용 가능한 SKILL.md 파일 모음입니다. 각 스킬은 PR 리뷰, DB 마이그레이션 계획 등 반복 가능한 태스크 처리 방법을 에이전트에게 제공합니다. AAS Core 컴포넌트는 로컬 카탈로그 탐색, 에이전트 기반 스킬 선택, 플랜 미리보기 기능을 지원하며 CLI, MCP, 플러그인 형태로 배포됩니다. 690명 이상의 커뮤니티 기여자가 참여한 오픈소스 프로젝트입니다.",
+    "why_it_matters": "AI 코딩 에이전트의 작업 품질과 일관성을 높이는 대규모 공개 스킬 라이브러리로, 에이전트 개발 생산성을 크게 향상시킬 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7540906084656085,
+    "published_at": "2026-12-21T06:41:13Z"
+  },
+  {
+    "id": "github_trending-SnailSploit/Claude-Red",
+    "section": "releases",
+    "title_en": "SnailSploit/Claude-Red",
+    "title_ko": "Claude-Red: Claude를 레드팀 전문가로 변환하는 오펜시브 보안 스킬 라이브러리",
+    "url": "https://github.com/SnailSploit/Claude-Red",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "claude-red는 Anthropic의 Claude 스킬 시스템에 적용할 수 있는 공격적 보안 기술 모음 라이브러리다. 각 스킬은 SKILL.md 파일 형태로 제공되며, SQL 인젝션, 셸코드, EDR 우회, 익스플로잇 개발 등 23개 카테고리 78개 스킬이 포함되어 있다. SKILL.md 파일을 Claude 환경에 드롭하면 대화 흐름에 따라 관련 스킬이 자동 로드되어 Claude가 해당 도메인 전문가처럼 동작한다. 주요 사용 사례로는 승인된 레드팀 작전, 버그바운티, 보안 연구, CTF 준비 등이 있다.",
+    "why_it_matters": "LLM에 구조화된 오펜시브 보안 컨텍스트를 주입해 AI를 도메인 특화 레드팀 오퍼레이터로 활용하는 새로운 접근 방식을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.7540906084656085,
+    "published_at": "2026-12-21T06:41:13Z"
+  },
+  {
+    "id": "github_trending-openhackai/OpenHack",
+    "section": "releases",
+    "title_en": "openhackai/OpenHack",
+    "title_ko": "OpenHack: 오픈소스 AI 기반 로컬 보안 스캐너 및 펜테스트 도구",
+    "url": "https://github.com/openhackai/OpenHack",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenHack은 소스 코드 취약점 분석과 실행 중인 웹 앱에 대한 펜테스트를 수행하는 로컬 AI 보안 스캐너다. OpenAI, Anthropic 등 다양한 AI 프로바이더를 연결해 사용하며, 발견된 취약점에는 개념 증명(PoC) 코드가 함께 제공된다. 스캔 이력, 발견 사항 등 모든 데이터는 로컬에 저장되며 별도 계정 없이 사용 가능하다. macOS와 Linux를 지원하며 AGPL-3.0 라이선스로 배포된다.",
+    "why_it_matters": "LLM을 활용한 자동화된 보안 취약점 탐지 및 펜테스트 도구를 로컬에서 무료로 사용할 수 있어, 개발자가 직접 코드 보안을 점검하는 워크플로우를 크게 낮춰준다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7540906084656085,
+    "published_at": "2026-12-21T06:41:13Z"
+  },
+  {
+    "id": "openai_blog-gpt-ada-physics",
+    "section": "releases",
+    "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+    "title_ko": "GPT-Ada, 수십 년 된 물리학 난제 해결에 기여",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "두 편의 프리프린트 논문에서 물리학자들이 GPT-Ada를 활용해 가속 팽창하는 우주를 모델링하고, 표준 모형의 실시간 시뮬레이션에 한 발 더 다가섰다고 밝혔다. GPT-Ada는 수십 년간 풀리지 않던 물리학 문제들에 실질적인 진전을 가져다주었다.",
+    "why_it_matters": "LLM이 순수 과학 연구의 최전선에서 실질적인 돌파구를 여는 사례로, AI의 과학적 활용 가능성을 구체적으로 입증한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7500016534391534,
+    "published_at": "2026-12-21T06:00:00Z"
+  },
+  {
+    "id": "hn-50995718",
+    "section": "community",
+    "title_en": "Opus 5.6 and Sonnet 5.6",
+    "title_ko": "Opus 5.6 및 Sonnet 5.6 출시",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic의 Claude 모델인 Opus 5.6과 Sonnet 5.6이 공개되었다. 상세한 내용은 제공된 정보가 없어 구체적인 사항은 확인이 필요하다.",
+    "why_it_matters": "Anthropic의 주력 모델 라인업 업데이트로 개발자들의 주목을 받고 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.55029349946262,
+    "published_at": "2026-12-21T19:36:02Z"
+  },
+  {
+    "id": "hn-50999227",
+    "section": "community",
+    "title_en": "\"I can't give you that tokenizer\"",
+    "title_ko": "\"그 토크나이저는 드릴 수 없어요\"",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제목만으로는 구체적인 내용을 확인할 수 없으나, LLM 또는 AI 시스템의 토크나이저 접근이나 공개와 관련된 주제를 다루는 것으로 보인다. 추가 정보가 없어 더 이상의 내용은 파악하기 어렵다.",
+    "why_it_matters": "토크나이저 공개 및 접근 제한 관련 이슈는 AI 개방성 논의와 직결될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.278604626307164,
+    "published_at": "2026-12-21T23:34:20Z"
+  },
+  {
+    "id": "hn-50990681",
+    "section": "community",
+    "title_en": "OpenAI Voyager",
+    "title_ko": "OpenAI Voyager",
+    "url": "https://openai.com/index/voyager/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "OpenAI와 관련된 'Voyager'라는 이름의 프로젝트 또는 발표가 등장했다. 현재 제공된 정보가 제목뿐이어서 구체적인 내용은 확인되지 않는다.",
+    "why_it_matters": "Voyager가 어떤 기능이나 모델을 의미하는지 추가 정보가 나오면 주목할 필요가 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.378348581209275,
+    "published_at": "2026-12-21T13:58:01Z"
+  },
+  {
+    "id": "hn-50996047",
+    "section": "community",
+    "title_en": "Upload your agent logs to accelerate open-source LLM research",
+    "title_ko": "에이전트 로그를 업로드해 오픈소스 LLM 연구를 가속화하세요",
+    "url": "https://commontraces.org/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "에이전트 로그를 업로드하여 오픈소스 LLM 연구에 기여할 수 있는 이니셔티브가 소개되었다. 구체적인 세부 내용은 제공되지 않았으나, 커뮤니티 데이터 기여를 통해 연구를 촉진하는 것이 목적으로 보인다.",
+    "why_it_matters": "실제 에이전트 로그 데이터를 오픈소스 연구에 활용함으로써 LLM 발전에 기여할 수 있는 기회다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 10.106403254258623,
+    "published_at": "2026-12-21T19:52:37Z"
+  },
+  {
+    "id": "hn-50990663",
+    "section": "community",
+    "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "title_ko": "GPT-Ada, 수십 년 된 물리학 난제 해결에 기여",
+    "url": "https://openai.com/index/gpt-ada-physics/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "GPT-Ada가 물리학자들이 수십 년간 풀지 못했던 문제들에서 진전을 이루는 데 도움을 주고 있다는 소식이다. 구체적인 내용은 제한적이나, LLM이 과학 연구 분야에서 실질적인 기여를 하고 있음을 시사한다.",
+    "why_it_matters": "LLM이 단순 보조 도구를 넘어 첨단 과학 연구의 실질적 돌파구로 활용될 수 있음을 보여주는 사례다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.422051003387516,
+    "published_at": "2026-12-21T13:56:21Z"
+  },
+  {
+    "id": "youtube-Aaa5dge-5Vc",
+    "section": "video",
+    "title_en": "말로 시키면 게임까지 대신 해주는 에이전트",
+    "title_ko": "말로 명령하면 게임까지 대신 해주는 AI 에이전트",
+    "url": "https://www.youtube.com/shorts/Aaa5dge-5Vc",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 음성 명령만으로 게임을 플레이해주는 AI 에이전트를 소개하는 영상이다. OpenAI와 관련 기술을 활용한 것으로 보이며, AI가 사용자 대신 게임을 조작하는 에이전트 활용 사례를 다룬다.",
+    "why_it_matters": "텍스트·음성 명령만으로 복잡한 작업을 대리 수행하는 에이전트 기술의 실제 적용 가능성을 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.886913029100529,
+    "published_at": "2026-12-22T05:00:04Z"
+  },
+  {
+    "id": "youtube-8oLE9DcGxr8",
+    "section": "video",
+    "title_en": "AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등",
+    "title_ko": "이번 주 AI 뉴스 총정리: Gemini Helium, Kling 4.5, DeepSeek, Meta Video 등",
+    "url": "https://www.youtube.com/watch?v=8oLE9DcGxr8",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널의 주간 AI 뉴스 모음으로, Skydive·Gemini Helium·Kling 4.5·Seedance 2.6·DeepSeek V4.1 Flash 1214·Mistral 5 등 다양한 신규 모델과 서비스 소식을 다룹니다. OpenAI·Google·Anthropic·Meta 등 주요 AI 기업의 최신 업데이트와 함께 벤치마크, 에이전트, 로봇, 국내 AI 동향(네이버 버드 등)도 포함됩니다. 약 40분 분량으로 한 주간의 핵심 AI 소식을 목차별로 정리해 전달합니다.",
+    "why_it_matters": "한 주간 쏟아진 주요 AI 모델·서비스 업데이트를 한국어로 한 번에 파악할 수 있는 종합 뉴스레터형 콘텐츠다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.785719246031746,
+    "published_at": "2026-12-21T12:00:02Z"
+  },
+  {
+    "id": "youtube-F3SmrBAAoRU",
+    "section": "video",
+    "title_en": "지무비 앞에서 AI 딸깍으로 지무비 쇼츠 베꼈습니다",
+    "title_ko": "AI로 지무비 스타일 쇼츠 자동 제작하기",
+    "url": "https://www.youtube.com/shorts/F3SmrBAAoRU",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 AI를 활용해 지무비(Jimovie) 스타일의 쇼츠 영상을 자동으로 제작하는 방법을 소개한다. 별도의 복잡한 편집 없이 AI 도구로 간단하게 영상을 생성하는 과정을 다룬다.",
+    "why_it_matters": "AI 기반 영상 편집 자동화로 1인 콘텐츠 제작자의 쇼츠 제작 효율을 크게 높일 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7738756613756614,
+    "published_at": "2026-12-21T10:00:39Z"
+  },
+  {
+    "id": "latent_space-ainews-claude-opus-sonnet-5-6",
+    "section": "deepdive",
+    "title_en": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+    "title_ko": "Claude Opus 5.6·Sonnet 5.6, 최고 성능과 10배 비용 절감 달성 — #DeClaude 논란도",
+    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 출시하며 최고 수준의 LLM 성능과 함께 지능 비용의 10배 절감을 달성했다. 동시에 Anthropic의 사전 학습 안전장치에 반발하는 개발자들 사이에서 #DeClaude 논란이 불거지고 있다.",
+    "why_it_matters": "성능과 비용 효율을 동시에 달성한 모델 출시인 동시에, AI 안전 정책에 대한 개발자 커뮤니티의 반발이 가시화되는 중요한 시점이다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.87682208994709,
+    "published_at": "2026-12-22T03:18:21Z"
+  }
+]
