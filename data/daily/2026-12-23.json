@@ -1,0 +1,371 @@
+[
+  {
+    "id": "hf-2612.33656",
+    "section": "papers",
+    "title_en": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "title_ko": "코드 검색 벤치마크가 모델 성능을 과소평가하는 이유: 숨겨진 긍정 사례 문제",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "코드 검색 벤치마크는 유효한 대체 구현을 오답으로 처리하는 구조적 문제를 갖고 있으며, 6개 벤치마크 감사 결과 GPT가 관련 있다고 판단한 후보의 58.9~92.6%가 원래 정답 레이블에 없는 것으로 나타났다. 이를 해결하기 위해 단일 LLM 심판이 모든 모델의 상위 10개 검색 결과를 일관된 기준으로 재주석하는 통합 평가 프로토콜을 제안했다. 또한 LLM 감독 리랭커로 1억 9300만 개의 (텍스트, 코드) 긍정 쌍으로 구성된 최대 규모의 코드 검색 데이터셋 MegaCode를 구축하고, 0.5B~7B 규모의 임베딩 모델을 학습시켰다. 통합 평가 기준에서 fine-tuned 0.5B 모델이 최대 8B 파라미터의 기존 오픈 코드 검색 임베딩보다 높은 MRR@10을 기록했다.",
+    "why_it_matters": "코드 검색 벤치마크의 평가 불일치 문제를 체계적으로 진단하고 더 공정한 평가 프로토콜과 대규모 학습 데이터셋을 함께 제시해, 코드 임베딩 연구의 신뢰성과 성능을 동시에 끌어올릴 수 있다.",
+    "tags": [
+      "LLM",
+      "RAG"
+    ],
+    "score": 5.343805421853684,
+    "published_at": "2026-12-19T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.35593",
+    "section": "papers",
+    "title_en": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "title_ko": "MiniSkydive: 실시간 컴퓨터 사용을 위한 오픈소스 풀-듀플렉스 에이전트",
+    "url": "https://huggingface.co/papers/2612.35593",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "MiniSkydive는 훈련 없이(training-free) 실시간 컴퓨터 사용 및 상호작용을 지원하는 풀-듀플렉스 에이전트다. 오디오-비주얼 인식과 액션 실행을 분리하고, 빠른 실행(System 1)과 느린 추론(System 2)을 공유 컨텍스트 위에 통합하며, 롤링 컨텍스트와 상호작용 히스토리 회상을 결합한 세 가지 핵심 설계를 채택했다. OSWorld-Verified에서 기존 심의형 CUA와 동등한 성능을 18.4% 적은 스텝으로 달성했으며, 스트리밍 상호작용 벤치마크 OmniInteract에서 Gemini 2.5 Flash Live와 MiniCPM-o 4.5를 최소 12.9% 이상 앞섰다.",
+    "why_it_matters": "기존 오픈소스 에이전트가 해결하지 못한 실시간 데스크톱 협업 문제를 훈련 없이 풀-듀플렉스 방식으로 접근한 첫 오픈소스 시도라는 점에서 의미가 크다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 4.871201010907891,
+    "published_at": "2026-12-20T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.31362",
+    "section": "papers",
+    "title_en": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "title_ko": "공간 지능 종합 핸드북: 기초·아키텍처·방법론·응용·과제",
+    "url": "https://huggingface.co/papers/2612.31362",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "이 핸드북은 AGI를 향한 핵심 축으로서 공간 지능(Spatial Intelligence)을 체계적으로 정리한 종합 가이드다. 컴퓨터 비전, NLP, 3D/4D 모델링, 로보틱스, 인지 추론 등 광범위한 연구 분야를 아우르며, 공간 인식 표현·지각·추론·생성·응용의 전체 파이프라인을 5부로 구성해 다룬다. 체화된 에이전트, 가상·증강현실, 지리공간 시스템, 바이오메디컬 등 다양한 응용 분야와 함께 연구 공백 및 실세계 배포 방향도 논의한다.",
+    "why_it_matters": "공간 지능은 AGI 실현의 핵심 요소로, 이 핸드북은 연구자와 개발자 모두를 위한 포괄적 레퍼런스를 제공한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.49650756146648,
+    "published_at": "2026-12-17T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.35428",
+    "section": "papers",
+    "title_en": "Intellect-4",
+    "title_ko": "Intellect-4: 284B MoE 오픈소스 에이전트 모델 공개",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "INTELLECT-4는 DeepSeek-V4-Flash-Base를 기반으로 포스트트레이닝한 284B 파라미터 Mixture-of-Experts 모델로, 456개의 B200 GPU에서 9.5일간 비동기 강화학습을 수행했습니다. 모델은 Python 코드 실행, 툴 호출, 컨텍스트 압축, 서브에이전트 위임 등을 네이티브로 지원하는 재귀적 언어 모델(RLM)로 동작합니다. 14개 에이전트 벤치마크 중 13개에서 동일 베이스 모델 기반의 DeepSeek-V4-Flash-0731을 능가하며 오픈웨이트 모델 중 전체 1위를 기록했습니다. 모델 가중치와 핵심 스택(prime-rl, verifiers, prime-agent)을 모두 오픈소스로 공개합니다.",
+    "why_it_matters": "오픈웨이트 모델 최초로 데이터 생성·SFT·RL·에이전트 하네스를 통합 스택으로 공동 설계해 에이전트 성능과 추론 비용 효율 모두 최고 수준을 달성했다는 점에서 의미가 크다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 4.433987204485146,
+    "published_at": "2026-12-20T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.35514",
+    "section": "papers",
+    "title_en": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "title_ko": "SIMON: 휴머노이드 로봇을 위한 에이전트 기반 자가 개선 동작 합성",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "SIMON은 코딩 에이전트의 추론·도구 사용·지속 학습을 활용해 휴머노이드 로봇의 전신 동작을 자가 개선하는 프레임워크다. 50Hz 전신 동작 프로그램을 생성하고, 물리 검증기(HERO-S)로 실행한 뒤 실패를 진단해 스킬을 축적한다. 시뮬레이션 1,856개 장면에서 98.4%를 해결했으며, 학습된 보행 에이전트(76.5%)와 로컬 트래커(56.6%)를 크게 앞질렀다. 가중치 업데이트 없이도 공개 벤치마크에서 최고 성능을 기록하고 실제 하드웨어 실험(60/60 중 53회 성공)으로 전이 가능성을 입증했다.",
+    "why_it_matters": "가중치 업데이트 없이 언어 명세만으로 휴머노이드 로봇 동작을 자가 개선하는 에이전트 접근법이 기존 학습 기반 방법을 능가함으로써, 로봇 학습의 새로운 패러다임을 제시한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.091042453358316,
+    "published_at": "2026-12-20T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-chatgpt-financial-services-updates",
+    "section": "releases",
+    "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "title_ko": "금융 서비스용 ChatGPT, GPT-6.3 Astra로 업그레이드",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 금융 서비스 전용 ChatGPT를 GPT-6.3 Astra 모델로 업그레이드했다. 이번 업데이트로 금융 추론 능력 강화, 금융 검색 개선, 기업 스크리닝 도구, 확장된 금융 데이터 등이 제공된다.",
+    "why_it_matters": "금융 특화 AI 도구의 고도화로 금융 업계의 AI 도입 가속화가 예상된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8273826058201058,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-openai-safety-cases-update",
+    "section": "releases",
+    "title_en": "An update on OpenAI’s approach to safety cases",
+    "title_ko": "OpenAI의 안전성 케이스 접근 방식 업데이트",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 안전성 케이스(safety cases)를 활용해 모델 훈련 시작 또는 일시 중단 여부를 결정한다. 이 프레임워크는 정렬(alignment), 격리(containment), 모니터링 세 가지 영역을 평가한다. 각 팀이 해당 기준을 어떻게 적용하는지 그 과정을 공개했다.",
+    "why_it_matters": "AI 훈련 과정에서 안전성을 체계적으로 평가하는 OpenAI의 내부 기준이 공개되어, 업계 안전 관행의 기준점이 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7857159391534392,
+    "published_at": "2026-12-22T12:00:00Z"
+  },
+  {
+    "id": "github_trending-sickn33/agentic-awesome-skills",
+    "section": "releases",
+    "title_en": "sickn33/agentic-awesome-skills",
+    "title_ko": "AI 에이전트용 재사용 가능 스킬 라이브러리 3,899개 이상 — Agentic Awesome Skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code, Codex, Cursor, Gemini CLI 등 주요 AI 코딩 에이전트를 위한 3,899개 이상의 설치 가능한 스킬(SKILL.md)을 제공하는 오픈소스 라이브러리다. 각 스킬 파일은 PR 리뷰, DB 마이그레이션 계획 등 반복 가능한 작업 처리 방법을 에이전트에게 제공한다. AAS Core를 통해 로컬 카탈로그 탐색, 에이전트 주도 선택, 플랜 미리보기 기능을 지원하며 GitHub CLI, MCP, 플러그인 방식으로 설치할 수 있다. 710명 이상의 컨트리뷰터가 참여한 커뮤니티 주도 프로젝트다.",
+    "why_it_matters": "다양한 AI 코딩 에이전트에 즉시 연결 가능한 대규모 스킬 카탈로그로, 에이전트 워크플로우 표준화와 재사용성을 크게 높일 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7572982804232804,
+    "published_at": "2026-12-22T07:13:33Z"
+  },
+  {
+    "id": "github_trending-openhackai/OpenHack",
+    "section": "releases",
+    "title_en": "openhackai/OpenHack",
+    "title_ko": "OpenHack: 오픈소스 AI 보안 스캐너 및 펜테스트 도구",
+    "url": "https://github.com/openhackai/OpenHack",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenHack은 소스 코드 취약점 분석과 실행 중인 웹 앱 대상 펜테스트를 수행하는 로컬 AI 보안 스캐너다. OpenAI, Anthropic 등 다양한 AI 프로바이더와 연동되며, 브라우저 대시보드 또는 터미널에서 결과를 확인할 수 있다. 모든 스캔 이력·결과물은 로컬에 저장되며 별도 계정 없이 사용 가능하다. macOS와 Linux를 지원하며 AGPL-3.0 라이선스로 공개되어 있다.",
+    "why_it_matters": "AI 프로바이더를 직접 연결해 소스 코드 취약점 탐지부터 실제 웹 앱 펜테스트까지 자동화할 수 있는 오픈소스 보안 도구로, 개발자가 보안 검토를 셀프서비스로 수행할 수 있게 한다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7572982804232804,
+    "published_at": "2026-12-22T07:13:33Z"
+  },
+  {
+    "id": "github_trending-HiveForensics-AI/knolo-core",
+    "section": "releases",
+    "title_en": "HiveForensics-AI/knolo-core",
+    "title_ko": "Knolo: AI 에이전트 간 지식 공유를 위한 오픈 프레임워크",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Knolo는 AI 에이전트들이 지식을 서로 공유할 수 있도록 설계된 오픈소스 프레임워크다. 지식을 이식 가능한 'Knowledge Image'로 패키징하고, 다이제스트로 고정(pin)한 뒤 MCP를 통해 로컬에 마운트할 수 있다. 벡터 DB 없이 로컬 우선, 결정론적 방식으로 동작하며 검색 결과의 출처와 무결성을 검증할 수 있는 영수증(receipt)을 발행한다. TypeScript, Rust, Python 등 다양한 런타임을 지원하며 LangChain·LlamaIndex와의 연동 예제도 제공한다.",
+    "why_it_matters": "RAG 대신 벡터 DB 없이도 AI 에이전트 간 지식을 검증 가능하고 이식 가능한 형태로 공유할 수 있는 대안적 인프라를 제시한다는 점에서 주목할 만하다.",
+    "tags": [
+      "에이전트",
+      "RAG",
+      "오픈소스"
+    ],
+    "score": 0.7572982804232804,
+    "published_at": "2026-12-22T07:13:33Z"
+  },
+  {
+    "id": "github_trending-deepseek-ai/3FS",
+    "section": "releases",
+    "title_en": "deepseek-ai/3FS",
+    "title_ko": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 오픈소스 공개",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "DeepSeek이 AI 학습 및 추론 워크로드를 위해 설계한 고성능 분산 파일 시스템 'Fire-Flyer File System(3FS)'을 MIT 라이선스로 공개했습니다. 최신 SSD와 RDMA 네트워크를 활용하며, 240노드 프로덕션 클러스터에서 평균 0.96 TiB/s(최대 4.67 TiB/s)의 읽기 대역폭을 달성했습니다. LLM 추론을 위한 KVCache 전용 300노드 클러스터에서는 평균 6.3 TiB/s의 읽기 대역폭과 약 95~97%의 캐시 히트율을 기록했습니다. 체크포인팅, 데이터 로더, KVCache 등 다양한 AI 워크로드를 지원합니다.",
+    "why_it_matters": "DeepSeek이 대규모 AI 학습·추론 인프라의 핵심인 분산 스토리지 시스템을 오픈소스로 공개함으로써, 자체 AI 인프라를 구축하려는 팀에 실질적인 레퍼런스 구현체를 제공한다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7572982804232804,
+    "published_at": "2026-12-22T07:13:33Z"
+  },
+  {
+    "id": "github_trending-ZhuLinsen/daily_stock_analysis",
+    "section": "releases",
+    "title_en": "ZhuLinsen/daily_stock_analysis",
+    "title_ko": "LLM 기반 멀티마켓 주식 자동 분석 시스템 - daily_stock_analysis",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "LLM을 활용해 A주, 홍콩, 미국, 일본, 한국, 대만, 호주 등 다양한 시장의 주식을 매일 자동 분석하는 오픈소스 프로젝트입니다. 실시간 뉴스·기술 지표·펀더멘털 데이터를 종합해 매수/매도 신호와 리스크 경보를 담은 '결정 대시보드'를 생성하며, WeChat·Slack·Telegram·이메일 등으로 자동 푸시합니다. GitHub Actions를 통해 서버 없이 무료로 정기 실행할 수 있으며, Docker와 로컬 실행도 지원합니다.",
+    "why_it_matters": "서버 비용 없이 LLM 기반 멀티마켓 주식 분석을 완전 자동화할 수 있어, 개인 투자자 개발자에게 실용적인 AI 금융 에이전트 레퍼런스가 됩니다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7572982804232804,
+    "published_at": "2026-12-22T07:13:33Z"
+  },
+  {
+    "id": "hn-51008586",
+    "section": "community",
+    "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "title_ko": "미스트랄 디스커버리: 과학자들을 위한 프론티어 AI",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "미스트랄이 과학자들을 대상으로 한 프론티어 AI 서비스 'Mistral Discovery'를 발표했다. 연구 목적에 특화된 AI 도구로, 과학 커뮤니티의 접근성을 높이는 것을 목표로 한다.",
+    "why_it_matters": "프론티어 AI가 과학 연구 현장에 직접 도입되는 흐름을 보여주는 사례로, 연구자들의 AI 활용 방식에 변화를 가져올 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.040741232943885,
+    "published_at": "2026-12-22T15:58:09Z"
+  },
+  {
+    "id": "hn-51012951",
+    "section": "community",
+    "title_en": "OpenRouter Introduces \"Verified ZDR\"",
+    "title_ko": "OpenRouter, '검증된 ZDR' 기능 도입",
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "OpenRouter가 'Verified ZDR(Zero Data Retention)' 기능을 새롭게 도입했다. 제공된 정보가 제한적으로, 구체적인 세부 사항은 확인되지 않는다.",
+    "why_it_matters": "데이터 보존 없는 검증 기능은 AI API 사용 시 프라이버시와 보안에 민감한 개발자들에게 관심을 끌 수 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.605890410644935,
+    "published_at": "2026-12-22T20:33:31Z"
+  },
+  {
+    "id": "hn-51012173",
+    "section": "community",
+    "title_en": "Google got Gemini back to the frontier",
+    "title_ko": "구글, 제미나이를 최전선으로 복귀시키다",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "구글이 제미나이 모델을 다시 최첨단 AI 프런티어 수준으로 끌어올렸다는 소식이다. 자세한 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "구글이 경쟁사 대비 뒤처졌던 제미나이의 경쟁력을 회복했다는 신호일 수 있어 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.23454200845847,
+    "published_at": "2026-12-22T19:47:35Z"
+  },
+  {
+    "id": "hn-51012335",
+    "section": "community",
+    "title_en": "Anthropic's Crypto-Notes",
+    "title_ko": "Anthropic의 크립토 노트",
+    "url": "https://github.com/anthropics/crypto-notes",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 'Crypto-Notes'라는 주제의 글을 공개했다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "Anthropic의 공식 입장이나 기술 메모일 수 있으나 세부 내용 확인이 필요하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.31001010318884,
+    "published_at": "2026-12-22T19:56:29Z"
+  },
+  {
+    "id": "hn-51014479",
+    "section": "community",
+    "title_en": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "title_ko": "Mistral, 월 $1,800 맥스 티어 플랜 출시 예정",
+    "url": "https://mistral.ai/pricing/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Mistral이 월 $1,800 수준의 고가 맥스 티어 구독 플랜을 출시할 예정이다. 'Vibe usage'라는 표현으로 보아 바이브 코딩 등 고강도 AI 사용 시나리오를 겨냥한 것으로 보인다.",
+    "why_it_matters": "Mistral이 고사용량 개발자·기업을 위한 프리미엄 티어를 도입하며 OpenAI 등과의 구독 경쟁이 본격화되는 신호탄이 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.286365966564455,
+    "published_at": "2026-12-22T22:02:33Z"
+  },
+  {
+    "id": "youtube-VkgAyJrsYdA",
+    "section": "video",
+    "title_en": "Native Position Reindexing for Sparse Attention [Paper Review]",
+    "title_ko": "희소 어텐션을 위한 네이티브 위치 재인덱싱 기법 'RiRoPE' 논문 리뷰",
+    "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "희소 어텐션(Sparse Attention)은 기존 밀집 어텐션용 위치 인코딩을 그대로 사용하는데, 이로 인해 학습 중 보지 못한 먼 거리의 위치 표현 문제가 발생한다. 이 연구는 위치 인코딩을 희소 어텐션과 함께 설계(co-design)하는 방식을 제안하며, 각 쿼리가 선택한 토큰에 연속적인 위치를 부여하는 'ReIndexing RoPE(RiRoPE)'를 소개한다. OLMo-3-7B 기반 실험에서 RiRoPE는 64K 길이 기준 RULER 점수 74.10→80.24, HELMET 점수 42.97→47.37로 기존 희소 어텐션 베이스라인 대비 유의미한 성능 향상을 보였으며, 512K 길이에서도 추가 학습 없이 64K 성능의 약 90%를 유지했다.",
+    "why_it_matters": "희소 어텐션의 계산 효율성을 살리면서도 초장문(최대 512K 토큰) 맥락 처리 성능을 크게 높일 수 있는 위치 인코딩 설계 원칙을 제시해, 실용적인 장문 LLM 개발에 직접 활용 가능하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8359391534391534,
+    "published_at": "2026-12-22T20:26:15Z"
+  },
+  {
+    "id": "youtube-AbOD_KtpSIo",
+    "section": "video",
+    "title_en": "AI 녹음기 살 필요 없는 이유",
+    "title_ko": "AI 녹음기 앱으로 별도 기기 불필요",
+    "url": "https://www.youtube.com/shorts/AbOD_KtpSIo",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "DayHack이라는 AI 녹음·노트 앱을 소개하는 영상으로, 별도의 AI 녹음기 기기를 구매하지 않아도 스마트폰 앱으로 동일한 기능을 사용할 수 있다는 내용이다. 해당 앱은 애플 앱스토어에서 제공되며 워치 연동 기능도 지원하는 것으로 보인다.",
+    "why_it_matters": "고가의 AI 녹음 전용 기기 대신 앱으로 대체 가능한지 실용적 대안을 제시한다는 점에서 주목할 만하다.",
+    "tags": [],
+    "score": 0.7946775793650793,
+    "published_at": "2026-12-22T13:30:20Z"
+  },
+  {
+    "id": "youtube-KFfk_6vsnPk",
+    "section": "video",
+    "title_en": "입만 뻥긋해도 컴퓨터가 알아서 움직인다 ㄷㄷ",
+    "title_ko": "말만 해도 컴퓨터가 스스로 움직인다 – AI 음성 제어 시연",
+    "url": "https://www.youtube.com/shorts/KFfk_6vsnPk",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 음성 명령만으로 컴퓨터가 자동으로 동작하는 AI 기술을 소개하는 영상이다. Skydive, Tacit 등 관련 도구를 활용한 것으로 보이며, 별도의 코딩 없이 입력된 말을 컴퓨터가 인식해 실행하는 모습을 시연한다. 조코딩은 바이브 코딩 및 AI 활용 1인 창업 관련 콘텐츠를 꾸준히 제작하고 있다.",
+    "why_it_matters": "코딩 없이 음성만으로 컴퓨터를 제어하는 AI 에이전트 기술의 실용적 가능성을 보여줘, 비개발자도 AI 자동화를 활용할 수 있는 시대가 가까워졌음을 시사한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7798197751322751,
+    "published_at": "2026-12-22T11:00:34Z"
+  },
+  {
+    "id": "simon_willison-opentelemetry-traces",
+    "section": "deepdive",
+    "title_en": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "title_ko": "OpenTelemetry로 Datasette의 느린 SQL 쿼리 추적 및 수정 (Datasette Advent Day 22)",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Alex Garcia가 Datasette에 추가한 OpenTelemetry 지원을 활용해 700만 건의 항공편 데이터 대시보드에서 느린 SQL 쿼리를 추적하고 인덱스를 추가해 성능을 개선하는 과정을 소개합니다. 로컬 디버깅용 datasette-otel-viewer, OTLP 엔드포인트 전송용 exporter, JSON/Parquet 파일 내보내기용 exporter 등 세 가지 플러그인이 함께 활용됩니다.",
+    "why_it_matters": "Datasette에서 OpenTelemetry 트레이싱을 통해 SQL 성능 병목을 실용적으로 진단·해결하는 구체적인 워크플로를 제시한다는 점에서 의미 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 0.8569907407407407,
+    "published_at": "2026-12-22T23:58:27Z"
+  }
+]
