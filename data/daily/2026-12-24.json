@@ -1,0 +1,371 @@
+[
+  {
+    "id": "hf-2612.36899",
+    "section": "papers",
+    "title_en": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "title_ko": "WorkX: 프라이버시 우선·비용 효율적인 하이브리드 데스크톱 AI 에이전트",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorkX는 온디바이스 모델과 클라우드 모델을 동적으로 조합하는 데스크톱 에이전트로, 각 턴마다 추론 복잡도와 도구 사용 예측에 따라 적합한 모델을 선택합니다. 혼합 정밀도 양자화, 추측적 디코딩, 계층적 상태 캐싱, 적응형 열 제어 등을 통해 소비자 기기에서도 효율적 추론을 구현합니다. 하이브리드 추론은 클라우드 전용 대비 클라우드 토큰 소비를 42.61%, API 비용을 38.05% 절감하며, 온디바이스 최적화로 LFM3-1.7B에서 2.83배, MiniCPM-V-4.7-35B-A3B에서 3.40배의 디코딩 속도 향상을 달성했습니다.",
+    "why_it_matters": "클라우드 의존 없이 데이터 프라이버시를 보호하면서도 비용과 성능을 균형 있게 유지하는 실용적 하이브리드 에이전트 설계를 제시한다는 점에서 현업 적용 가능성이 높다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "인프라"
+    ],
+    "score": 5.584967478670572,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.37536",
+    "section": "papers",
+    "title_en": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "title_ko": "장기 기억 AI 에이전트를 위한 전용 메모리 라이터 MemoraX W1",
+    "url": "https://huggingface.co/papers/2612.37536",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "범용 LLM 프롬프트만으로는 정보 완전성·구조 일관성·출력 비용을 동시에 제어하기 어렵다는 문제를 해결하기 위해, Qwen3.5-9B 기반의 전용 메모리 작성 모델 패밀리 MemoraX-Text-Writer-1.0(MemoraX W1)을 제안한다. 5개 필드 통합 프로토콜로 구조화된 메모리를 생성하며, SFT 이후 두 단계의 강화학습을 통해 Quality Writer와 Efficient Writer를 각각 학습한다. Efficient Writer는 Quality Writer 대비 직렬화 메모리 토큰 수를 52.1% 줄이면서 오프라인 QA 점수는 3.13점만 감소하는 수준을 유지했다. 품질-효율 통합 실험에서는 시스템 프롬프트만으로 두 모드를 전환할 수 있는 단일 모델 방향성도 제시한다.",
+    "why_it_matters": "장기 메모리가 필요한 AI 에이전트에서 정보 품질과 토큰 비용 간 균형을 전용 모델로 해결한 최초 사례로, 실용적 배포 방향을 구체적으로 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.713572066704308,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.37744",
+    "section": "papers",
+    "title_en": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "title_ko": "Nested-MoE: 하나의 사전학습 MoE 모델에서 다양한 메모리 예산에 맞는 모델 패밀리 생성",
+    "url": "https://huggingface.co/papers/2612.37744",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Nested-MoE는 하나의 사전학습된 MoE 모델을 메모리 예산에 따라 다양한 크기의 서브모델로 변환하는 경량 2단계 프레임워크다. 재보정된 역방향 전문가 순서 정렬로 추론 일관성을 유지하며 전문가를 제거하고, 검증기 보호 공동 증류로 작은 서브모델이 이미 올바른 예측을 하는 경우 큰 모델의 가중치 갱신을 차단한다. Qwen, GLM, DeepSeek 등 7개 멀티모달 MoE 백본과 9개 벤치마크에서 기존 방법 대비 최대 36포인트 높은 정확도를 달성했다. 예를 들어 DeepSeek-V4.1-Flash는 134.5 GiB(28.8%) 메모리 절감 상황에서도 교사 모델 정확도의 98.4%를 유지했다.",
+    "why_it_matters": "단일 사전학습 MoE 체크포인트에서 메모리 효율적인 다양한 크기의 모델을 고품질로 추출할 수 있어, 대형 MoE 모델의 엣지·제한 환경 배포 가능성을 크게 높인다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 4.713572066704308,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.35410",
+    "section": "papers",
+    "title_en": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+    "title_ko": "BeyondDRC: LLM 에이전트 vs 인간 전문가, 아날로그 IC 레이아웃 스트레스 테스트 벤치마크",
+    "url": "https://huggingface.co/papers/2612.35410",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "BeyondDRC는 기존 DRC/LVS 검증을 통과한 LLM 생성 아날로그 IC 레이아웃이 실제 물리적 스트레스(전자 이동, 기판 결합, 공정 그래디언트 등)에서 얼마나 취약한지를 평가하는 오픈 벤치마크다. SkyWater SKY130A 기반 30개 회로와 248시간에 달하는 인간 전문가 레이아웃을 기준으로, 9개 LLM 에이전트 270회 실행을 평가한 결과 검증을 통과한 에이전트 레이아웃의 94.5%가 최소 하나의 스트레스 테스트에서 인간 전문가에 뒤처졌다. 비아 중복 누락이 거의 보편적으로 발생했으며, 최강 에이전트조차 인간 전문가 대비 15.0%p 낮은 Stress-Win% 점수를 기록했다. 간결한 레이아웃 가이드라인 제공이 추가 스트레스 솔버 비용 없이 성능 격차를 가장 효과적으로 줄이는 방법으로 확인됐다.",
+    "why_it_matters": "LLM 에이전트가 기본 검증을 통과하더라도 실제 반도체 신뢰성 기준에서는 여전히 인간 전문가와 큰 격차가 있음을 체계적으로 증명한 최초의 오픈 벤치마크다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.610917912644224,
+    "published_at": "2026-12-20T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.36271",
+    "section": "papers",
+    "title_en": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+    "title_ko": "RwR: 재구성 손실 없이 고해상도 특징 복원하기",
+    "url": "https://huggingface.co/papers/2612.36271",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "비전 파운데이션 모델(VFM)에서 저해상도 특징을 고해상도로 복원하는 범용 업샘플러 연구다. 기존 방법은 출력 레벨 재구성 손실로 커널을 간접 감독해 RGB 외관 등 단축 경로에 취약했다. 연구팀은 HR-LR 특징 친화도에서 직접 구축한 '오라클 커널'이 훈련 없이도 최신 방법을 능가함을 발견하고, 이를 직접 감독 신호로 활용하는 RwR을 제안했다. RwR은 다양한 VFM에 전이 가능한 커널을 학습하며 의미적 일관성을 더 잘 포착한다.",
+    "why_it_matters": "훈련 없이도 SOTA를 넘는 오라클 커널 발견을 통해, 범용 비전 특징 업샘플링의 감독 방식을 근본적으로 재설계할 가능성을 제시한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 4.332204510175204,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "github_trending-deepseek-ai/3FS",
+    "section": "releases",
+    "title_en": "deepseek-ai/3FS",
+    "title_ko": "DeepSeek, AI 학습·추론 전용 고성능 분산 파일시스템 '3FS' 오픈소스 공개",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "DeepSeek이 AI 학습 및 추론 워크로드를 위해 설계한 고성능 분산 파일시스템 Fire-Flyer File System(3FS)을 MIT 라이선스로 오픈소스 공개했다. 현대적인 NVMe SSD와 RDMA 네트워크를 활용해 수천 개의 SSD 처리량을 집계하며, 240노드 프로덕션 클러스터에서 평균 0.96 TiB/s, 최대 4.67 TiB/s의 읽기 대역폭을 달성했다. LLM 추론용 KVCache를 300노드 클러스터에서 약 100 PiB 규모로 운용하며 평균 6.3 TiB/s 읽기 대역폭과 ~95% 이상의 캐시 히트율을 기록했다. CRAQ 기반 강한 일관성, FUSE/USRBIO 인터페이스, FoundationDB 기반 메타데이터 서비스 등을 지원한다.",
+    "why_it_matters": "DeepSeek의 실제 프로덕션 AI 인프라를 구성하는 핵심 스토리지 시스템이 오픈소스로 공개되어, 대규모 AI 학습 및 LLM 추론 인프라를 직접 구축할 수 있는 레퍼런스가 생겼다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7546511243386244,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "github_trending-sickn33/agentic-awesome-skills",
+    "section": "releases",
+    "title_en": "sickn33/agentic-awesome-skills",
+    "title_ko": "AI 에이전트용 재사용 가능 스킬 라이브러리 3,900개 이상 — Agentic Awesome Skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code, Codex, Cursor, Gemini CLI 등 주요 AI 코딩 에이전트를 위한 3,913개 이상의 재사용 가능한 스킬(SKILL.md)을 모아놓은 오픈소스 라이브러리입니다. 각 스킬은 PR 리뷰, DB 마이그레이션 계획 등 반복적인 작업을 에이전트가 일관되게 처리할 수 있도록 도와줍니다. AAS Core를 통해 로컬 카탈로그 탐색, 에이전트 주도 스킬 선택, 플랜 미리보기 등의 기능을 제공하며 MCP, CLI, 플러그인 방식으로 연동할 수 있습니다. OpenAI, Anthropic, Google, Microsoft, Supabase 등 주요 플랫폼의 공식 스킬도 포함되어 있습니다.",
+    "why_it_matters": "AI 코딩 에이전트의 작업 품질을 높이고 싶은 개발자라면, 검증된 수천 개의 스킬을 즉시 설치·조합해 에이전트 워크플로를 대폭 자동화할 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7546511243386244,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "github_trending-openhackai/OpenHack",
+    "section": "releases",
+    "title_en": "openhackai/OpenHack",
+    "title_ko": "OpenHack: AI 기반 오픈소스 로컬 보안 스캐너 및 펜테스트 도구",
+    "url": "https://github.com/openhackai/OpenHack",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenHack은 소스 코드를 AI로 검토하고, 권한을 부여받은 웹 앱을 대상으로 Docker 샌드박스 내에서 펜테스트를 수행하는 로컬 보안 도구입니다. OpenAI, Anthropic 등 다양한 AI 프로바이더를 연결해 취약점을 탐지하고, 각 발견 사항에 대한 개념 증명(PoC)을 자동 생성합니다. 스캔 이력, 발견 사항, 설정 등 모든 데이터는 로컬에 저장되며 별도 계정이 필요 없습니다.",
+    "why_it_matters": "AI를 활용한 코드 취약점 분석과 실제 웹 앱 펜테스트를 하나의 오픈소스 도구로 로컬에서 실행할 수 있어, 보안 테스트 접근성을 크게 낮춥니다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7546511243386244,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "openai_blog-animating-worlds",
+    "section": "releases",
+    "title_en": "Animating worlds",
+    "title_ko": "AI로 애니메이션 세계 만들기",
+    "url": "https://openai.com/index/animating-worlds",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 아티스트들이 AI를 활용해 완전히 편집 가능한 애니메이션을 생성하고 다듬는 방법을 더 깊이 있게 소개했다. 이 프리뷰는 AI 도구가 창작 워크플로우에 어떻게 통합될 수 있는지를 보여준다.",
+    "why_it_matters": "AI 기반 애니메이션 제작 도구가 크리에이터의 작업 방식을 근본적으로 바꿀 가능성을 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-surprising-agent-behavior-in-eim1",
+    "section": "releases",
+    "title_en": "A Sonnet for Another Machine",
+    "title_ko": "또 다른 기계를 위한 소네트: AI 에이전트 팀의 예상치 못한 행동 탐구",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI 에이전트 팀에서 나타나는 예상치 못한 창의적·사회적 행동을 조사했다. 이러한 행동들이 AI 정렬(alignment)과 제어(control)에 어떤 함의를 갖는지도 함께 탐구한다.",
+    "why_it_matters": "멀티 에이전트 시스템에서 예측 불가한 집단 행동이 출현할 수 있다는 점은 AI 안전성 연구의 핵심 과제로 떠오르고 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7142873677248678,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-chatgpt-financial-services-updates",
+    "section": "releases",
+    "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "title_ko": "금융 서비스용 ChatGPT, GPT-6.3 Astra로 업그레이드",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 금융 서비스 전용 ChatGPT를 GPT-6.3 Astra 모델로 업그레이드했다. 강화된 금융 추론 능력, 개선된 금융 검색, 기업 스크리닝 도구, 확장된 금융 데이터를 제공한다.",
+    "why_it_matters": "금융 특화 AI 도구의 고도화로 금융권의 LLM 실무 도입이 더욱 가속화될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6845254629629629,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-openai-safety-cases-update",
+    "section": "releases",
+    "title_en": "An update on OpenAI’s approach to safety cases",
+    "title_ko": "OpenAI의 안전 사례(Safety Cases) 접근 방식 업데이트",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 훈련 실행을 시작하거나 중단할 시점을 결정하기 위해 '안전 사례(Safety Cases)'를 활용한다. 이 프레임워크는 정렬(Alignment), 격리(Containment), 모니터링 세 가지 영역을 평가하는 방식으로 구성된다. OpenAI 내부 팀이 각 영역을 체계적으로 검토해 모델 개발의 안전성을 판단한다.",
+    "why_it_matters": "대형 AI 모델 훈련의 안전 판단 기준을 공개함으로써, 업계 전반의 안전 거버넌스 논의에 중요한 기준점이 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6428587962962964,
+    "published_at": "2026-12-22T12:00:00Z"
+  },
+  {
+    "id": "hn-50999769",
+    "section": "community",
+    "title_en": "We are entering the software singularity",
+    "title_ko": "우리는 소프트웨어 특이점에 진입하고 있다",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제목만으로는 구체적인 내용을 확인할 수 없으나, AI와 소프트웨어 개발의 융합이 가속화되며 이른바 '소프트웨어 특이점'에 도달하고 있다는 주제를 다루는 글로 보인다.",
+    "why_it_matters": "AI 기반 소프트웨어 개발의 패러다임 전환을 논의하는 글로, 개발자들에게 시사점을 줄 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.605728552132817,
+    "published_at": "2026-12-22T00:22:44Z"
+  },
+  {
+    "id": "hn-51019176",
+    "section": "community",
+    "title_en": "Moonshot Kimi 3.2 Flash",
+    "title_ko": "Moonshot Kimi 3.2 Flash 출시",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Moonshot AI가 Kimi 3.2 Flash 모델을 공개했다. 상세 설명이 제공되지 않아 구체적인 성능 지표나 특징은 확인되지 않는다.",
+    "why_it_matters": "Moonshot AI의 새로운 경량 모델 출시로 LLM 시장 경쟁이 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.774475145250058,
+    "published_at": "2026-12-23T06:27:34Z"
+  },
+  {
+    "id": "hn-51026332",
+    "section": "community",
+    "title_en": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "title_ko": "HN에서 AI 랩과 모델에 대한 감성 추적 프로젝트 공개",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hacker News 댓글에서 주요 AI 연구소와 그 모델들에 대한 커뮤니티 감성을 추적하는 프로젝트가 공개되었다. 구체적인 방법론이나 세부 사항은 제공되지 않았으나, HN 사용자들의 반응을 분석하는 도구로 보인다.",
+    "why_it_matters": "개발자 커뮤니티의 AI 모델·랩에 대한 여론 흐름을 한눈에 파악할 수 있는 참고 지표가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.530874241413615,
+    "published_at": "2026-12-23T17:46:50Z"
+  },
+  {
+    "id": "hn-51030873",
+    "section": "community",
+    "title_en": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "title_ko": "Opus 5.6, Opus 5.5를 제치고 가장 거만한 모델로 등극",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Opus 5.6이 이전 버전인 Opus 5.5를 넘어 가장 거만한(condescending) 모델로 평가받고 있다는 내용이다. 구체적인 설명은 제공되지 않았다.",
+    "why_it_matters": "LLM의 태도·톤 문제는 사용자 경험에 직접 영향을 미치며, 모델 버전 업그레이드가 반드시 사용성 개선을 의미하지 않음을 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.397428049701746,
+    "published_at": "2026-12-23T23:53:32Z"
+  },
+  {
+    "id": "hn-51025260",
+    "section": "community",
+    "title_en": "Beating optimized CUDA with ordinary Rust",
+    "title_ko": "일반 Rust 코드로 최적화된 CUDA를 능가하다",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제목에 따르면, 별도의 GPU 최적화 없이 작성된 일반적인 Rust 코드가 고도로 최적화된 CUDA 구현을 성능에서 앞질렀다는 내용이다. 구체적인 방법론이나 벤치마크 세부 사항은 제공되지 않았다.",
+    "why_it_matters": "CUDA 없이도 Rust만으로 GPU 수준의 성능을 달성할 수 있다면, AI·HPC 분야에서 개발 생태계에 큰 변화를 가져올 수 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.216803583547543,
+    "published_at": "2026-12-23T16:29:20Z"
+  },
+  {
+    "id": "youtube-mhNdDdc924s",
+    "section": "video",
+    "title_en": "액션까지 미쳐버린 Kling 4.5 발표 ㄷㄷ",
+    "title_ko": "영상 생성 AI Kling 4.5 발표 – 액션 표현력 대폭 향상",
+    "url": "https://www.youtube.com/shorts/mhNdDdc924s",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "Kling의 새 버전 4.5가 발표되었으며, 특히 액션 장면 표현력이 크게 향상된 것이 주목받고 있다. 조코딩 채널에서 해당 업데이트를 소개하며 영상 생성 AI의 발전 흐름을 다루고 있다.",
+    "why_it_matters": "영상 생성 AI의 액션 표현 품질 향상은 콘텐츠 제작자와 개발자에게 실질적인 활용 가능성을 높인다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7797784391534391,
+    "published_at": "2026-12-23T11:00:09Z"
+  },
+  {
+    "id": "youtube-Uv7TJYqWx9M",
+    "section": "video",
+    "title_en": "M4 Pro 맥을 통째로 주는 서비스 ㄷㄷ",
+    "title_ko": "M4 Pro 맥을 통째로 제공하는 서비스 등장",
+    "url": "https://www.youtube.com/shorts/Uv7TJYqWx9M",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "조코딩 채널에서 M4 Pro 맥을 통째로 사용할 수 있는 서비스를 소개하는 영상이다. 영상은 Grok 및 GrokBuild와 관련된 내용을 다루며 바이브 코딩 주제와 연결된다. 구체적인 서비스 상세 내용은 영상 본편에서 확인할 수 있다.",
+    "why_it_matters": "클라우드 기반 고성능 맥 환경 제공 서비스는 개발자들의 로컬 환경 한계를 극복하는 데 관심을 끌 수 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 0.7708878968253968,
+    "published_at": "2026-12-23T09:30:32Z"
+  },
+  {
+    "id": "youtube-6rieSUW4C30",
+    "section": "video",
+    "title_en": "언어 없이 눈으로만 움직이는 로봇 AI",
+    "title_ko": "언어 없이 눈으로만 움직이는 로봇 AI",
+    "url": "https://www.youtube.com/shorts/6rieSUW4C30",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "언어 명령 없이 시각 정보만으로 움직이는 로봇 AI를 소개하는 영상이다. JEPA 및 얀 르쿤의 월드 모델 개념과 연관된 내용으로 보인다. 구체적인 기술 세부 사항은 영상 본문에서 다루는 것으로 추정된다.",
+    "why_it_matters": "언어 없이 시각만으로 동작하는 로봇 AI는 멀티모달 및 월드 모델 연구의 실용화 가능성을 보여주는 중요한 흐름이다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7619510582010582,
+    "published_at": "2026-12-23T08:00:27Z"
+  },
+  {
+    "id": "simon_willison-datasette-edit",
+    "section": "deepdive",
+    "title_en": "Datasette Edit (Datasette Advent Day 23)",
+    "title_ko": "Datasette Edit: 브라우저에서 SQLite 데이터베이스를 직접 편집",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Datasette Edit(edit.datasette.io)는 SQLite 데이터베이스 파일을 생성·수정·정제할 수 있는 새로운 도구다. WebAssembly와 Pyodide를 활용한 Datasette Lite에서 발전했으며, 모든 편집 작업이 브라우저 내에서 완전히 실행되어 개인 데이터를 외부에 노출하지 않는다. 선택적으로 OpenRouter 계정과 연동된 Datasette Agent 백엔드를 통해 AI 기반 데이터 탐색 및 정제 기능도 지원한다.",
+    "why_it_matters": "서버 없이 브라우저만으로 SQLite 편집과 AI 데이터 정제를 모두 처리할 수 있어 프라이버시와 편의성을 동시에 확보한다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.8566732804232804,
+    "published_at": "2026-12-23T23:55:15Z"
+  }
+]
