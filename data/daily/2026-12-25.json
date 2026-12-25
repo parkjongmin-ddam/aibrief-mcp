@@ -1,0 +1,318 @@
+[
+  {
+    "id": "hf-2612.39766",
+    "section": "papers",
+    "title_en": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "title_ko": "WebsiteBench: AI 에이전트가 브라우저 탐색만으로 웹사이트를 재현할 수 있을까?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WebsiteBench는 전문가가 제작한 70개의 풀스택 웹사이트로 구성된 벤치마크로, AI 에이전트가 소스 코드 없이 브라우저 탐색만으로 웹사이트를 복제하는 능력을 평가한다. 46,916개의 숨겨진 테스트로 측정한 결과, 8개의 최신 모델 중 전체 테스트 통과율은 7.3%~26.1%에 불과했다. 최고 성능 모델인 Claude Opus 5.5도 개별 페이지 응답은 71.2% 통과했지만, 인터랙티브 워크플로우는 21.8%에 그쳤다. 에이전트들은 탐색한 상태 기반 워크플로우의 89.7%를 재현하지 못하는 것으로 나타났다.",
+    "why_it_matters": "웹사이트 이해·복제라는 실용적 과제에서 현재 AI 에이전트의 한계를 정량적으로 드러낸 최초의 종합 벤치마크로, 에이전트 개발 방향 설정에 중요한 기준점을 제공한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 6.3230099791384085,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.37079",
+    "section": "papers",
+    "title_en": "Parallelizing Flows for One-Pass Action Generation",
+    "title_ko": "OneFlow: 단일 순전파로 로봇 액션을 병렬 생성하는 프레임워크",
+    "url": "https://huggingface.co/papers/2612.37079",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Flow 기반 로봇 정책은 고품질 액션을 생성하지만, 반복적 디노이징이 실시간 반응성의 병목이 된다. OneFlow는 여러 타임스텝의 디노이징을 단일 순전파 내에서 병렬로 처리하는 범용 프레임워크로, 사전학습된 모든 flow 기반 정책에 적용 가능하다. RoboTwin·SimplerEnv·RoboMimic 실험에서 멀티스텝 성능과 동등하거나 더 나은 결과를 달성했으며, 전용 실행 엔진 적용 시 최대 30배의 엔드투엔드 속도 향상과 GR00T N1.7 기준 9.77ms의 지연 시간을 기록했다.",
+    "why_it_matters": "로봇 제어에서 실시간성이 핵심인 만큼, 품질 저하 없이 30배 추론 가속을 달성한 이 접근법은 실제 배포 가능성을 크게 높인다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.543294782270004,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.39625",
+    "section": "papers",
+    "title_en": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "title_ko": "Agent-Venus: 소형 MoE 에이전트의 능력-안전성 균형 달성",
+    "url": "https://huggingface.co/papers/2612.39625",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Agent-Venus는 LLM 기반 에이전트의 능력과 안전성을 동시에 향상시키기 위해 설계된 Mixture-of-Experts 에이전트 패밀리(125B/6B 활성 파라미터, 35B/3B 활성 파라미터)다. 삼중 엔진 재귀적 자기개선 루프로 역량을 키우고, 의도·증거·권한에 대한 반사실적 통제로 안전성을 훈련한다. 20개 역량 벤치마크 중 18개에서 기존 모델을 상회하면서, 10개 에이전트 행동 안전성 벤치마크에서도 모든 평가 기준선을 능가했다. 생성 토큰 수도 백본 모델 대비 최대 61.7% 감소해 효율성도 확보했다.",
+    "why_it_matters": "능력 향상이 안전성 저하로 이어지는 'safety tax' 문제를 소형 MoE 구조로 실질적으로 해결한 사례로, 실제 환경 배포 가능성이 높아진다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.007333185232471,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.34004",
+    "section": "papers",
+    "title_en": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+    "title_ko": "EmbodiGrade: 실험실 기술에서 실제 작업으로의 구현형 AI 일반화 벤치마크",
+    "url": "https://huggingface.co/papers/2612.34004",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "EmbodiGrade는 구현형 AI(Embodied AI)의 일반화 능력을 10가지 통제된 차원으로 분해하고, few-shot·zero-shot·인컨텍스트 학습(ICL) 세 가지 평가 트랙을 제공하는 벤치마크다. 568개의 실험실 태스크와 50개의 실제 작업 태스크를 포함하며, 416개 객체에 걸쳐 45가지 동작을 평가한다. 성공률 외에도 안전 점수, 실행 품질, 지연 시간, 그리고 폐루프 모델 순위와 0.90 이상의 피어슨 상관관계를 보이는 IWDE 지표를 도입했다. 21개 모델 평가 결과, 새로운 객체 위치와 동작이 가장 어려운 차원으로 나타났으며 실제 환경 작업은 VLM 에이전트에게 여전히 높은 난이도임이 확인됐다.",
+    "why_it_matters": "태스크별 파인튜닝 의존성을 배제한 엄격한 일반화 평가 체계를 제시해, 실험실과 현실 세계 간 구현형 AI의 성능 격차를 정량적으로 측정할 수 있는 새로운 기준을 제공한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.663561646129646,
+    "published_at": "2026-12-20T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.37032",
+    "section": "papers",
+    "title_en": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "title_ko": "Touch-AoE: 1인칭 손 조작을 위한 촉각·기하 통합 모델링",
+    "url": "https://huggingface.co/papers/2612.37032",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Touch-AoE는 사람의 1인칭(에고센트릭) 영상에서 손-물체 상호작용을 학습하기 위해 촉각과 기하 정보를 통합한 프레임워크입니다. Ego Hand Interface(EHI)를 정의해 손 자세, 표면 상호작용 필드, 접촉, 촉각 반응을 공유 핸드 메시 위에 표현합니다. 이를 기반으로 연속 4프레임 RGB 영상에서 두 손의 필드를 동시에 예측하는 FeelFormer 모델을 제안하며, 14개 데이터셋 평가에서 관절 오차 감소 및 반응 cIoU 향상을 달성했습니다. FeelFormer, Touch-AoE GT, 어노테이션 데이터를 공개합니다.",
+    "why_it_matters": "로봇의 손 조작 학습에 필요한 촉각·기하 감독 신호를 대규모 에고센트릭 영상으로부터 자동 추출할 수 있어 로봇 손재주 학습의 데이터 병목을 해소할 잠재력이 있다.",
+    "tags": [
+      "에이전트",
+      "인프라"
+    ],
+    "score": 4.49650756146648,
+    "published_at": "2026-12-21T19:00:00Z"
+  },
+  {
+    "id": "github_trending-deepseek-ai/3FS",
+    "section": "releases",
+    "title_en": "deepseek-ai/3FS",
+    "title_ko": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 오픈소스 공개",
+    "url": "https://github.com/deepseek-ai/3FS",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "DeepSeek이 AI 학습 및 추론 워크로드에 최적화된 고성능 분산 파일 시스템 'Fire-Flyer File System(3FS)'을 MIT 라이선스로 공개했다. 현대적인 NVMe SSD와 RDMA 네트워크를 활용하며, 240노드 프로덕션 클러스터에서 평균 0.96 TiB/s(최대 4.67 TiB/s)의 읽기 대역폭을 달성했다. 300노드 규모의 KVCache 전용 클러스터에서는 평균 6.3 TiB/s의 읽기 대역폭과 ~95% 이상의 캐시 히트율을 기록했다. 데이터 로딩, 체크포인팅, LLM 추론용 KVCache 등 다양한 AI 워크로드를 지원한다.",
+    "why_it_matters": "DeepSeek이 실제 프로덕션에서 검증된 AI 특화 분산 스토리지 시스템을 오픈소스로 공개함으로써, 대규모 LLM 학습·서빙 인프라 구축의 핵심 과제인 스토리지 병목 문제를 해결할 수 있는 실용적 대안이 제시됐다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.6117939814814815,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "github_trending-sickn33/agentic-awesome-skills",
+    "section": "releases",
+    "title_en": "sickn33/agentic-awesome-skills",
+    "title_ko": "AI 에이전트용 재사용 가능 스킬 라이브러리 3,900개 이상 — Agentic Awesome Skills",
+    "url": "https://github.com/sickn33/agentic-awesome-skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code, Codex, Cursor, Gemini CLI 등 주요 AI 코딩 에이전트에서 사용할 수 있는 3,913개 이상의 재사용 가능한 스킬(SKILL.md)을 모아둔 오픈소스 라이브러리다. 각 스킬은 PR 리뷰, DB 마이그레이션 등 반복 작업을 에이전트가 일관되게 처리할 수 있도록 가이드한다. AAS Core를 통해 로컬 카탈로그 탐색, 에이전트 주도 스킬 선택, 플랜 미리보기 기능을 지원하며 CLI·MCP·플러그인 형태로 설치할 수 있다. Anthropic, OpenAI, Google Gemini, Vercel, Supabase 등 주요 플랫폼의 공식 스킬도 포함되어 있다.",
+    "why_it_matters": "AI 코딩 에이전트의 작업 품질과 일관성을 높이기 위한 가장 큰 커뮤니티 주도 스킬 카탈로그로, 다양한 도구와 도메인에 걸쳐 즉시 활용 가능한 에이전트 역량을 대폭 확장할 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.6117939814814815,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "github_trending-openhackai/OpenHack",
+    "section": "releases",
+    "title_en": "openhackai/OpenHack",
+    "title_ko": "OpenHack: 오픈소스 AI 기반 로컬 보안 스캐너 및 펜테스트 도구",
+    "url": "https://github.com/openhackai/OpenHack",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "OpenHack은 소스 코드를 분석하고 실행 중인 웹 앱을 대상으로 침투 테스트를 수행하는 로컬 AI 보안 스캐너다. OpenAI, Anthropic, Mistral 등 다양한 AI 프로바이더를 연결해 사용할 수 있으며, 브라우저 대시보드와 터미널 CLI를 모두 지원한다. 소스 스캔은 취약점 후보를 검증하고 개념 증명(PoC)까지 생성하며, 펜테스트는 Docker 샌드박스 내에서 외부 공격자 시점으로 웹 앱을 테스트한다. 모든 스캔 이력과 설정은 로컬에 저장되고 별도 계정 가입이 필요 없다.",
+    "why_it_matters": "AI를 활용한 자동화 보안 스캔과 펜테스트를 로컬에서 무료로 실행할 수 있어, 개발자가 외부 서비스 없이 코드 취약점을 조기에 발견할 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.6117939814814815,
+    "published_at": "2026-12-23T06:46:52Z"
+  },
+  {
+    "id": "openai_blog-animating-worlds",
+    "section": "releases",
+    "title_en": "Animating worlds",
+    "title_ko": "AI로 세계를 애니메이션화하다",
+    "url": "https://openai.com/index/animating-worlds",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 아티스트들이 AI를 활용해 완전히 편집 가능한 애니메이션을 생성하고 다듬는 방법에 대한 심층 프리뷰를 공개했다. 이 도구는 창작자들이 AI를 애니메이션 제작 워크플로우에 통합할 수 있도록 지원한다.",
+    "why_it_matters": "AI 기반 애니메이션 편집 도구가 창작자 워크플로우를 근본적으로 바꿀 수 있는 가능성을 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.5714302248677249,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-surprising-agent-behavior-in-eim1",
+    "section": "releases",
+    "title_en": "A Sonnet for Another Machine",
+    "title_ko": "또 다른 기계를 위한 소네트: AI 에이전트 팀의 예상치 못한 행동 탐구",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 여러 AI 에이전트로 구성된 팀에서 나타나는 예상치 못한 창의적·사회적 행동을 조사했다. 이 연구는 AI 정렬(alignment)과 제어(control)에 대한 중요한 시사점을 탐색한다.",
+    "why_it_matters": "멀티 에이전트 시스템에서 예기치 않은 집단 행동이 출현할 수 있음을 보여줘, AI 안전성과 정렬 연구의 새로운 도전 과제를 제기한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.5714302248677249,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-chatgpt-financial-services-updates",
+    "section": "releases",
+    "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "title_ko": "금융 서비스용 ChatGPT, GPT-6.3 Astra로 업그레이드",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 금융 서비스 전용 ChatGPT를 GPT-6.3 Astra 기반으로 업데이트했다. 강화된 금융 추론 능력, 개선된 금융 검색, 기업 스크리닝 도구, 확장된 금융 데이터 등이 주요 변경 사항이다.",
+    "why_it_matters": "금융 특화 AI 도구의 고도화로 금융 분야 전문가들의 업무 자동화 및 분석 역량이 크게 향상될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.5416683201058201,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "openai_blog-openai-safety-cases-update",
+    "section": "releases",
+    "title_en": "An update on OpenAI’s approach to safety cases",
+    "title_ko": "OpenAI의 안전 케이스 접근 방식 업데이트",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI는 안전 케이스(safety cases)를 활용해 모델 훈련 시작 또는 중단 여부를 결정한다. 이 프레임워크는 정렬(alignment), 격리(containment), 모니터링(monitoring) 세 가지 영역을 평가한다. 각 팀이 이 기준을 어떻게 적용하는지 내부 접근 방식을 공개했다.",
+    "why_it_matters": "AI 훈련의 안전성을 체계적으로 판단하는 OpenAI의 내부 기준이 공개되어, 업계 안전 표준 논의에 중요한 참고점이 된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.5000016534391535,
+    "published_at": "2026-12-22T12:00:00Z"
+  },
+  {
+    "id": "hn-51036170",
+    "section": "community",
+    "title_en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "title_ko": "젠슨 황, 엔비디아가 프론티어 AI 모델 기업으로 전환한다고 선언",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "엔비디아 CEO 젠슨 황이 엔비디아를 프론티어 AI 모델 기업으로 전환하겠다고 밝혔다. 이는 엔비디아가 기존 GPU 하드웨어 중심에서 AI 모델 개발 영역으로 사업을 확장함을 의미한다.",
+    "why_it_matters": "세계 최대 AI 칩 기업인 엔비디아가 직접 프론티어 AI 모델 개발에 뛰어들 경우 OpenAI, Google 등 기존 AI 기업과의 경쟁 구도가 크게 변화할 수 있다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 11.301372475711073,
+    "published_at": "2026-12-24T11:33:09Z"
+  },
+  {
+    "id": "hn-51027595",
+    "section": "community",
+    "title_en": "Open-source AI backers are organizing for a Washington fight",
+    "title_ko": "오픈소스 AI 지지자들, 워싱턴 정책 싸움에 결집",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈소스 AI 지지자들이 워싱턴 D.C.에서 정책적 영향력을 행사하기 위해 조직적으로 움직이고 있다. 오픈소스 AI의 미래를 둘러싼 규제 논쟁이 본격화되는 가운데, 관련 단체들이 연대해 입법 대응에 나서고 있다.",
+    "why_it_matters": "오픈소스 AI에 대한 미국 정부의 규제 방향이 글로벌 AI 개발 생태계 전반에 영향을 미칠 수 있다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 11.142072230780323,
+    "published_at": "2026-12-23T19:17:45Z"
+  },
+  {
+    "id": "hn-50991550",
+    "section": "community",
+    "title_en": "Getting Started with Open Models",
+    "title_ko": "오픈 모델 시작하기",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈 모델을 처음 접하는 개발자를 위한 입문 가이드로 추정된다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "오픈소스 AI 모델 활용에 관심 있는 개발자에게 출발점이 될 수 있다.",
+    "tags": [
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 10.122963638393124,
+    "published_at": "2026-12-21T14:59:51Z"
+  },
+  {
+    "id": "hn-51039008",
+    "section": "community",
+    "title_en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "title_ko": "ARM 기반 해킨토시에 AMD RDNA3 GPU 메탈 드라이버 구현",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "ARM 아키텍처 기반의 해킨토시 환경에서 AMD RDNA3 GPU를 위한 Metal 드라이버가 개발된 것으로 보인다. 이는 비공식적인 macOS 호환성 확장 프로젝트로, 애플 실리콘이 아닌 ARM 하드웨어에서 macOS를 구동하는 시도다.",
+    "why_it_matters": "비공식 환경에서 최신 AMD GPU의 Metal 드라이버 지원은 오픈소스 하드웨어 호환성 연구의 새로운 가능성을 보여준다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 9.78989366561908,
+    "published_at": "2026-12-24T15:42:51Z"
+  },
+  {
+    "id": "hn-51043296",
+    "section": "community",
+    "title_en": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "title_ko": "아마존, 임산부 직원에게 중노동 강요 – 규정 위반 논란",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "아마존이 임산부 근로자들에게 과도한 육체노동을 강요하고 있다는 보도가 나왔다. 이는 관련 규정을 위반한 것으로 지적되고 있다.",
+    "why_it_matters": "AI·테크 기업의 물류 현장 노동 환경 문제가 다시 주목받는 계기가 될 수 있다.",
+    "tags": [],
+    "score": 8.512431234460333,
+    "published_at": "2026-12-24T21:58:46Z"
+  },
+  {
+    "id": "simon_willison-dbshare-town",
+    "section": "deepdive",
+    "title_en": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "title_ko": "dbshare.town: AT 프로토콜로 SQLite 데이터베이스 공유하기 (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Alex Garcia가 개발한 dbshare.town은 Bluesky의 기반 기술인 AT Protocol을 활용해 SQLite 데이터베이스를 공유할 수 있는 서비스다. Datasette Lite와의 통합을 지원하며, AT Protocol 덕분에 운영자가 직접 파일을 호스팅하지 않아도 공유 기능이 작동한다. Datasette Advent 24일차 영상에서 그 작동 방식을 시연했다.",
+    "why_it_matters": "AT Protocol을 데이터 공유에 활용해 중앙 호스팅 없이도 SQLite DB를 배포할 수 있다는 새로운 접근법을 제시한다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.8510185185185185,
+    "published_at": "2026-12-24T22:58:15Z"
+  }
+]
