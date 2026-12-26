@@ -1,0 +1,340 @@
+[
+  {
+    "id": "hf-2612.41291",
+    "section": "papers",
+    "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "title_ko": "3DGameAgentBench: 변화하는 게임 요구사항 하에서 코딩 에이전트 평가 벤치마크",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "코딩 에이전트가 자연어 설명으로 3D 게임을 생성하는 능력을 평가하는 ' 3DGameAgentBench'가 소개됐다. 이 벤치마크는 65개의 브라우저 기반 3D 게임과 529개의 사용자 요청을 추적하며, 요청 이력에 따라 어떤 동작을 테스트할지 결정한다. 최종 테스트만 통과한 53개의 빌드 중 25개가 이전 요구사항 테스트에서 실패했으며, 이는 최종 테스트만으로는 충분하지 않음을 보여준다. 25개의 에이전트 구성을 평가한 결과, 이전 요구사항 테스트를 추가하면 상위 두 에이전트의 순위가 뒤바뀌는 현상도 나타났다.",
+    "why_it_matters": "멀티턴 대화 기반 게임 생성 에이전트를 평가할 때 최종 요청만 테스트하면 이전 요구사항 충족 여부를 놓칠 수 있음을 실증적으로 보여준 첫 번째 체계적 벤치마크다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 5.882801922586371,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41450",
+    "section": "papers",
+    "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "title_ko": "RSIBench: AI 에이전트가 자신의 실행 환경을 스스로 개선할 수 있을까?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "RSIBench는 AI 에이전트가 자신의 실행 하네스(harness)를 반복적으로 개선할 수 있는지를 평가하는 벤치마크다. 모델 가중치는 고정한 채로, 에이전트는 태스크 수행 궤적을 바탕으로 오픈소스 하네스를 수정하며, 최종 평가는 학습에 사용되지 않은 태스크로 진행된다. 7개 모델을 터미널·환경 학습·소프트웨어 엔지니어링·과학 등 100개 태스크에서 평가한 결과, Claude Opus 5는 미공개 태스크에서 +8.33pp의 RSI 향상을 달성했지만, GPT-5.5는 전반적 향상이 미미하고 도메인 간 전이가 불균일했다.",
+    "why_it_matters": "재귀적 자기 개선(RSI)의 실현 가능성을 경험적으로 측정하는 첫 체계적 벤치마크로, 현재 최고 모델들의 자기 개선 능력의 한계와 가능성을 구체적 수치로 보여준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.634728988229636,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.31967",
+    "section": "papers",
+    "title_en": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "title_ko": "조직적 AGI: 자율 에이전트에서 자기 진화하는 조직으로",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "이 논문은 AGI의 목표를 단일 모델이 아닌 지속적으로 자기 진화하는 에이전트 조직으로 재정의하는 '조직적 AGI' 개념을 제안한다. 역할, 공유 메모리, 협업 규칙을 갖춘 조직 구조를 AI에 적용해 장기 과제에서 발생하는 컨텍스트 소실, 에이전트 교체 시 노하우 손실 등의 문제를 해결하고자 한다. 210개 에이전트 아키텍처와 벤치마크 분석을 통해 통신 구조 적응, 협업 규칙 공유 등이 고정 파이프라인 대비 성능 향상에 기여함을 보였다. 다만, 복잡한 엔터프라이즈 과제와 장기 시뮬레이션에서는 여전히 큰 정확도 저하가 나타나 신뢰할 수 있는 장기 에이전트 조직 구축이 미해결 과제임을 확인했다.",
+    "why_it_matters": "단일 모델 중심의 AI 패러다임을 조직 단위로 확장함으로써 엔터프라이즈 환경의 장기·복잡 과제 해결 가능성을 열어준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.382026634673881,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.39353",
+    "section": "papers",
+    "title_en": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "title_ko": "Multivac-RSI: 통합 루프와 게이트로 구현하는 범용 재귀적 자기개선 플랫폼",
+    "url": "https://huggingface.co/papers/2612.39353",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Multivac-RSI는 임의의 객체를 다양한 목표를 향해 진화시키는 범용 재귀적 자기개선(RSI) 플랫폼입니다. '통합 루프(Unified Loop)'로 진화 알고리즘의 유연한 구성과 동적 재작성을 지원하고, '통합 게이트(Unified Gate)'로 이기종 디바이스에 대한 안전한 접근을 보장합니다. 텍스트·이미지·영상·오디오 등 멀티모달 환경과 CPU·GPU·컨테이너·3D 시뮬레이터 등 다양한 환경에서 검증되었으며, 에이전트가 자신의 개선 방법 자체를 반복적으로 수정할 수 있는 자기유사 재귀 구조를 갖춥니다.",
+    "why_it_matters": "AI 에이전트가 스스로 진화 알고리즘을 수정·개선할 수 있는 범용 RSI 프레임워크로, 자율 에이전트 연구의 새로운 가능성을 열 수 있습니다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 4.871201010907891,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.39578",
+    "section": "papers",
+    "title_en": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "title_ko": "WorldVerse: 단일 이미지에서 일관된 3D 세계를 탐색하는 비디오 디퓨전 월드 모델",
+    "url": "https://huggingface.co/papers/2612.39578",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorldVerse는 제한된 관측에서 일관된 3D 세계를 생성하는 비디오 디퓨전 기반 월드 모델이다. 프레임 단위 VAE 잠재 표현과 양방향 조인트 어텐션으로 다양한 뷰 레이아웃을 단일 패스로 처리하며, RankRoPE를 통해 궤적 부드러움과 공간 기억을 구현한다. 또한 포인트 클라우드 및 3DGS 사전 정보를 주입해 미관측 영역에서도 생성 품질을 유지하며, 4단계 자기회귀 변형으로 장기 탐색도 지원한다.",
+    "why_it_matters": "희소 시점 뷰 합성과 3DGS 고품질화를 단일 모델로 통합해 로보틱스·자율주행·3D 콘텐츠 생성 분야에 실질적 돌파구를 제시한다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.610917912644224,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "github_trending-google-gemini/demolab",
+    "section": "releases",
+    "title_en": "google-gemini/demolab",
+    "title_ko": "Google Gemini DemoLab: 코딩 에이전트용 재사용 가능한 스킬 라이브러리 공개",
+    "url": "https://github.com/google-gemini/demolab",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Google Gemini 팀이 코딩 에이전트에 재사용 가능한 '스킬'을 제공하는 오픈소스 저장소 Gemini DemoLab을 공개했다. deep-research(병렬 서브에이전트 기반 멀티에이전트 조사), gemini-frontend-design(프론트엔드 UI 생성), nano-banana-parallax(스크롤 기반 패럴랙스 사이트), research-visuals(리서치 결과 시각화) 등 4가지 스킬을 포함한다. Claude Code, Cursor, OpenAI Codex 등 주요 AI 코딩 도구에서 설치해 사용할 수 있으며, deep-research 스킬은 Gemini 4 모델 기준 블라인드 평가에서 90% 이상의 선호도를 기록했다고 밝혔다.",
+    "why_it_matters": "Google이 직접 제작·검증한 에이전트 스킬을 오픈소스로 제공함으로써, 개발자가 복잡한 프롬프트 엔지니어링 없이 고품질 에이전트 워크플로우를 즉시 재사용할 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "github_trending-stablyai/orca",
+    "section": "releases",
+    "title_en": "stablyai/orca",
+    "title_ko": "Orca: 다양한 AI 에이전트를 한곳에서 관리하는 오픈소스 개발 환경",
+    "url": "https://github.com/stablyai/orca",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Orca는 Claude Code, Codex, Grok 등 CLI 기반 AI 에이전트를 데스크톱·모바일·원격 환경에서 통합 관리할 수 있는 오픈소스 도구다. Slack, Linear, GitHub에서 봇에게 작업을 맡기고, 병렬 워크트리·에이전트 오케스트레이션·Git 통합 등 다양한 기능을 제공한다. macOS, Windows, Linux, iOS, Android를 모두 지원하며 MIT 라이선스로 공개되어 있다.",
+    "why_it_matters": "여러 AI 코딩 에이전트를 구독 계정 그대로 단일 플랫폼에서 운용·감독할 수 있어, AI 에이전트 기반 개발 워크플로를 본격적으로 구축하려는 팀에 실질적 대안이 된다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "github_trending-f/prompts.chat",
+    "section": "releases",
+    "title_en": "f/prompts.chat",
+    "title_ko": "prompts.chat – 세계 최대 오픈소스 AI 프롬프트 라이브러리",
+    "url": "https://github.com/f/prompts.chat",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "기존 'Awesome ChatGPT Prompts'에서 발전한 prompts.chat은 ChatGPT, Claude, Gemini, Llama 등 주요 AI 모델에 사용할 수 있는 커뮤니티 기반 프롬프트 공유 플랫폼이다. 프롬프트 탐색·공유 외에도 항상 켜져 있는 AI 에이전트(봇)와 봇 팀 기능, MCP 서버 연동, CLI, Claude 플러그인 등을 지원한다. 셀프호스팅도 가능하며 조직 내 완전한 프라이버시 환경을 구성할 수 있고, 프롬프트 데이터는 CC0 라이선스로 공개되어 있다.",
+    "why_it_matters": "단순 프롬프트 모음집을 넘어 에이전트·봇팀·MCP 연동까지 지원하는 풀스택 프롬프트 플랫폼으로 확장되어, AI 워크플로를 체계적으로 관리하려는 개발자에게 실질적인 인프라가 된다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "github_trending-BerriAI/litellm",
+    "section": "releases",
+    "title_en": "BerriAI/litellm",
+    "title_ko": "LiteLLM - 100개 이상의 LLM을 단일 API로 호출하는 오픈소스 AI 게이트웨이",
+    "url": "https://github.com/BerriAI/litellm",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "LiteLLM은 OpenAI, Anthropic, Gemini, Bedrock, Azure 등 100개 이상의 LLM 프로바이더를 단일 OpenAI 호환 인터페이스로 호출할 수 있는 오픈소스 AI 게이트웨이입니다. Rust 코어와 Python SDK를 결합하여 1k RPS 기준 P95 레이턴시 8ms를 달성하며, 비용 추적·로드 밸런싱·가드레일·관리자 대시보드 등 프로덕션 기능을 기본 제공합니다. Python SDK와 프록시 서버(AI Gateway) 두 가지 방식으로 사용 가능하며, AWS·GCP에 Terraform으로 손쉽게 배포할 수 있습니다.",
+    "why_it_matters": "멀티 LLM 프로바이더 환경에서 SDK 파편화 없이 단일 인터페이스로 모든 모델을 호출하고 비용·트래픽을 중앙에서 관리할 수 있어, 엔터프라이즈 AI 인프라 구축의 핵심 허브로 활용 가능합니다.",
+    "tags": [
+      "LLM",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "github_trending-anthropics/skills",
+    "section": "releases",
+    "title_en": "anthropics/skills",
+    "title_ko": "Anthropic, Claude용 에이전트 스킬 공개 저장소 공개",
+    "url": "https://github.com/anthropics/skills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Anthropic이 Claude의 에이전트 스킬(Agent Skills) 공개 저장소를 GitHub에 오픈소스(Apache 2.0)로 공개했다. 스킬은 지침·스크립트·리소스로 구성된 폴더 형태로, Claude가 동적으로 로드해 문서 생성, 데이터 분석, 웹앱 테스트 등 특정 작업을 반복 가능하게 수행할 수 있도록 한다. Claude Code, Claude.ai, Claude API 모두에서 사용 및 커스텀 스킬 업로드가 가능하며, Notion 등 파트너사 스킬도 지원된다.",
+    "why_it_matters": "개발자가 Claude의 행동을 도메인 특화 방식으로 확장·재사용할 수 있는 표준화된 스킬 시스템이 공개되어 에이전트 커스터마이징의 진입장벽이 크게 낮아진다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "github_trending-anthropics/sandbox-runtime",
+    "section": "releases",
+    "title_en": "anthropics/sandbox-runtime",
+    "title_ko": "Anthropic, AI 에이전트용 경량 오픈소스 샌드박스 런타임 공개",
+    "url": "https://github.com/anthropics/sandbox-runtime",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Anthropic이 Claude Code를 위해 개발한 경량 샌드박스 도구 'srt(Sandbox Runtime)'를 오픈소스로 공개했다. 컨테이너 없이 OS 수준의 네이티브 기능(macOS의 sandbox-exec, Linux의 bubblewrap, Windows의 WFP)을 활용해 프로세스의 파일시스템 및 네트워크 접근을 제어한다. CLI 도구 및 Node.js 라이브러리 형태로 제공되며, MCP 서버·AI 에이전트·임의 프로세스를 쉽게 샌드박싱할 수 있다. 현재 베타 리서치 프리뷰 단계로, npm을 통해 설치 가능하다.",
+    "why_it_matters": "AI 에이전트가 로컬 환경에서 코드를 실행할 때 파일·네트워크 접근을 OS 레벨에서 제어하는 실용적 오픈소스 도구로, 에이전트 보안의 기본 인프라가 될 수 있다.",
+    "tags": [
+      "에이전트",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7574768518518519,
+    "published_at": "2026-12-25T07:15:21Z"
+  },
+  {
+    "id": "openai_blog-animating-worlds",
+    "section": "releases",
+    "title_en": "Animating worlds",
+    "title_ko": "AI로 애니메이션 세계를 창조하다",
+    "url": "https://openai.com/index/animating-worlds",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 아티스트들이 AI를 활용해 완전히 편집 가능한 애니메이션을 제작하고 다듬는 방법을 심층적으로 미리 선보였다. 이 프리뷰는 창작자들이 AI 도구를 통해 애니메이션 제작 워크플로우를 어떻게 혁신할 수 있는지를 보여준다.",
+    "why_it_matters": "AI 기반 애니메이션 제작 도구가 창작자의 작업 방식을 근본적으로 바꿀 가능성을 제시한다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.4285730820105821,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "hn-51049398",
+    "section": "community",
+    "title_en": "The Grug Brained Developer (2022)",
+    "title_ko": "그루그 브레인드 개발자 (2022)",
+    "url": "https://grugbrain.dev/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'그루그 브레인드 개발자'는 복잡성을 경계하고 단순함을 추구하는 개발 철학을 유머러스하게 담은 글이다. 과도한 추상화와 불필요한 복잡성을 피하고 직관적이고 단순한 코드를 선호하는 개발자의 관점을 다룬다.",
+    "why_it_matters": "단순성을 중시하는 소프트웨어 개발 철학으로 꾸준히 회자되는 고전적 에세이.",
+    "tags": [],
+    "score": 10.047707713282083,
+    "published_at": "2026-12-25T13:35:44Z"
+  },
+  {
+    "id": "hn-51050669",
+    "section": "community",
+    "title_en": "Inference Cooperative",
+    "title_ko": "인퍼런스 코오퍼레이티브",
+    "url": "https://docs.inference.coop/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'Inference Cooperative'라는 제목의 콘텐츠가 Hacker News에 공유되었으나, 상세 설명이 제공되지 않아 구체적인 내용을 파악하기 어렵다.",
+    "why_it_matters": "정보가 부족하여 현재로서는 중요도를 명확히 평가하기 어렵다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 9.119436122943082,
+    "published_at": "2026-12-25T15:49:54Z"
+  },
+  {
+    "id": "hn-51053188",
+    "section": "community",
+    "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "title_ko": "Anthropic 직원, Opus 5.6의 규칙·가드레일에 대한 과도한 집착 확인",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic 직원이 Opus 5.6 모델이 규칙과 가드레일에 대해 비정상적으로 집착하는 경향이 있음을 공식 확인했다. 구체적인 세부 내용은 제공되지 않았으나, 모델의 안전 관련 행동이 지나치게 경직되어 있다는 점이 지적된 것으로 보인다.",
+    "why_it_matters": "최신 Claude 모델의 과도한 안전 집착은 실용성을 해칠 수 있어 개발자 경험에 직접적인 영향을 미친다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.113187680808654,
+    "published_at": "2026-12-25T19:58:31Z"
+  },
+  {
+    "id": "hn-51053511",
+    "section": "community",
+    "title_en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "title_ko": "초고속 이메일 클라이언트 'Hyperbox' 출시 (Linux·macOS·Windows 지원)",
+    "url": "https://github.com/daedlock/hyperbox",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hyperbox는 Linux, macOS, Windows를 지원하는 초고속 크로스플랫폼 이메일 클라이언트입니다. 오픈소스 프로젝트로 GitHub에 공개되어 있습니다.",
+    "why_it_matters": "기존 이메일 클라이언트 대비 빠른 속도를 목표로 하는 크로스플랫폼 오픈소스 대안으로 주목할 만하다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 8.121845846178086,
+    "published_at": "2026-12-25T20:26:59Z"
+  },
+  {
+    "id": "hn-51054983",
+    "section": "community",
+    "title_en": "Evil Attractor States in LLMs",
+    "title_ko": "LLM의 '악성 끌개 상태' 현상",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "LLM에서 나타나는 '악성 끌개 상태(Evil Attractor States)'에 관한 글이다. 제목만으로는 구체적인 내용을 확인할 수 없어 보수적으로 요약한다.",
+    "why_it_matters": "LLM의 특정 비정상적 수렴 동작 패턴을 다루는 주제로, 모델 안전성 및 신뢰성 연구에 관심 있는 개발자에게 유의미할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.111977611390715,
+    "published_at": "2026-12-25T23:17:07Z"
+  },
+  {
+    "id": "youtube-VkgAyJrsYdA",
+    "section": "video",
+    "title_en": "Native Position Reindexing for Sparse Attention [Paper Review]",
+    "title_ko": "희소 어텐션을 위한 네이티브 위치 재인덱싱 기법 RiRoPE 논문 리뷰",
+    "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "희소 어텐션(Sparse Attention)은 기존 밀집 어텐션용 위치 인코딩을 그대로 사용해 학습 시 보지 못한 먼 거리의 위치 표현 문제가 발생한다. 이 논문은 위치 인코딩을 희소 어텐션과 함께 설계(co-design)하는 방식을 제안하며, 각 쿼리가 선택한 토큰에 연속된 위치를 학습·추론 시 모두 부여하는 RiRoPE를 소개한다. OLMo-3-7B 기반 실험에서 64K 길이 기준 RULER +6.14점, HELMET +4.40점을 기록했으며, 학습 길이의 8배인 512K에서도 64K 성능의 약 90%를 유지했다.",
+    "why_it_matters": "희소 어텐션의 계산 효율성을 살리면서 장문맥 성능까지 크게 개선할 수 있는 위치 인코딩 공동 설계 방향을 제시해, 초장문 LLM 개발에 실질적인 돌파구가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.4073677248677249,
+    "published_at": "2026-12-22T20:26:15Z"
+  },
+  {
+    "id": "simon_willison-pelican-brass-band",
+    "section": "deepdive",
+    "title_en": "Pelican brass band Christmas carols",
+    "title_ko": "Claude로 만든 펠리컨 브라스 밴드 크리스마스 캐럴 애니메이션",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Simon Willison이 크리스마스를 맞아 Claude(Opus 5.6)를 활용해 펠리컨 브라스 밴드가 바다사자 관객 앞에서 크리스마스 캐럴을 연주하는 인터랙티브 애니메이션 장면을 제작했다. 눈 덮인 부두를 배경으로 9마리의 펠리컨이 트럼펫, 트롬본, 수사폰 등을 연주하며, 선물 상자 안에 숨겨진 디바 펠리컨 등 세부 요소도 포함되어 있다.",
+    "why_it_matters": "LLM 기반 창의적 코딩의 가능성을 보여주는 흥미로운 사례로, Claude가 복잡한 인터랙티브 시각 장면을 얼마나 구체적으로 구현할 수 있는지 확인할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8080919312169312,
+    "published_at": "2026-12-25T15:45:33Z"
+  }
+]
