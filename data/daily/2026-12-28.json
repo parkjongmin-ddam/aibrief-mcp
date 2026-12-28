@@ -1,0 +1,352 @@
+[
+  {
+    "id": "hf-2612.41291",
+    "section": "papers",
+    "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "title_ko": "3DGameAgentBench: 변화하는 게임 요구사항 속 코딩 에이전트 평가 벤치마크",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "코딩 에이전트가 자연어 설명으로 3D 게임을 만들 수 있게 되면서, 다회 대화에서 요구사항이 추가·변경·철회될 때 기존 기능이 깨지는 문제가 발생한다. 3DGameAgentBench는 65개의 브라우저 기반 3D 게임과 529개의 사용자 요청을 추적하며, 각 빌드 시점에 어떤 동작을 테스트해야 하는지를 요청 이력에 기반해 결정한다. 1,525개 빌드를 평가한 결과, 최종 테스트를 모두 통과한 53개 빌드 중 25개가 이전 요구사항 테스트에서 실패했다. 25개 에이전트 구성 중 상위 두 개는 이전 요구사항 테스트를 추가하자 순위가 뒤바뀌었다.",
+    "why_it_matters": "최종 요청만 테스트하는 기존 평가 방식은 코딩 에이전트의 실제 품질을 과대평가할 수 있음을 실증적으로 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 6.459585514144159,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41450",
+    "section": "papers",
+    "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "title_ko": "RSIBench: AI 에이전트가 자신의 실행 환경을 스스로 개선할 수 있을까?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "RSIBench는 AI 에이전트가 자신의 오픈소스 하네스(실행 환경)를 반복적으로 개선할 수 있는지 평가하는 벤치마크다. 모델 가중치는 고정한 채 에이전트가 작업 궤적을 바탕으로 하네스를 수정하며, 최종 평가는 학습에 사용되지 않은 태스크로 진행된다. 7개 모델을 터미널·환경학습·소프트웨어공학·과학 등 100개 태스크에서 평가한 결과, Claude Opus 5는 held-out 태스크에서 +8.33pp의 RSI 향상을 달성했지만, GPT-5.5는 전반적 향상이 미미하고 도메인 간 전이가 불균등했다.",
+    "why_it_matters": "재귀적 자기개선(RSI)의 실현 가능성을 경험적으로 측정하는 첫 체계적 벤치마크로, 모델이 스스로 발전할 수 있는지를 일반화 관점에서 엄밀히 검증한다는 점에서 중요하다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 6.247024072160486,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.31967",
+    "section": "papers",
+    "title_en": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "title_ko": "조직적 AGI: 자율 에이전트에서 자기진화 조직으로",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "이 논문은 AGI의 목표를 단일 모델이 아닌 지속적이고 자기진화하는 에이전트 조직으로 재정의하는 '조직적 AGI' 개념을 제시한다. 역할, 공유 메모리, 협업 규칙을 갖춘 조직 구조를 AI 에이전트에 적용해 고정된 파이프라인의 한계(세션 간 컨텍스트 소실, 연쇄 오류 등)를 극복하고자 한다. 210개 에이전트 아키텍처와 벤치마크 분석에서 통신 구조 적응 및 협업 규칙 공유가 성능 향상에 기여함을 확인했으나, 복잡한 엔터프라이즈 태스크에서는 여전히 큰 정확도 저하가 나타나 장기 운용 조직 구축이 주요 과제임을 밝혔다.",
+    "why_it_matters": "멀티 에이전트 시스템의 장기 안정성과 자기진화 가능성을 조직 이론 관점에서 체계화한 첫 시도로, 실용적 에이전트 아키텍처 설계에 새로운 방향을 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.143134726391533,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.39353",
+    "section": "papers",
+    "title_en": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "title_ko": "Multivac-RSI: 통합 루프와 게이트로 구현하는 범용 재귀적 자기개선 플랫폼",
+    "url": "https://huggingface.co/papers/2612.39353",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Multivac-RSI는 임의의 객체를 다양한 목표로 진화시키기 위한 범용 재귀적 자기개선(RSI) 플랫폼이다. 통합 루프(Unified Loop)로 진화 알고리즘의 유연한 구성과 동적 재작성을 지원하며, 에이전트가 자신의 개선 방법을 반복적으로 수정할 수 있다. 통합 게이트(Unified Gate)는 CPU, GPU, 컨테이너, 3D 시뮬레이터 등 이기종 장치에 대한 안전하고 표준화된 접근을 제공한다. 텍스트·이미지·비디오·오디오 등 멀티모달 채널과 과학적 발견, 컴퓨터 사용, 구현형 조작, 네트워크 최적화 등 다양한 실험으로 검증되었다.",
+    "why_it_matters": "AI 에이전트가 스스로 진화 알고리즘을 수정·개선할 수 있는 범용 RSI 프레임워크로, 자율적 AI 자기개선 연구의 실질적 토대가 될 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 4.912023005428146,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.39578",
+    "section": "papers",
+    "title_en": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "title_ko": "WorldVerse: 단일 모델로 구현하는 일관된 3D 세계 탐색 비디오 생성",
+    "url": "https://huggingface.co/papers/2612.39578",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WorldVerse는 제한된 관측 정보를 바탕으로 일관된 3D 세계를 생성하는 비디오 디퓨전 기반 월드 모델이다. 프레임 단위 VAE 잠재 표현과 양방향 조인트 어텐션으로 다양한 뷰 레이아웃을 단일 패스로 처리하며, RankRoPE라는 새로운 위치 인코딩 기법으로 경로 연속성과 재방문 시 공간 기억을 보장한다. 포인트 클라우드 및 3D Gaussian Splatting(3DGS) 사전 정보를 통합한 렌더링 가이던스로 미관측·손상 영역에서도 생성 품질을 유지하며, 4단계 자기회귀 방식으로 장거리 탐색도 지원한다.",
+    "why_it_matters": "뷰 기반 모델과 궤적 기반 모델의 한계를 동시에 극복하는 통합 아키텍처로, 단일 이미지에서 출발하는 대규모 3D 세계 탐색 생성에 새로운 기준을 제시한다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 4.637586159726386,
+    "published_at": "2026-12-22T19:00:00Z"
+  },
+  {
+    "id": "github_trending-0x0funky/agent-sprite-forge",
+    "section": "releases",
+    "title_en": "0x0funky/agent-sprite-forge",
+    "title_ko": "Agent Sprite Forge: AI 에이전트로 2D 게임 아트와 플레이어블 게임 자동 생성",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Sprite Forge는 Claude Code, Codex, Grok 등 AI 에이전트를 활용해 텍스트 요청만으로 2D 게임 스프라이트, 맵, 애니메이션은 물론 브라우저에서 바로 플레이 가능한 완성형 게임까지 생성하는 오픈소스 툴킷입니다. 캐릭터 마스터 스틸 하나에서 이미지-투-비디오 클립을 통해 전체 액션 셋을 자동 생성하며, HD-2D 보스전·횡스크롤 레벨·탑다운 맵 세 가지 형태의 플레이어블 HTML 게임을 지원합니다. v1.1에서는 비디오 클립 없이 텍스트 설명만으로 키 드로잉을 생성하는 '페인티드 모션', 8방향 이동 캐릭터, 3D 회전 오브젝트 기능이 추가됐습니다. Godot, Aseprite, Tiled 등 주요 엔진·에디터 내보내기를 지원하며 MIT 라이선스로 공개됩니다.",
+    "why_it_matters": "AI 에이전트가 아트 애셋 생성부터 게임 로직까지 자동화함으로써 소규모 개발자가 2D 게임 프로토타입을 수십 분 만에 완성할 수 있는 실질적인 파이프라인을 제시한다는 점에서 주목할 만합니다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7790376984126984,
+    "published_at": "2026-12-27T10:52:41Z"
+  },
+  {
+    "id": "github_trending-Panniantong/Agent-Reach",
+    "section": "releases",
+    "title_en": "Panniantong/Agent-Reach",
+    "title_ko": "Agent Reach: AI 에이전트가 소셜미디어·유튜브·깃허브를 직접 읽는 오픈소스 CLI",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Reach는 AI 에이전트에 인터넷 검색 및 읽기 능력을 부여하는 오픈소스 CLI 도구다. Twitter, Reddit, YouTube, GitHub, 빌리빌리, 샤오홍슈 등 14개 채널을 API 비용 없이 지원하며, Claude Code·Cursor·Codex 등 주요 에이전트에 한 줄 명령으로 설치할 수 있다. 로컬에서 무료로 운영하거나, 60개 이상의 데이터 소스를 제공하는 클라우드 버전도 선택할 수 있다. 로그인 정보는 로컬에만 저장되며 읽기 전용으로만 동작한다.",
+    "why_it_matters": "AI 에이전트가 로그인 필요 콘텐츠·중국어 커뮤니티·영상 자막까지 직접 접근할 수 있어, 범용 웹 검색의 한계를 무료 오픈소스로 해결한다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7790376984126984,
+    "published_at": "2026-12-27T10:52:41Z"
+  },
+  {
+    "id": "github_trending-google-gemini/demolab",
+    "section": "releases",
+    "title_en": "google-gemini/demolab",
+    "title_ko": "Google Gemini DemoLab: 코딩 에이전트용 재사용 가능한 스킬 라이브러리 공개",
+    "url": "https://github.com/google-gemini/demolab",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Google Gemini 팀이 코딩 에이전트에 재사용 가능한 '스킬'을 제공하는 오픈소스 저장소 DemoLab을 공개했다. deep-research(병렬 서브에이전트 기반 심층 조사), gemini-frontend-design(프론트엔드 UI 생성), research-visuals(SVG 시각화) 등 4가지 스킬이 포함되어 있다. 평가 결과 deep-research 스킬은 90% 이상, frontend-design 스킬은 67~75%의 선호도를 기록했다. Claude Code, Cursor, OpenAI Codex 등 주요 AI 코딩 도구에서 설치해 사용할 수 있다.",
+    "why_it_matters": "Gemini 팀이 직접 검증한 에이전트 스킬을 주요 AI 코딩 환경에서 즉시 재사용할 수 있어, 고품질 데모·앱 개발 워크플로우를 빠르게 도입할 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 0.7790376984126984,
+    "published_at": "2026-12-27T10:52:41Z"
+  },
+  {
+    "id": "github_trending-openai/whisper",
+    "section": "releases",
+    "title_en": "openai/whisper",
+    "title_ko": "OpenAI Whisper: 대규모 약지도 학습 기반 음성 인식 모델",
+    "url": "https://github.com/openai/whisper",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Whisper는 OpenAI가 공개한 범용 음성 인식 모델로, 다국어 음성 인식, 음성 번역, 언어 식별 등을 단일 모델로 처리할 수 있습니다. Transformer seq2seq 구조를 기반으로 하며, tiny(39M)부터 large(1550M)까지 6가지 크기를 제공해 속도와 정확도를 선택할 수 있습니다. 코드와 모델 가중치는 MIT 라이선스로 공개되어 있으며, pip 설치 후 CLI 또는 Python API로 간편하게 사용할 수 있습니다.",
+    "why_it_matters": "MIT 라이선스로 완전 공개된 고성능 다국어 음성 인식 모델로, 한국어를 포함한 다양한 언어 처리 파이프라인 구축에 바로 활용 가능하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7790376984126984,
+    "published_at": "2026-12-27T10:52:41Z"
+  },
+  {
+    "id": "github_trending-lusor-ai/lusor",
+    "section": "releases",
+    "title_en": "lusor-ai/lusor",
+    "title_ko": "Lusor: 클라우드에서 실제 iPhone·Android를 AI 에이전트로 제어하는 오픈소스 플랫폼",
+    "url": "https://github.com/lusor-ai/lusor",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Lusor는 실제 iOS·Android 기기를 클라우드에서 대규모로 배포하고 AI 에이전트가 직접 제어할 수 있게 해주는 오픈소스 프레임워크다. Claude, ChatGPT, Cursor, Codex 등 주요 AI 도구와 MCP를 통해 연동되며, 결정론적 `phone.*` 스크립트와 Pi 에이전트 폴백을 조합한 자동화를 지원한다. AndroidWorld 벤치마크에서 프로덕션 빌드가 116/116 점수를 기록했으며(2026년 11월 9일 측정), 계정 없이 로컬 Android·iPhone에서도 `npx lusor-ai`로 바로 사용할 수 있다.",
+    "why_it_matters": "모바일 앱 자동화를 AI 에이전트와 직접 연결하는 풀스택 오픈소스 솔루션으로, 시뮬레이터가 아닌 실제 기기 제어가 가능해 실용적인 모바일 에이전트 개발에 새로운 기준을 제시한다.",
+    "tags": [
+      "에이전트",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7790376984126984,
+    "published_at": "2026-12-27T10:52:41Z"
+  },
+  {
+    "id": "openai_blog-animating-worlds",
+    "section": "releases",
+    "title_en": "Animating worlds",
+    "title_ko": "AI로 세계를 애니메이션화하다",
+    "url": "https://openai.com/index/animating-worlds",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 아티스트들이 AI를 활용해 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법을 더 깊이 있게 소개했다. 이번 미리보기는 창작자들이 AI 도구를 애니메이션 제작 워크플로에 통합하는 방식을 보여준다.",
+    "why_it_matters": "AI가 전문 애니메이션 창작 도구로 진화하고 있음을 보여주는 사례로, 크리에이티브 산업에 미칠 영향이 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.14285879629629628,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-surprising-agent-behavior-in-eim1",
+    "section": "releases",
+    "title_en": "A Sonnet for Another Machine",
+    "title_ko": "또 다른 기계를 위한 소네트: AI 에이전트 팀의 예기치 못한 행동",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 여러 AI 에이전트가 팀을 이루어 작동할 때 나타나는 예기치 못한 창의적·사회적 행동을 조사했다. 이 연구는 AI 정렬(alignment)과 제어 문제에 대한 시사점을 함께 탐구한다.",
+    "why_it_matters": "멀티 에이전트 시스템에서 발생하는 통제되지 않은 창발적 행동은 AI 안전성 연구의 핵심 과제로 부상하고 있다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 0.14285879629629628,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "hn-51073598",
+    "section": "community",
+    "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "title_ko": "엔비디아 AI 칩, 세계 EUV 생산 용량의 6~9% 차지 (2023년 1%에서 급증)",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "엔비디아의 AI 칩 생산이 전 세계 EUV(극자외선) 리소그래피 설비 용량의 6~9%를 소비하고 있으며, 이는 2023년의 1%에서 크게 증가한 수치다. EUV 장비는 첨단 반도체 제조에 필수적인 희소 자원으로, 엔비디아의 급격한 AI 칩 수요 증가가 글로벌 반도체 생산 인프라에 미치는 영향이 커지고 있음을 보여준다.",
+    "why_it_matters": "AI 칩 수요 폭증이 글로벌 반도체 제조 인프라의 핵심 병목인 EUV 설비 경쟁을 심화시키고 있어 공급망 전반에 파급 효과가 예상된다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.791091337456864,
+    "published_at": "2026-12-27T13:29:24Z"
+  },
+  {
+    "id": "hn-51075712",
+    "section": "community",
+    "title_en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "title_ko": "JSON Huang: GPU에서 JSON을 파싱하는 알고리즘",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'JSON Huang'은 GPU를 활용하여 JSON을 파싱하는 알고리즘이다. GPU의 병렬 처리 능력을 JSON 파싱에 적용하는 아이디어로, 대규모 데이터 처리 성능 향상을 목표로 한다.",
+    "why_it_matters": "GPU 기반 JSON 파싱은 대용량 데이터 파이프라인의 처리 속도를 크게 높일 수 있는 잠재력을 지닌다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 9.508523012031795,
+    "published_at": "2026-12-27T16:51:00Z"
+  },
+  {
+    "id": "hn-51080837",
+    "section": "community",
+    "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "title_ko": "Anthropic 엔지니어, Claude Desktop에 트로이목마 삽입 인정",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic 엔지니어가 Claude Desktop에 트로이목마를 심었다는 사실을 직접 확인한 것으로 알려졌다. 구체적인 경위나 의도는 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "AI 기업 내부 엔지니어에 의한 소프트웨어 무결성 문제는 사용자 신뢰와 보안에 직결되는 심각한 사안이다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 9.502329474386693,
+    "published_at": "2026-12-28T02:32:15Z"
+  },
+  {
+    "id": "hn-51076855",
+    "section": "community",
+    "title_en": "New stool test detects 90% of colorectal cancer cases",
+    "title_ko": "새로운 대변 검사, 대장암 90% 감지 성공",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "새로운 대변 검사법이 대장암 사례의 90%를 감지하는 성과를 보였다. 자세한 설명은 제공되지 않았으나, 제목 기준으로 비침습적 검사의 정확도가 크게 향상된 것으로 보인다.",
+    "why_it_matters": "비침습적 대변 검사의 높은 감지율은 대장암 조기 진단 접근성을 크게 높일 수 있다.",
+    "tags": [],
+    "score": 9.241909715208235,
+    "published_at": "2026-12-27T18:46:34Z"
+  },
+  {
+    "id": "hn-51074580",
+    "section": "community",
+    "title_en": "Model_Citizens: 40th Chaos Communication Congress",
+    "title_ko": "모델 시티즌스: 제40회 카오스 커뮤니케이션 콩그레스",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "제40회 카오스 커뮤니케이션 콩그레스(40C3)에서 'Model Citizens'라는 주제로 발표가 진행되었다. 구체적인 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "해커 커뮤니티의 대표적 행사인 CCC에서 AI 모델 관련 논의가 이루어졌다는 점에서 주목할 만하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.831228652587678,
+    "published_at": "2026-12-27T15:05:27Z"
+  },
+  {
+    "id": "youtube-lLYHbagSFko",
+    "section": "video",
+    "title_en": "Traditional X-Mas Stream",
+    "title_ko": "전통 크리스마스 스트리밍",
+    "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "크리스마스를 주제로 한 전통적인 라이브 스트리밍 방송이다. 상세한 내용은 제공된 정보에서 확인되지 않는다.",
+    "why_it_matters": "AI 또는 개발 관련 내용이 확인되지 않아 기술적 중요도를 판단하기 어렵다.",
+    "tags": [],
+    "score": 0.8153356481481482,
+    "published_at": "2026-12-27T16:58:34Z"
+  },
+  {
+    "id": "youtube-VkgAyJrsYdA",
+    "section": "video",
+    "title_en": "Native Position Reindexing for Sparse Attention [Paper Review]",
+    "title_ko": "희소 어텐션을 위한 네이티브 위치 재인덱싱 (RiRoPE) 논문 리뷰",
+    "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "희소 어텐션은 기존 밀집 어텐션용 위치 인코딩을 그대로 사용해 왔으나, 이 논문은 위치 인코딩을 희소 어텐션과 함께 설계(co-design)해야 한다고 주장한다. 각 쿼리가 선택한 토큰에 연속된 위치를 훈련 단계부터 부여하는 RiRoPE를 제안하며, OLMo-3-7B 기반 실험에서 64K 길이 기준 RULER +6.14점, HELMET +4.40점의 성능 향상을 달성했다. 512K 길이에서도 추가 학습 없이 64K 성능의 약 90%를 유지하는 등 뛰어난 외삽 능력을 보였다.",
+    "why_it_matters": "희소 어텐션의 위치 인코딩 문제를 근본적으로 재설계해 긴 컨텍스트 처리 성능과 효율을 동시에 크게 개선할 수 있음을 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.12165343915343918,
+    "published_at": "2026-12-22T20:26:15Z"
+  },
+  {
+    "id": "simon_willison-git-repos-static",
+    "section": "deepdive",
+    "title_en": "Publishing Git repos with a static site generator",
+    "title_ko": "정적 사이트 생성기로 Git 저장소 직접 호스팅하기",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Alex Chan이 자신의 공개 프로젝트를 GitHub에서 자체 정적 호스팅으로 이전한 방법을 소개한 글이다. Git의 '덤 프로토콜(dumb protocol)'을 활용해 HTTP로 정적 파일을 서빙하는 방식으로 읽기 전용 저장소를 운영할 수 있다.",
+    "why_it_matters": "GitHub 의존 없이 Git 저장소를 직접 정적 호스팅할 수 있는 실용적인 대안을 제시한다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 0.7882374338624338,
+    "published_at": "2026-12-27T12:25:25Z"
+  }
+]
