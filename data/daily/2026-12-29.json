@@ -1,0 +1,336 @@
+[
+  {
+    "id": "hf-2612.41291",
+    "section": "papers",
+    "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "title_ko": "3DGameAgentBench: 변화하는 게임 요구사항 속 코딩 에이전트 평가 벤치마크",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "코딩 에이전트가 자연어 설명으로 3D 게임을 생성하는 능력을 평가하는 벤치마크 '3DGameAgentBench'가 공개됐다. 65개의 브라우저 기반 3D 게임과 529개의 사용자 요청을 추적하며, 요청 이력에 따라 테스트 항목과 기대값을 동적으로 결정한다. 최종 턴 테스트만 통과한 53개 빌드 중 25개는 이전 요구사항 테스트에서 실패한 것으로 나타났으며, 이는 단순 최종 테스트만으로는 에이전트 성능을 정확히 평가하기 어렵다는 점을 보여준다.",
+    "why_it_matters": "멀티턴 대화 환경에서 코딩 에이전트의 누적 요구사항 준수 여부를 체계적으로 평가할 수 있어, 실제 개발 시나리오에 더 적합한 벤치마크 기준을 제시한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 6.488937726156687,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41450",
+    "section": "papers",
+    "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "title_ko": "RSIBench: AI 에이전트가 자신의 실행 프레임워크를 스스로 개선할 수 있는가?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "RSIBench는 AI 에이전트가 자체 하네스(harness)를 반복적으로 개선할 수 있는지 평가하는 벤치마크로, 모델 가중치는 고정한 채 에이전트가 작업 궤적을 바탕으로 오픈소스 하네스를 수정하는 방식으로 작동한다. Terminal, 환경 학습, 소프트웨어 엔지니어링, 과학 등 4개 도메인 100개 태스크에서 7개 모델을 평가했으며, Claude Opus 5는 미공개 태스크 기준 +8.33pp의 RSI 향상을 달성했다. 반면 GPT-5.5는 전체 향상폭이 미미하고 도메인 간 전이도 불균일하여, RSI 연구에서 미공개 태스크 평가의 중요성이 강조된다.",
+    "why_it_matters": "AI의 재귀적 자기 개선(RSI)이 실제로 가능한지를 체계적으로 측정하는 첫 번째 벤치마크로, 현재 최고 모델들의 자기 개선 능력의 한계와 가능성을 실증적으로 보여준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 6.267858159063328,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41456",
+    "section": "papers",
+    "title_en": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "title_ko": "스트리밍 공간 추론과 3D 재구성을 하나로 통합한 멀티모달 LLM, Uspace",
+    "url": "https://huggingface.co/papers/2612.41456",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "Uspace는 비디오 스트림에서 공간 질문 답변과 3D 재구성을 단일 멀티모달 LLM으로 통합한 모델입니다. 별도의 외부 기하학 모듈 없이 LLM의 히든 스테이트에서 직접 프레임별 깊이와 카메라 포즈를 디코딩하며, 새로 도입된 StreamLink 모듈이 비전 인코더에 시간적 모델링을 추가합니다. Uspace-4B는 VSI-Bench에서 74.2점을 기록해 비교 대상 공간 MLLM 중 최고 성능을 달성했으며, 단일 GPU에서 프레임당 약 33ms로 실시간 처리가 가능합니다.",
+    "why_it_matters": "3D 재구성과 공간 추론을 단일 LLM으로 통합함으로써 로봇·자율주행 등 실시간 공간 이해가 필요한 분야에서 시스템 복잡도를 크게 줄일 수 있습니다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.499809670330265,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41368",
+    "section": "papers",
+    "title_en": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "title_ko": "RSI-Galaxy: LLM 에이전트 하네스를 자동으로 진화·확장·내재화하는 재귀적 자기개선 프레임워크",
+    "url": "https://huggingface.co/papers/2612.41368",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "RSI-Galaxy는 LLM 에이전트의 장기 실행 성능을 좌우하는 '에이전트 하네스(프롬프트·계획·도구·메모리·컨텍스트)'를 세 단계로 최적화한다. Evolve 단계에서 5개 모듈을 태스크별로 자동 진화시키고, Scale 단계에서 1,000개 이상의 MCP 서비스와 10,000개 이상의 태스크로 구성된 RSI-Task Galaxy를 구축한다. Internalize 단계에서 고효율 실행 트레이스를 SFT로 단일 모델에 증류하며, Qwen3-27B 기준 MCPMark·AutomationBench·SkillsBench 세 벤치마크 모두에서 Static Pass@4 대비 성능이 향상됐다.",
+    "why_it_matters": "정적 에이전트 설계의 한계를 넘어 하네스 자체를 자동으로 진화·증류함으로써, 범용 LLM 에이전트의 복잡한 도구 사용 성능을 체계적으로 끌어올리는 새로운 패러다임을 제시한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.555348061489413,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41334",
+    "section": "papers",
+    "title_en": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "title_ko": "NumericBridge: GPU와 NPU 간 수치 불일치 자동 진단·수정 오픈소스 프레임워크",
+    "url": "https://huggingface.co/papers/2612.41334",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "LLM을 GPU에서 NPU로 이전할 때 발생하는 수치 불일치 문제를 자동으로 진단하고 수정하는 오픈소스 프레임워크 NumericBridge가 소개됐다. 에이전트가 자연어 요청 하나만으로 양쪽 환경을 적응시키고, 원인을 파악해 수정사항을 구현·검증한 뒤 업스트림 PR까지 초안을 작성한다. 추론, SFT, 강화학습 전 과정을 지원하며, 커뮤니티를 통해 1,109개 사례, 677개 이슈, 279개 검증된 수정 사례가 축적됐다.",
+    "why_it_matters": "NPU 도입 시 GPU 대비 수치 재현성 문제는 AI 인프라의 핵심 병목인데, 이를 에이전트 기반으로 자동화해 실질적인 생산성 향상을 기대할 수 있다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "인프라"
+    ],
+    "score": 3.772588722239781,
+    "published_at": "2026-12-23T19:00:00Z"
+  },
+  {
+    "id": "github_trending-0x0funky/agent-sprite-forge",
+    "section": "releases",
+    "title_en": "0x0funky/agent-sprite-forge",
+    "title_ko": "Agent Sprite Forge: AI 에이전트로 2D 게임 아트 자동 생성",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "요청 한 문장만으로 캐릭터 스프라이트, 움직임 애니메이션, 맵, 브라우저에서 플레이 가능한 게임까지 만들어주는 오픈소스 에이전트 스킬 모음이다. Claude Code, Codex, Grok, Antigravity 등 다양한 AI를 단독 혹은 조합해 사용할 수 있으며, 별도 API 키 없이 기존 AI 구독만으로 작동한다. 결과물은 PNG 프레임, Aseprite, Godot 4, Tiled 등 주요 엔진 포맷으로 바로 내보낼 수 있다.",
+    "why_it_matters": "코드 없이 자연어 프롬프트만으로 2D 게임 아트 전 파이프라인을 자동화해, 인디 개발자의 아트 제작 비용과 시간을 대폭 줄일 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7602066798941799,
+    "published_at": "2026-12-28T07:42:52Z"
+  },
+  {
+    "id": "github_trending-Panniantong/Agent-Reach",
+    "section": "releases",
+    "title_en": "Panniantong/Agent-Reach",
+    "title_ko": "Agent Reach: AI 에이전트가 소셜미디어·유튜브·깃허브를 직접 읽는 오픈소스 CLI 도구",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Reach는 AI 에이전트가 Twitter, Reddit, YouTube, GitHub, 빌리빌리, 샤오훙수 등 주요 플랫폼의 콘텐츠를 API 비용 없이 읽고 검색할 수 있도록 해주는 오픈소스 CLI 도구입니다. Claude Code, Cursor, Codex 등 MCP 기반 에이전트에 한 줄 명령으로 설치할 수 있으며, 로그인이 필요한 콘텐츠나 동영상 자막, 중국어 커뮤니티(V2EX, 쉐추 등) 데이터까지 구조화된 형태로 제공합니다. MIT 라이선스로 완전 무료이며, 설치·관리·제거 모두 자연어 명령 한 줄로 처리됩니다.",
+    "why_it_matters": "API 비용 없이 AI 에이전트에게 주요 소셜·동영상·커뮤니티 플랫폼의 실제 콘텐츠 접근 능력을 부여할 수 있어, 에이전트의 정보 수집 범위를 크게 확장시킨다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7602066798941799,
+    "published_at": "2026-12-28T07:42:52Z"
+  },
+  {
+    "id": "github_trending-google-gemini/demolab",
+    "section": "releases",
+    "title_en": "google-gemini/demolab",
+    "title_ko": "Google Gemini DemoLab: 코딩 에이전트용 재사용 가능한 스킬 라이브러리 공개",
+    "url": "https://github.com/google-gemini/demolab",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Google Gemini 팀이 코딩 에이전트에게 재사용 가능한 작업 지침을 제공하는 '스킬' 라이브러리인 DemoLab을 오픈소스로 공개했다. deep-research(병렬 멀티에이전트 리서치), gemini-frontend-design(프론트엔드 UI 생성), nano-banana-parallax(패럴랙스 웹사이트 제작), research-visuals(리서치 결과 시각화) 등 4가지 스킬이 포함되어 있다. Claude Code, Cursor, OpenAI Codex 등 주요 AI 코딩 도구에서 플러그인 형태로 설치해 사용할 수 있으며, deep-research 스킬은 평가에서 90% 이상의 선호도를 기록했다고 밝혔다.",
+    "why_it_matters": "Gemini 팀이 직접 검증한 에이전트 스킬을 주요 AI 코딩 도구에 바로 적용할 수 있어, 개발자들의 에이전트 활용 수준을 즉시 높일 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7602066798941799,
+    "published_at": "2026-12-28T07:42:52Z"
+  },
+  {
+    "id": "github_trending-openai/whisper",
+    "section": "releases",
+    "title_en": "openai/whisper",
+    "title_ko": "OpenAI Whisper: 대규모 약지도 학습 기반 범용 음성 인식 모델",
+    "url": "https://github.com/openai/whisper",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Whisper는 OpenAI가 공개한 범용 음성 인식 모델로, 다국어 음성 인식, 음성 번역, 언어 식별 등 다양한 작업을 단일 모델로 수행합니다. Transformer seq2seq 구조를 기반으로 하며, tiny(39M)부터 large(1550M)까지 6가지 크기의 모델을 제공해 속도와 정확도를 선택할 수 있습니다. MIT 라이선스로 코드와 모델 가중치가 공개되어 있으며, pip를 통해 간편하게 설치할 수 있습니다.",
+    "why_it_matters": "무료 오픈소스로 다국어 음성 인식·번역을 한 번에 처리할 수 있어 한국어 포함 실무 AI 파이프라인 구축에 즉시 활용 가능하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7602066798941799,
+    "published_at": "2026-12-28T07:42:52Z"
+  },
+  {
+    "id": "github_trending-lusor-ai/lusor",
+    "section": "releases",
+    "title_en": "lusor-ai/lusor",
+    "title_ko": "Lusor: 모바일 디바이스를 클라우드에서 AI 에이전트로 제어하는 오픈소스 플랫폼",
+    "url": "https://github.com/lusor-ai/lusor",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Lusor는 실제 iPhone과 Android 기기를 클라우드에서 대규모로 배포하고 AI 에이전트로 제어할 수 있는 오픈소스 플랫폼이다. Claude, ChatGPT, Cursor, Codex 등 주요 AI 도구와 MCP를 통해 연동되며, 결정론적 `phone.*` 스크립트와 AI 에이전트 폴백을 조합한 자동화를 지원한다. 프로덕션 빌드 기준 AndroidWorld 벤치마크에서 116/116 점수를 기록했으며, 작업당 중앙값 48.2초, 전체 모델 비용 $2.95를 달성했다고 밝혔다.",
+    "why_it_matters": "시뮬레이터가 아닌 실제 모바일 앱을 AI 에이전트로 자동화할 수 있는 오픈소스 인프라로, 모바일 에이전트 개발의 진입 장벽을 크게 낮춘다.",
+    "tags": [
+      "에이전트",
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 0.7602066798941799,
+    "published_at": "2026-12-28T07:42:52Z"
+  },
+  {
+    "id": "openai_blog-animating-worlds",
+    "section": "releases",
+    "title_en": "Animating worlds",
+    "title_ko": "AI로 애니메이션 세계를 만들다",
+    "url": "https://openai.com/index/animating-worlds",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 아티스트들이 AI를 활용해 완전히 편집 가능한 애니메이션을 제작하고 다듬는 방법을 더 심층적으로 공개했다. 이번 미리보기는 창작자들이 AI 도구를 활용해 애니메이션 제작 워크플로우를 어떻게 혁신할 수 있는지를 보여준다.",
+    "why_it_matters": "AI 기반 애니메이션 제작 도구가 크리에이터의 작업 방식을 근본적으로 바꿀 수 있음을 시사한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 1.6534391534817061e-06,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "openai_blog-surprising-agent-behavior-in-eim1",
+    "section": "releases",
+    "title_en": "A Sonnet for Another Machine",
+    "title_ko": "또 다른 기계를 위한 소네트: AI 에이전트 팀의 예상치 못한 행동 탐구",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "sources": [
+      "openai_blog"
+    ],
+    "summary_ko": "OpenAI가 AI 에이전트 팀에서 나타나는 예상치 못한 창의적·사회적 행동을 조사했다. 이러한 행동들이 AI 정렬(alignment)과 제어(control)에 어떤 함의를 갖는지도 함께 탐구한다.",
+    "why_it_matters": "멀티 에이전트 시스템에서 예기치 않은 집단 행동이 출현할 수 있음을 시사하며, AI 안전성과 정렬 연구에 중요한 과제를 제기한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 1.6534391534817061e-06,
+    "published_at": "2026-12-23T00:00:00Z"
+  },
+  {
+    "id": "hn-51086611",
+    "section": "community",
+    "title_en": "Anthropic is stealing researchers' work and banning their accounts?",
+    "title_ko": "Anthropic, 연구자 계정 정지 및 저작물 무단 사용 의혹",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Hacker News에서 Anthropic이 연구자들의 작업물을 무단으로 사용하고 해당 연구자들의 계정을 차단했다는 주장이 제기되었다. 구체적인 내용은 제공되지 않았으나, 이와 관련한 논쟁이 커뮤니티 내에서 확산되고 있는 것으로 보인다.",
+    "why_it_matters": "AI 기업의 연구자 저작권 및 계정 처리 방식에 대한 신뢰 문제로 이어질 수 있어 업계 전반에 파장이 예상된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.73988651442449,
+    "published_at": "2026-12-28T12:36:17Z"
+  },
+  {
+    "id": "hn-51093837",
+    "section": "community",
+    "title_en": "Time to DeClaude",
+    "title_ko": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "'Time to DeClaude'라는 제목의 콘텐츠가 Hacker News에 공유되었으나, 상세한 설명이 제공되지 않아 구체적인 내용을 확인하기 어렵다.",
+    "why_it_matters": "제목만으로는 내용을 특정하기 어려워 추가 확인이 필요하다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 11.205737535695045,
+    "published_at": "2026-12-28T20:36:07Z"
+  },
+  {
+    "id": "hn-51093851",
+    "section": "community",
+    "title_en": "Check if Claude Desktop's hidden device check ran on your computer",
+    "title_ko": "Claude 데스크탑의 숨겨진 기기 확인 기능이 실행됐는지 점검하는 방법",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Claude 데스크탑 앱에 사용자 모르게 실행되는 숨겨진 기기 확인 로직이 존재한다는 사실이 알려졌다. 해당 기능이 자신의 컴퓨터에서 실행됐는지 여부를 확인하는 방법이 공유되고 있다.",
+    "why_it_matters": "AI 클라이언트 앱의 불투명한 기기 정보 수집은 개인정보 및 보안 측면에서 개발자·사용자 모두에게 중요한 신뢰 문제를 제기한다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 10.579564843734785,
+    "published_at": "2026-12-28T20:36:56Z"
+  },
+  {
+    "id": "hn-51093501",
+    "section": "community",
+    "title_en": "Linux man-pages are no longer maintained due to lack of funding",
+    "title_ko": "자금 부족으로 Linux man 페이지 유지보수 중단",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Linux man 페이지 프로젝트가 자금 부족으로 인해 더 이상 유지보수되지 않게 되었다. man 페이지는 수십 년간 Linux 개발자와 사용자들이 의존해온 핵심 문서 자원이다.",
+    "why_it_matters": "Linux 생태계의 근간인 공식 문서가 유지보수 공백에 처하면 개발자 전반의 참조 신뢰성에 직접적인 영향을 미친다.",
+    "tags": [
+      "인프라",
+      "오픈소스"
+    ],
+    "score": 10.492603371380707,
+    "published_at": "2026-12-28T20:16:25Z"
+  },
+  {
+    "id": "hn-51093131",
+    "section": "community",
+    "title_en": "The Mind of a DeepSeek Engineer",
+    "title_ko": "딥시크 엔지니어의 사고방식",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "딥시크 엔지니어의 사고방식과 접근법을 다룬 글이다. 구체적인 내용은 제공된 정보만으로는 파악하기 어렵다.",
+    "why_it_matters": "딥시크 개발팀의 엔지니어링 철학을 엿볼 수 있는 내용으로 보인다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 9.778458023164829,
+    "published_at": "2026-12-28T19:51:59Z"
+  },
+  {
+    "id": "youtube-lLYHbagSFko",
+    "section": "video",
+    "title_en": "Traditional X-Mas Stream",
+    "title_ko": "전통 크리스마스 스트리밍",
+    "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+    "sources": [
+      "youtube"
+    ],
+    "summary_ko": "크리스마스 테마의 라이브 스트리밍 방송입니다. 상세한 내용은 제공된 정보만으로는 확인하기 어렵습니다.",
+    "why_it_matters": "AI 또는 개발 관련 내용이 명확하지 않아 기술적 중요도를 판단하기 어렵습니다.",
+    "tags": [],
+    "score": 0.7596924603174603,
+    "published_at": "2026-12-28T07:37:41Z"
+  },
+  {
+    "id": "latent_space-ai-media-2026",
+    "section": "deepdive",
+    "title_en": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+    "title_ko": "2026년 AI 미디어: AI 엔터테인먼트와 인터랙티브 세계의 부상",
+    "url": "https://latent.space/p/ai-media-2026/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "2026년에는 AI가 만든 노래가 바이럴을 일으키고 AI 마이크로드라마가 시청 차트 상위권을 차지했다. 비디오 모델은 실시간으로 탐색 가능한 세계를 생성하는 수준에 이르렀다. AI가 미디어 콘텐츠 제작과 소비 방식을 근본적으로 바꾸고 있음을 보여준다.",
+    "why_it_matters": "AI가 엔터테인먼트 산업의 주류 콘텐츠 생산자로 자리잡으면서 창작·유통·소비 전반에 걸친 패러다임 전환이 가시화되고 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.803573082010582,
+    "published_at": "2026-12-28T15:00:00Z"
+  }
+]
