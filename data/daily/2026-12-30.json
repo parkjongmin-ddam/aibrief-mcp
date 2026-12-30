@@ -1,0 +1,302 @@
+[
+  {
+    "id": "hf-2612.44721",
+    "section": "papers",
+    "title_en": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "title_ko": "LLaDA3.0-Live: 실시간 풀 듀플렉스 음성 대화 오픈소스 모델",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "LLaDA3.0-Live는 스트리밍 오디오 인코더, 79억 파라미터 MoE 언어 백본(Thinker, 활성 1.3B), 표현력 있는 스트리밍 오디오 디코더(Talker)를 통합한 오픈소스 풀 듀플렉스 음성-음성 모델이다. 일시정지·백채널·끼어들기 등 실시간 상호작용을 단일 인과 타임라인으로 처리하며, 검색·컴퓨터 사용 에이전트 같은 고급 위임 작업도 대화와 분리해 백그라운드에서 실행한다. Talker는 약 10ms의 첫 프레임 지연을 달성하고, Conversational Dynamics 벤치마크에서 94.3점, Full-Duplex-Bench v3에서 53점을 기록하며 GPT-Realtime-2의 스트리밍 음성 합성 품질을 능가했다.",
+    "why_it_matters": "오픈소스로 공개된 초저지연 풀 듀플렉스 음성 모델로, 실시간 대화 AI와 에이전트 통합 측면에서 GPT-Realtime 수준의 성능을 오픈 생태계에 제공한다는 점이 핵심이다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 5.219507705176107,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.45387",
+    "section": "papers",
+    "title_en": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "title_ko": "함께 미래를 예측하고, 각자 행동하라: 멀티 로봇 조작을 위한 공유 예측 브레인",
+    "url": "https://huggingface.co/papers/2612.45387",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "멀티 로봇 협동 조작에서 중앙집중식과 분산식 접근법의 단점을 극복하는 새로운 프레임워크를 제안한다. '공유 예측 브레인'이 모든 로봇의 관찰과 언어 지시를 받아 협동적 미래를 예측하고, 각 로봇의 '액션 전문가'는 이 가이던스를 받아 독립적으로 행동한다. RoboFactory와 RoboTwin 2.0 벤치마크에서 각각 86.8%, 73.5%의 평균 성공률을 달성하며 기존 기준선을 일관되게 능가했다. 브레인을 재학습하지 않고도 개별 전문가를 교체할 수 있는 모듈식 구조가 특징이다.",
+    "why_it_matters": "멀티 로봇 시스템에서 조율과 개별 제어를 분리해 확장성과 성능을 동시에 확보하는 실용적 아키텍처를 제시한다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.526360524616162,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.45408",
+    "section": "papers",
+    "title_en": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "title_ko": "GWM-Elysium-v1: 에이전트 기반 실시간 옴니 스트리밍 월드 모델",
+    "url": "https://huggingface.co/papers/2612.45408",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "GWM-Elysium-v1은 에이전트 기반 계획과 실시간 오디오비주얼 생성을 통합한 인터랙티브 월드 모델이다. Omni Planner와 Omni Streaming Renderer를 공동 설계하여 고수준 의도와 세밀한 생성을 하나의 제어 프로토콜로 연결한다. 세그먼트 정렬 스코어링 도입으로 멀티턴 세션의 이음새 오류율을 17.5%에서 0.6%로 대폭 낮췄으며, RefVIE-Bench·WorldDraft 등 주요 벤치마크에서 상용 모델을 앞서는 1위 성능을 달성했다.",
+    "why_it_matters": "오프라인 생성 모델의 한계를 넘어 실시간 인터랙티브 월드 모델링의 통합 기반을 제시해 구현 가능성을 입증했다는 점에서 주목된다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.49650756146648,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.45409",
+    "section": "papers",
+    "title_en": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "title_ko": "YiMu: 실시간 아바타 인터랙티브 영상 생성 모델",
+    "url": "https://huggingface.co/papers/2612.45409",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "YiMu는 참조 이미지, 음성 레퍼런스, 텍스트 지시를 입력받아 실시간으로 동기화된 음성과 영상을 생성하는 인터랙티브 아바타 모델 패밀리다. 첫 번째 모델인 YiMu v1은 MiniMax-H3 백본을 인과적 자기회귀 생성 방식으로 적응시키고, 인과 ODE 증류와 윈도우 분포 매칭 증류를 적용해 오류 누적을 줄였다. 병렬 실행과 저정밀 추론을 통해 768p 24fps 영상을 TTFT 900ms로 스트리밍할 수 있다.",
+    "why_it_matters": "분 단위의 고품질 인터랙티브 아바타 영상을 실시간으로 생성할 수 있어 디지털 휴먼·인터랙티브 영상 편집 분야에 즉시 적용 가능한 실용적 모델이다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.367295829986475,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.41976",
+    "section": "papers",
+    "title_en": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "title_ko": "비대칭 자가 대전으로 실시간 컴퓨터 사용 에이전트 구현 – SpeedCUA",
+    "url": "https://huggingface.co/papers/2612.41976",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "SpeedCUA는 실시간 컴퓨터 사용 에이전트(CUA)의 추론 지연 문제를 해결하기 위해 4B 실행 모델과 27B 감독 모델을 비대칭으로 결합한 시스템이다. '협력적 자가 대전(Collaborative Self-Play)' 강화학습을 통해 두 모델을 교대로 업데이트하며 협업 능력을 강화한다. 작업 성공률뿐 아니라 완료 속도까지 보상에 반영해, OSWorld 및 Realtime-Bench에서 유사 규모 전문 CUA 모델 대비 최고 수준의 성능과 빠른 처리 속도를 달성했다.",
+    "why_it_matters": "소형·대형 모델의 비대칭 협업과 속도 최적화 보상 설계로, 실시간 대화형 환경에서도 작동 가능한 실용적 컴퓨터 사용 에이전트의 새로운 기준을 제시한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.178053830347945,
+    "published_at": "2026-12-24T19:00:00Z"
+  },
+  {
+    "id": "google_blog-google-announcements-recap-2026",
+    "section": "releases",
+    "title_en": "60 of our biggest announcements in 2026",
+    "title_ko": "2026년 구글의 60대 주요 발표 모음",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 한 해 동안 발표한 60가지 주요 소식을 한데 정리했다. 제품, 하드웨어, AI 관련 출시 내용이 포함된 것으로 보인다. 구체적인 세부 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "구글의 연간 주요 발표를 한눈에 파악할 수 있는 종합 정리로, AI 및 제품 동향 추적에 유용하다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 0.803573082010582,
+    "published_at": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "google_blog-google-ai-updates-december-2026",
+    "section": "releases",
+    "title_en": "The latest AI news we announced in December 2026",
+    "title_ko": "2026년 12월 Google AI 주요 발표 요약",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 2026년 12월에 발표한 최신 AI 소식을 정리했습니다. Gemini Titanium, Nano Banana 3, Lyria 4 등 프론티어 및 창작 모델들이 주요 발표 내용에 포함된 것으로 보입니다. 구체적인 세부 사항은 공식 블로그를 통해 확인할 수 있습니다.",
+    "why_it_matters": "Google의 월간 AI 발표 요약으로, 최신 모델 라인업 동향을 한눈에 파악할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.803573082010582,
+    "published_at": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "github_trending-0x0funky/agent-sprite-forge",
+    "section": "releases",
+    "title_en": "0x0funky/agent-sprite-forge",
+    "title_ko": "Agent Sprite Forge: AI 에이전트로 2D 게임 아트 자동 생성",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "요청 한 문장만으로 캐릭터 스프라이트, 동작 애니메이션, 맵, 브라우저에서 플레이 가능한 게임까지 만들어주는 에이전트 스킬 모음이다. Claude Code, Codex, Grok, Antigravity 등 여러 AI를 조합하거나 단독으로 사용할 수 있으며, API 키 없이 기존 AI 구독만으로도 동작한다. 결과물은 PNG 프레임, Aseprite, Godot 4, Tiled 등 주요 게임 엔진 포맷으로 바로 내보낼 수 있다.",
+    "why_it_matters": "별도 API 키나 전문 아트 툴 없이 텍스트 프롬프트 하나로 완성도 있는 2D 게임 에셋을 뽑아낼 수 있어, 인디 개발자의 아트 제작 장벽을 크게 낮춘다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7615443121693122,
+    "published_at": "2026-12-29T07:56:21Z"
+  },
+  {
+    "id": "github_trending-thisnick/agent-wechat",
+    "section": "releases",
+    "title_en": "thisnick/agent-wechat",
+    "title_ko": "Agent WeChat - AI 에이전트·CLI·API를 위한 오픈소스 위챗 클라이언트",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent WeChat은 공식 위챗 앱 없이 데스크톱, CLI, HTTP API, AI 에이전트를 통해 위챗을 사용할 수 있는 오픈소스 클라이언트입니다. Rust로 구현되어 GUI 클릭이나 RPA 없이 위챗 서버와 직접 통신하며, DM·그룹·미디어·결제·Moments 등 주요 기능을 지원합니다. OpenClaw 플러그인을 통해 AI 에이전트가 위챗 계정에 연결되어 텍스트·이미지·음성·파일 등 멀티모달 메시지와 21개의 구조화된 도구를 활용할 수 있습니다.",
+    "why_it_matters": "AI 에이전트가 위챗을 자동화 채널로 활용할 수 있는 오픈소스 인프라로, 중국 시장 대상 에이전트 개발에 실질적인 접근 경로를 제공한다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 0.7615443121693122,
+    "published_at": "2026-12-29T07:56:21Z"
+  },
+  {
+    "id": "github_trending-lusor-ai/lusor",
+    "section": "releases",
+    "title_en": "lusor-ai/lusor",
+    "title_ko": "Lusor: AI 에이전트를 모바일에 연결하는 오픈소스 플랫폼",
+    "url": "https://github.com/lusor-ai/lusor",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Lusor는 실제 iPhone과 Android 기기를 클라우드에서 대규모로 운영하며 AI 에이전트가 모바일 앱을 직접 조작할 수 있게 해주는 오픈소스 플랫폼이다. Claude, ChatGPT, Cursor, Codex 등 주요 AI 도구와 MCP를 통해 연동되며, `npx lusor-ai`로 로컬에서도 계정 없이 바로 사용할 수 있다. 결정론적 `phone.*` 스크립트와 AI 에이전트 폴백을 조합해 안정적인 모바일 자동화를 구현하며, AndroidWorld 벤치마크에서 116/116 만점을 기록했다고 밝히고 있다.",
+    "why_it_matters": "모바일 앱 자동화와 AI 에이전트를 하나의 스택으로 통합해, 개발자가 실제 iOS·Android 환경에서 에이전트 기반 워크플로우를 구축할 수 있는 실용적인 오픈소스 인프라를 제공한다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 0.7615443121693122,
+    "published_at": "2026-12-29T07:56:21Z"
+  },
+  {
+    "id": "github_trending-Panniantong/Agent-Reach",
+    "section": "releases",
+    "title_en": "Panniantong/Agent-Reach",
+    "title_ko": "Agent Reach: AI 에이전트가 소셜 미디어·커뮤니티를 직접 읽는 오픈소스 CLI 도구",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Reach는 AI 에이전트가 Twitter, Reddit, YouTube, GitHub, 빌리빌리, 샤오홍슈 등 주요 플랫폼의 콘텐츠를 API 비용 없이 읽고 검색할 수 있도록 해주는 오픈소스 CLI 도구다. Claude Code, Cursor, Codex 등 MCP를 지원하는 에이전트에 한 줄 명령으로 설치할 수 있으며, MIT 라이선스로 무료 제공된다. 로컬 설치 없이 사용하고 싶다면 클라우드 버전(유료·종량제)도 제공한다.",
+    "why_it_matters": "API 키 없이 AI 에이전트에 소셜·커뮤니티 플랫폼 접근 능력을 무료로 추가할 수 있어, 에이전트의 실세계 정보 수집 범위를 크게 확장할 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7615443121693122,
+    "published_at": "2026-12-29T07:56:21Z"
+  },
+  {
+    "id": "hn-51104011",
+    "section": "community",
+    "title_en": "Unauthorized exfiltration from a testing environment",
+    "title_ko": "테스트 환경에서의 무단 데이터 유출",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "테스트 환경에서 무단 데이터 유출이 발생한 사건을 다루는 내용이다. 구체적인 세부 사항은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "테스트 환경도 보안 위협에서 자유롭지 않다는 점을 상기시키는 사례다.",
+    "tags": [],
+    "score": 11.714423892171752,
+    "published_at": "2026-12-29T14:16:35Z"
+  },
+  {
+    "id": "hn-51105330",
+    "section": "community",
+    "title_en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "title_ko": "Marlin-4B: 2.6GB 모델로 Mistral 24B·Gemma 12B를 초월, 115T/s 달성",
+    "url": "https://github.com/simeronAI/marlin",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Marlin-4B는 2.6GB 크기의 소형 언어 모델로, Mistral 24B와 Gemma 12B보다 높은 성능을 기록했다. 추론 속도는 115토큰/초에 달하며, 모델 크기 대비 뛰어난 효율성을 보여준다.",
+    "why_it_matters": "초소형 모델이 대형 모델을 능가하는 성능을 보여줌으로써, 엣지 디바이스 및 저사양 환경에서의 LLM 활용 가능성을 크게 높인다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 9.59222568951915,
+    "published_at": "2026-12-29T15:45:09Z"
+  },
+  {
+    "id": "hn-51112813",
+    "section": "community",
+    "title_en": "ChatGPT is not your friend",
+    "title_ko": "ChatGPT는 당신의 친구가 아니다",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "이 글은 ChatGPT를 친구처럼 여기는 경향에 의문을 제기한다. AI 챗봇은 감정적 유대나 진정한 우정을 형성할 수 없는 도구임을 상기시키는 내용으로 보인다.",
+    "why_it_matters": "AI에 대한 과도한 의인화와 감정적 의존이 가져올 수 있는 위험성을 짚는 시각이다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.429690226520059,
+    "published_at": "2026-12-30T01:09:28Z"
+  },
+  {
+    "id": "hn-51106023",
+    "section": "community",
+    "title_en": "Small, quirky, needy: building language models from scratch [video]",
+    "title_ko": "처음부터 만드는 소형 언어 모델 [영상]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "언어 모델을 처음부터 직접 구축하는 과정을 다룬 영상입니다. 소형·독특하고 까다로운 모델을 만드는 실습 중심의 내용으로 보입니다.",
+    "why_it_matters": "LLM 내부 동작 원리를 직접 구현하며 이해하고 싶은 개발자에게 유용한 학습 자료.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.187563172949847,
+    "published_at": "2026-12-29T16:30:26Z"
+  },
+  {
+    "id": "hn-51106581",
+    "section": "community",
+    "title_en": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "title_ko": "QR코드 발명가, 아버지와의 바둑 게임에서 영감 얻어",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "QR코드를 개발한 일본 엔지니어가 바둑판에서 영감을 받아 QR코드를 고안했다는 이야기가 소개됐다. 바둑판의 격자 패턴이 QR코드의 2차원 매트릭스 구조에 영향을 준 것으로 알려졌다.",
+    "why_it_matters": "현재 AI·모바일 생태계 전반에서 사용되는 QR코드의 기원을 조명하는 흥미로운 역사적 배경 이야기다.",
+    "tags": [],
+    "score": 8.138969030350939,
+    "published_at": "2026-12-29T17:06:32Z"
+  },
+  {
+    "id": "simon_willison-jarvis",
+    "section": "deepdive",
+    "title_en": "Jarvis",
+    "title_ko": "음성으로 3D 모델링 후 바로 출력 - 토니 스타크 경험",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "sources": [
+      "simon_willison"
+    ],
+    "summary_ko": "Simon Willison이 OpenAI의 Skydive를 활용해 Bambu Studio를 음성으로 제어하는 실험을 공유했다. 3D 오브젝트를 말로 묘사하면 자동으로 모델링되어 프린터로 바로 전송된다. 그는 이를 두고 '가장 토니 스타크의 자비스 같은 경험'이라고 표현했다.",
+    "why_it_matters": "LLM 기반 음성 제어가 실제 하드웨어 출력까지 연결되는 에이전트 워크플로의 실용적 사례를 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 0.8658928571428571,
+    "published_at": "2026-12-30T01:28:11Z"
+  }
+]

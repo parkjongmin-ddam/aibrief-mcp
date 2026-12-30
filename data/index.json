@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-30",
+    "total": 17,
+    "counts": {
+      "community": 5,
+      "deepdive": 1,
+      "papers": 5,
+      "releases": 6
+    }
+  },
+  {
     "date": "2026-12-29",
     "total": 19,
     "counts": {
