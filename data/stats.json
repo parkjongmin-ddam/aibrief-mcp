@@ -1,20 +1,20 @@
 {
-  "total_days": 190,
-  "total_items": 3843,
+  "total_days": 191,
+  "total_items": 3861,
   "earliest": "2026-06-22",
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "by_section": {
-    "community": 940,
-    "deepdive": 189,
-    "papers": 945,
-    "releases": 1321,
+    "community": 945,
+    "deepdive": 190,
+    "papers": 950,
+    "releases": 1328,
     "video": 448
   },
   "by_tag": {
-    "LLM": 2682,
-    "에이전트": 1766,
-    "오픈소스": 1087,
-    "인프라": 596,
-    "RAG": 183
+    "LLM": 2690,
+    "에이전트": 1777,
+    "오픈소스": 1093,
+    "인프라": 599,
+    "RAG": 184
   }
 }

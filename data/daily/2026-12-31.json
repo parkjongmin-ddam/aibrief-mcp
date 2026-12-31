@@ -1,0 +1,318 @@
+[
+  {
+    "id": "hf-2612.45409",
+    "section": "papers",
+    "title_en": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "title_ko": "YiMu: 실시간으로 아바타를 자유롭게 제어하는 인터랙티브 영상 생성 모델",
+    "url": "https://huggingface.co/papers/2612.45409",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "YiMu는 참조 이미지, 음성 레퍼런스, 텍스트 지시만으로 실시간 오디오비주얼 아바타 영상을 생성하는 모델 패밀리입니다. 사용자는 아바타의 음색, 발화 내용, 신체 동작, 오브젝트 상호작용, 장면 편집을 생성 도중에도 실시간으로 조정할 수 있습니다. YiMu v1은 Causal ODE 증류와 윈도우 분포 매칭 증류를 통해 오류 누적을 억제하며, 병렬 실행과 저정밀도 추론으로 768p 24fps 영상을 TTFT 900ms로 스트리밍합니다.",
+    "why_it_matters": "디지털 휴먼·인터랙티브 영상 제작 분야에서 실시간 멀티모달 제어와 고품질 아바타 생성을 동시에 달성한 점이 주목할 만합니다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.624972813284271,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.44245",
+    "section": "papers",
+    "title_en": "When Agents Can Rewrite Model Weights",
+    "title_ko": "에이전트가 모델 가중치를 직접 수정할 수 있을 때",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "LLM 에이전트가 그래디언트 없이 모델 가중치를 직접 편집해 성능을 개선할 수 있는지를 실험한 연구다. GPT-6.3는 출력 형식 규칙 준수율 95.6%를 달성했고, 손상된 RL 실행 복구에서 고정 스크립트(23.5%) 대비 78.2%의 손실 점수를 회복했다. 800M 모델에서는 약 1,000개의 가중치 수정만으로 답변 후 재시작 문제를 거의 제거했으며, 이 능력은 최근 몇 달 사이에만 등장한 새로운 현상이다.",
+    "why_it_matters": "가중치 직접 편집이 데이터 엔지니어링·알고리즘 설계에 이은 제3의 모델 학습 제어 방법으로 부상할 가능성을 보여준다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 5.499809670330265,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.43788",
+    "section": "papers",
+    "title_en": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "title_ko": "Ruler-SI: 에이전트 자기개선을 위한 노이즈 보정 적응형 검증 프레임워크",
+    "url": "https://huggingface.co/papers/2612.43788",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "자기개선 에이전트에서 평가 노이즈로 인해 진정한 성능 향상과 무작위 변동을 구분하기 어렵다는 문제를 해결하기 위해 Ruler-SI가 제안되었다. 이 플러그인 프레임워크는 점수 차이와 평가 노이즈를 기반으로 평가 예산을 동적으로 할당하며, 가망 없는 후보는 조기에 기각하고 근접한 비교에 더 많은 예산을 집중한다. 4개의 옵티마이저, 4개의 벤치마크, 2개의 백본 모델 실험에서 평가 토큰을 35% 절감하면서도 고정 예산 평가 대비 21%p, 기존 통계 검정 대비 최소 31%p 높은 성능을 달성했다.",
+    "why_it_matters": "에이전트 자기개선의 신뢰성과 효율성을 동시에 높이는 적응형 검증 방식으로, 평가 비용을 크게 줄이면서도 더 나은 성능 향상을 이끌어낼 수 있다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 4.891820298110627,
+    "published_at": "2026-12-26T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.43893",
+    "section": "papers",
+    "title_en": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "title_ko": "HyperCLOVA X OMNI: 실서비스를 위한 멀티모달 에이전트 모델 공개",
+    "url": "https://huggingface.co/papers/2612.43893",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "네이버가 텍스트·이미지·영상·오디오를 처리하는 멀티모달 에이전트 모델 HyperCLOVA X OMNI를 발표했다. 내부 한국어 웹 에이전트 벤치마크(K-OnlineWebArena, 692개 태스크)에서 비전 기반 모드로 88.3% 완료율을 기록했으며, 작업당 비용은 0.46센트(GPU 렌탈 기준)로 비교 대상 6개 모델 중 최저다. 한국어 벤치마크 12개 중 10개, 툴 사용 벤치마크 10개 중 6개에서 동급 오픈 모델 최고 성능을 달성했다. 엣지 모델 HyperCLOVA X OMNI Edge도 소형 오픈 모델 중 공간·체화 인식 평균 최고 성능을 보였으며, NAVER 서비스 및 NAVER CLOUD 사업에 적용될 예정이다.",
+    "why_it_matters": "국내 실서비스 환경에 최적화된 한국어 멀티모달 에이전트 모델이 공개되면서, 비용 효율성과 운영자 정책 준수 제어 메커니즘까지 갖춘 실용적 에이전트 구축의 새로운 기준을 제시한다.",
+    "tags": [
+      "LLM",
+      "에이전트"
+    ],
+    "score": 4.637586159726386,
+    "published_at": "2026-12-28T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.45443",
+    "section": "papers",
+    "title_en": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+    "title_ko": "HandCrafter: 단안 카메라 영상으로 3D 손 동작을 재구성하는 멀티뷰 확산 모델 프레임워크",
+    "url": "https://huggingface.co/papers/2612.45443",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "HandCrafter는 단일 단안 카메라 영상에서 3D 손 동작을 재구성하기 위해 멀티뷰 비디오 확산 모델을 활용하는 생성적 프레임워크다. 입력 영상을 여러 시점으로 워핑한 뒤, 적응된 비디오 확산 모델로 불완전한 영역을 보완하여 멀티뷰 표현을 생성한다. 손 감지 및 크롭 없이 희소 2D 관절 앵커를 활용해 MANO 파라미터를 디코딩하며, 단안 감독 데이터와 멀티뷰 데이터를 혼합 학습하여 심한 가림 상황에서도 강력한 성능을 발휘한다.",
+    "why_it_matters": "손-물체 상호작용 영상에서의 심한 가림 문제를 생성 모델 기반 멀티뷰 합성으로 해결함으로써, 단안 카메라만으로도 정밀한 3D 손 동작 재구성이 가능해진다.",
+    "tags": [],
+    "score": 4.555348061489413,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "github_trending-0x0funky/agent-sprite-forge",
+    "section": "releases",
+    "title_en": "0x0funky/agent-sprite-forge",
+    "title_ko": "Agent Sprite Forge: AI 에이전트로 2D 게임 아트 자동 생성",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Sprite Forge는 Claude Code, Codex, Grok 등 AI 에이전트를 활용해 텍스트 요청만으로 2D 게임용 캐릭터 스프라이트, 맵, 이펙트, 플레이어블 게임까지 생성하는 오픈소스 도구다. 별도 API 키 없이 기존 AI 구독만으로 사용 가능하며, Godot 4·Tiled·LDtk 등 주요 엔진 포맷으로 바로 내보낼 수 있다. HD-2D 보스 배틀, 사이드스크롤러, 8방향 맵 캐릭터 등 다양한 형태의 게임 에셋을 지원하며, 결과물은 브라우저에서 즉시 플레이 가능한 HTML 파일로도 출력된다.",
+    "why_it_matters": "AI 에이전트가 게임 아트 제작 파이프라인 전체를 자동화함으로써, 아트 리소스 없이도 인디 개발자가 완성된 2D 게임 에셋을 빠르게 확보할 수 있는 길을 열어준다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7597751322751323,
+    "published_at": "2026-12-30T07:38:31Z"
+  },
+  {
+    "id": "github_trending-thisnick/agent-wechat",
+    "section": "releases",
+    "title_en": "thisnick/agent-wechat",
+    "title_ko": "Agent WeChat: AI 에이전트를 위한 오픈소스 위챗 클라이언트",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent WeChat은 공식 위챗 앱 없이 데스크톱, CLI, HTTP API, AI 에이전트를 통해 위챗을 사용할 수 있는 오픈소스 프로젝트입니다. Rust로 구현되어 GUI 조작이나 RPA 없이 위챗 서버와 직접 통신하며, DM·그룹·미디어·통화·모멘츠 등 주요 기능을 지원합니다. OpenClaw 플러그인을 통해 AI 에이전트가 위챗 계정에 접근하여 메시지 송수신, 연락처 관리, 음성 통화 등 21가지 도구를 활용할 수 있습니다.",
+    "why_it_matters": "AI 에이전트가 위챗을 자동화 채널로 활용할 수 있는 오픈소스 인프라가 등장해, 중국 메신저 생태계와 AI 에이전트의 연동 가능성이 크게 열렸습니다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "인프라"
+    ],
+    "score": 0.7597751322751323,
+    "published_at": "2026-12-30T07:38:31Z"
+  },
+  {
+    "id": "github_trending-infiniflow/ragflow",
+    "section": "releases",
+    "title_en": "infiniflow/ragflow",
+    "title_ko": "RAGFlow: 에이전트 네이티브 오픈소스 RAG 엔진",
+    "url": "https://github.com/infiniflow/ragflow",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "RAGFlow는 RAG(검색 증강 생성) 엔진에서 출발해 에이전트 기능과 결합된 컨텍스트 인프라로 성장한 오픈소스 프로젝트입니다. 비정형 문서의 심층 이해, 템플릿 기반 청킹, 지식 컴파일(Wiki·그래프·마인드맵 등 생성), 다단계 Agentic 검색 기능 등을 제공합니다. Docker 또는 소스 빌드 방식으로 로컬 배포가 가능하며, 클라우드 서비스도 지원합니다.",
+    "why_it_matters": "RAG와 에이전트 기능을 통합한 프로덕션급 오픈소스 엔진으로, 복잡한 문서 기반 AI 시스템 구축의 진입 장벽을 크게 낮춘다.",
+    "tags": [
+      "RAG",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7597751322751323,
+    "published_at": "2026-12-30T07:38:31Z"
+  },
+  {
+    "id": "github_trending-Panniantong/Agent-Reach",
+    "section": "releases",
+    "title_en": "Panniantong/Agent-Reach",
+    "title_ko": "Agent Reach: AI 에이전트에 인터넷 검색 능력을 부여하는 오픈소스 CLI 도구",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Reach는 AI 에이전트가 Twitter, Reddit, YouTube, GitHub, 빌리빌리, 샤오홍슈 등 14개 플랫폼의 콘텐츠를 읽고 검색할 수 있도록 해주는 오픈소스 CLI 도구다. API 비용 없이 무료로 사용할 수 있으며, Claude Code·Cursor·Codex 등 주요 에이전트에 한 줄 명령으로 설치된다. 로그인이 필요한 콘텐츠, 동영상 자막, 중문 커뮤니티 등 일반 AI 검색이 취약한 영역을 보완한다. MIT 라이선스로 공개되며, 설치 없이 사용 가능한 클라우드 버전도 제공된다.",
+    "why_it_matters": "AI 에이전트가 접근하기 어려운 소셜 플랫폼과 중문 커뮤니티 데이터를 API 비용 없이 통합 접근할 수 있어, 에이전트의 정보 수집 범위를 크게 확장시킨다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7597751322751323,
+    "published_at": "2026-12-30T07:38:31Z"
+  },
+  {
+    "id": "github_trending-NousResearch/hermes-agent",
+    "section": "releases",
+    "title_en": "NousResearch/hermes-agent",
+    "title_ko": "NousResearch, 자기 개선형 AI 에이전트 'Hermes Agent' 오픈소스 공개",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Nous Research가 MIT 라이선스로 Hermes Agent를 공개했다. 이 에이전트는 사용자 선호를 기억하고 과거 대화를 검색하며, 복잡한 작업을 재사용 가능한 스킬로 자동 변환하는 자기 개선 루프를 갖추고 있다. OpenAI, Anthropic, OpenRouter 등 300개 이상의 모델을 지원하며, CLI·데스크톱·모바일·메시징 플랫폼(Telegram, Discord, Slack 등) 전반에서 사용 가능하다. 병렬 서브에이전트 실행, 크론 스케줄링, MCP 통합 등 고급 기능도 내장되어 있다.",
+    "why_it_matters": "프로덕션 수준의 자기 개선형 에이전트를 오픈소스로 제공해, 개발자가 모델 종속 없이 강력한 AI 에이전트를 직접 구축·확장할 수 있는 기반이 된다.",
+    "tags": [
+      "에이전트",
+      "오픈소스",
+      "LLM"
+    ],
+    "score": 0.7597751322751323,
+    "published_at": "2026-12-30T07:38:31Z"
+  },
+  {
+    "id": "google_blog-google-announcements-recap-2026",
+    "section": "releases",
+    "title_en": "60 of our biggest announcements in 2026",
+    "title_ko": "2026년 구글의 주요 발표 60가지 총정리",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 한 해 동안 발표한 60가지 주요 제품·하드웨어·AI 관련 소식을 한데 모아 정리했다. 구글의 다양한 제품 및 AI 출시 비주얼을 담은 애니메이션 형태로 소개된다.",
+    "why_it_matters": "구글의 연간 주요 발표를 한눈에 파악할 수 있는 종합 정리로, AI 및 제품 트렌드 파악에 유용하다.",
+    "tags": [
+      "LLM",
+      "인프라"
+    ],
+    "score": 0.6607159391534392,
+    "published_at": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "google_blog-google-ai-updates-december-2026",
+    "section": "releases",
+    "title_en": "The latest AI news we announced in December 2026",
+    "title_ko": "2026년 12월 Google AI 주요 발표 요약",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "Google이 2026년 12월에 발표한 최신 AI 소식을 정리했습니다. Gemini Titanium, Nano Banana 3, Lyria 4 등 프론티어 및 창작 분야 모델들이 주요 발표 내용에 포함된 것으로 보입니다. 구체적인 세부 사항은 공개된 정보 내에서 확인이 필요합니다.",
+    "why_it_matters": "Google의 월간 AI 발표 요약으로, 최신 프론티어 모델 동향을 한눈에 파악할 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.6607159391534392,
+    "published_at": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "hn-51120999",
+    "section": "community",
+    "title_en": "Ladybird is now available for Windows",
+    "title_ko": "Ladybird 브라우저, 윈도우 버전 출시",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "오픈소스 웹 브라우저 Ladybird가 이제 Windows에서도 사용 가능하게 되었다. 기존에는 Linux와 macOS를 주로 지원했으나 Windows 플랫폼으로 지원이 확대되었다.",
+    "why_it_matters": "독립 오픈소스 브라우저 엔진 프로젝트인 Ladybird의 Windows 지원은 더 많은 사용자와 개발자가 참여할 수 있는 계기가 된다.",
+    "tags": [
+      "오픈소스"
+    ],
+    "score": 11.014450958229284,
+    "published_at": "2026-12-30T16:50:14Z"
+  },
+  {
+    "id": "hn-51120884",
+    "section": "community",
+    "title_en": "How LLMs work, an intuitive and visual guide",
+    "title_ko": "LLM 작동 원리: 직관적이고 시각적인 가이드",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "대규모 언어 모델(LLM)이 어떻게 작동하는지 직관적이고 시각적인 방식으로 설명하는 가이드다. 복잡한 LLM의 내부 메커니즘을 이해하기 쉽게 풀어낸 콘텐츠로 보인다.",
+    "why_it_matters": "LLM의 작동 원리를 시각적으로 이해하고 싶은 개발자에게 유용한 입문 자료가 될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.379065051516951,
+    "published_at": "2026-12-30T16:38:29Z"
+  },
+  {
+    "id": "hn-51121955",
+    "section": "community",
+    "title_en": "SpaceX used Anthropic AI to train Grok",
+    "title_ko": "스페이스X, Anthropic AI를 사용해 Grok 훈련",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "스페이스X가 Anthropic의 AI를 활용하여 Grok을 훈련시킨 것으로 알려졌다. 구체적인 세부 사항은 제공되지 않았다.",
+    "why_it_matters": "경쟁 AI 기업의 기술이 타사 모델 훈련에 사용됐다는 점에서 AI 산업 내 복잡한 협력·경쟁 구도를 보여준다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.193873672078013,
+    "published_at": "2026-12-30T18:09:34Z"
+  },
+  {
+    "id": "hn-51120843",
+    "section": "community",
+    "title_en": "Shrooms.md – recreational drugs for your agent",
+    "title_ko": "Shrooms.md – 에이전트를 위한 환각제(?)",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Shrooms.md는 AI 에이전트를 위한 흥미로운 프로젝트로, 제목에서 '레크리에이션 약물'을 에이전트에 적용한다는 콘셉트를 내세우고 있다. 설명이 없어 구체적인 내용은 확인하기 어렵다.",
+    "why_it_matters": "에이전트의 행동 방식을 실험적으로 변형하려는 아이디어일 수 있으나, 상세 정보 없이 판단하기 어렵다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 9.638132568523066,
+    "published_at": "2026-12-30T16:34:35Z"
+  },
+  {
+    "id": "hn-51127182",
+    "section": "community",
+    "title_en": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "title_ko": "Anthropic, 스파이웨어 Umber Finch를 Glistening Summit으로 교체",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Anthropic이 기존에 사용하던 스파이웨어 Umber Finch를 Glistening Summit이라는 다른 소프트웨어로 교체한 것으로 알려졌다. 상세한 내용은 제공된 정보만으로는 확인하기 어렵다.",
+    "why_it_matters": "AI 선도 기업 Anthropic의 내부 모니터링 도구 사용 관행에 대한 논란으로, 개발자 커뮤니티의 주목을 받고 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 8.682076135681704,
+    "published_at": "2026-12-31T01:14:32Z"
+  },
+  {
+    "id": "latent_space-how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+    "section": "deepdive",
+    "title_en": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+    "title_ko": "AI 에이전트가 의료 산업을 변화시키는 방법 | Commure의 Dhruv Parthasarathy",
+    "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "General Catalyst가 5억 1,500만 달러 규모의 병원 시스템을 AI 테스트베드로 인수한 배경과 함께, AI 에이전트가 의료 청구(billing) 업무를 대체하는 방식을 소개한다. 보험사들도 자체 AI 에이전트로 대응에 나서면서 의료 산업 전반에서 에이전트 간 경쟁 구도가 형성되고 있다. Commure의 Dhruv Parthasarathy가 현장의 실제 적용 사례와 과제를 공유한다.",
+    "why_it_matters": "의료 청구·보험 심사 등 고비용 행정 영역에서 AI 에이전트가 실질적 자동화를 이루고 있어, 헬스케어 AI의 상용화 속도를 가늠할 수 있는 중요한 사례다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.849755291005291,
+    "published_at": "2026-12-30T22:45:31Z"
+  }
+]
