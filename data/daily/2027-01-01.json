@@ -1,0 +1,320 @@
+[
+  {
+    "id": "hf-2612.47164",
+    "section": "papers",
+    "title_en": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "title_ko": "WoRV-0: 기억·추론 능력을 갖춘 소형 로봇 제어 VLM",
+    "url": "https://huggingface.co/papers/2612.47164",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "WoRV-0은 9B 파라미터의 비전-언어 모델(VLM)로, 시뮬레이션 2만 6천 개 데모와 401 H200 GPU-시간만으로 학습해 RoboMME에서 93.1% 성공률을 달성했다. 텍스트 기반 액션 표현인 'Adaptive Keypose'를 통해 로봇을 제어하며, 더 이상 보이지 않는 정보를 기억하고 행동 결과로부터 규칙을 추론하는 능력을 갖췄다. PEAR 대비 로봇 학습 GPU 사용량은 약 1/82에 불과하며, 모델 가중치·코드·데이터 모두 공개되어 있다.",
+    "why_it_matters": "대형 독점 모델(GPT-6 Astra) 수준의 로봇 제어 성능을 9B 소형 오픈소스 모델로 달성해, 실용적인 로봇 AI 연구의 접근성을 크게 낮췄다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 5.6913478822291435,
+    "published_at": "2026-12-28T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.48994",
+    "section": "papers",
+    "title_en": "Omni Agents' Last Exam",
+    "title_ko": "옴니 에이전트 최종 시험(OmniALE): 멀티모달 AI의 실전 한계를 드러내는 벤치마크",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "OmniALE는 음성과 시각이 모두 필수적인 8개 도메인의 전문 오디오-비주얼 작업 88개로 구성된 벤치마크다. 에이전트들은 GPU 환경에서 전문 미디어 소프트웨어와 24개의 로컬 전문 모델을 활용해 실제 제작 가능한 결과물을 완성해야 한다. 최고 성능 모델인 Claude Opus도 평균 62.34/100에 그쳤으며, 0점의 70.5%는 결과물 미제출 또는 검증 실패에 기인했다. 인식 및 이해 오류가 가장 주요한 실패 원인으로 나타났다.",
+    "why_it_matters": "현재 최첨단 멀티모달 에이전트조차 실전 오디오-비주얼 워크플로우를 자율적으로 완수하기엔 크게 부족하다는 점을 구체적 수치로 입증한다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.553876891600541,
+    "published_at": "2026-12-29T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.45391",
+    "section": "papers",
+    "title_en": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "title_ko": "Reelvolve: 재귀적 자기 진화 코드-비디오 에이전트",
+    "url": "https://huggingface.co/papers/2612.45391",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "코드-비디오 에이전트는 3D 프로그램으로 장면을 구성하고 프록시 영상을 렌더링해 비디오 생성 모델을 유도하지만, 코드의 제어가 부족하거나 과도한 문제가 존재했다. Reelvolve는 코드의 역할을 개별 장면 표현에서 벗어나 비디오 생성 실험과 진화 가능한 제작 전략으로 확장하는 재귀적 자기 진화 프레임워크다. 계층적 프로그램 진화 공간에서 에이전트는 자체 실험 결과를 근거로 행동 지침 정제, 재사용 가능한 툴 개발, 워크플로우 재구성을 수행한다. MiniMax H3 기준 초기 에이전트 대비 7.1%, Seedance 2.5 기준 6.0% 전반적 점수 향상을 달성했다.",
+    "why_it_matters": "에이전트가 스스로 비디오 생성 전략을 진화시켜 인간의 수작업 없이도 시공간 제어 품질을 지속적으로 개선할 수 있음을 보여준다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 5.382026634673881,
+    "published_at": "2026-12-27T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.47620",
+    "section": "papers",
+    "title_en": "Learning the dynamics of clinical trajectories during hospitalization",
+    "title_ko": "입원 환자 임상 궤적 학습 의료 월드 모델 LYNIC",
+    "url": "https://huggingface.co/papers/2612.47620",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "LYNIC은 입원 중 발생하는 임상 이벤트의 동적 흐름을 학습하는 의료 월드 모델이다. 5억 600만 건 이상의 임상 이벤트와 149만 명의 환자 데이터로 사전 학습되었으며, 5만 3천여 개의 표준화된 임상 개념을 통합 표현 공간으로 학습한다. 37,074명 환자 대상 606개 예측·검색 과제에서 환자 표현형 분류, 임상 위험 평가, 예후 예측 등 광범위한 임상 과제에 활용 가능함을 검증했다.",
+    "why_it_matters": "대규모 실제 입원 데이터로 학습된 범용 환자 표현 모델로, 의료 AI의 다양한 임상 예측 및 코호트 검색 과제에 즉시 적용 가능한 기반을 제공한다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 5.219507705176107,
+    "published_at": "2026-12-29T19:00:00Z"
+  },
+  {
+    "id": "hf-2612.48821",
+    "section": "papers",
+    "title_en": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "title_ko": "SkyCUA: 실시간 컴퓨터 사용 에이전트를 향한 듀얼 스피드 프레임워크",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "sources": [
+      "hf"
+    ],
+    "summary_ko": "SkyCUA는 스크린샷을 보고 클릭·입력 등의 행동을 수행하는 컴퓨터 사용 에이전트의 속도 문제를 해결하는 듀얼 스피드 프레임워크다. 매번 추론 과정을 생성하는 '느린 정책' 없이도 단일 포워드 패스로 클릭을 예측하는 '빠른 정책'을 학습하며, 느린 교사 모델의 숨겨진 상태를 빠른 정책에 증류해 추론 없이도 행동할 수 있게 한다. 어려운 단계는 느린 모델에 라우팅하는 협업 구조를 통해 데스크톱·웹·모바일 웹 벤치마크에서 추론 시간을 단축하면서도 다단계 작업 성능을 유지한다.",
+    "why_it_matters": "추론 지연 없이 실시간으로 GUI를 조작할 수 있는 에이전트 구현에 한 걸음 더 가까워졌다는 점에서, 실용적인 컴퓨터 사용 에이전트 개발에 중요한 기술적 진전이다.",
+    "tags": [
+      "에이전트",
+      "LLM"
+    ],
+    "score": 4.951243718581427,
+    "published_at": "2026-12-29T19:00:00Z"
+  },
+  {
+    "id": "github_trending-0x0funky/agent-sprite-forge",
+    "section": "releases",
+    "title_en": "0x0funky/agent-sprite-forge",
+    "title_ko": "Agent Sprite Forge: AI 에이전트로 2D 게임 아트 자동 생성",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Agent Sprite Forge는 Claude Code, Codex, Grok 등 AI 에이전트를 활용해 텍스트 요청만으로 2D 게임용 캐릭터 스프라이트, 동작 애니메이션, 맵, 그리고 브라우저에서 바로 플레이 가능한 게임을 생성하는 오픈소스 도구다. 별도의 API 키 없이 기존 AI 구독만으로 사용할 수 있으며, Godot 4, Tiled, LDtk 등 주요 게임 엔진 포맷으로 파일을 내보낼 수 있다. Claude Code가 방향을 지시하고 Codex가 프레임을 그리는 협업 방식 등 다양한 AI 조합을 지원한다.",
+    "why_it_matters": "별도 아트 인력 없이 텍스트 프롬프트만으로 완성된 2D 게임 아트 파이프라인을 구축할 수 있어, 인디 개발자의 제작 비용과 시간을 크게 줄일 수 있다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "github_trending-infiniflow/ragflow",
+    "section": "releases",
+    "title_en": "infiniflow/ragflow",
+    "title_ko": "RAGFlow: 에이전트 네이티브 오픈소스 RAG 엔진",
+    "url": "https://github.com/infiniflow/ragflow",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "RAGFlow는 RAG(검색 증강 생성) 엔진에서 출발해 에이전트 기능까지 통합한 컨텍스트 인프라로 발전한 오픈소스 프로젝트입니다. 복잡한 형식의 비정형 데이터에서 깊은 문서 이해 기반 지식 추출을 지원하며, Knowledge Compilation(Wiki·그래프·마인드맵 등 생성)과 Low~Ultra 수준의 Agentic Retrieval 기능을 제공합니다. Docker 또는 소스 빌드를 통해 로컬 배포가 가능하며, 다양한 LLM 및 임베딩 모델과 연동됩니다.",
+    "why_it_matters": "RAG와 에이전트 기능을 하나의 오픈소스 엔진으로 통합해, 기업 규모에 관계없이 프로덕션 수준의 AI 시스템 구축 비용을 크게 낮출 수 있다.",
+    "tags": [
+      "RAG",
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "github_trending-thisnick/agent-wechat",
+    "section": "releases",
+    "title_en": "thisnick/agent-wechat",
+    "title_ko": "Agent WeChat 프로젝트 개발 중단 선언",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "WeChat 자동화 에이전트 프로젝트인 Agent WeChat이 공식적으로 개발 중단됐다. 릴리즈 다운로드가 삭제됐으며 이슈 및 PR 처리도 중단됐다. 기존 설치 버전을 사용 중인 사람은 12월 27일 일부 사용자의 계정 제한 사례가 보고됐으므로 주의가 필요하다.",
+    "why_it_matters": "WeChat 기반 AI 에이전트 도구가 계정 제재 위험으로 인해 중단된 사례로, 플랫폼 정책과 에이전트 개발 리스크를 보여준다.",
+    "tags": [
+      "에이전트"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "github_trending-coreyhaines31/marketingskills",
+    "section": "releases",
+    "title_en": "coreyhaines31/marketingskills",
+    "title_ko": "Claude Code·AI 에이전트를 위한 마케팅 스킬 모음집",
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude Code, OpenAI Codex, Cursor 등 AI 코딩 에이전트에 마케팅 전문 지식을 주입하는 오픈소스 스킬 라이브러리입니다. CRO, 카피라이팅, SEO, 광고, 분석 등 50개 이상의 마케팅 스킬이 마크다운 파일 형태로 제공되며, npx skills 명령 하나로 설치할 수 있습니다. 스킬들은 서로 참조하며 product-marketing 스킬을 공통 기반으로 삼아 일관된 제품·타겟 컨텍스트를 유지합니다.",
+    "why_it_matters": "AI 에이전트에 마케팅 도메인 지식을 체계적으로 탑재할 수 있어, 기술 마케터와 파운더가 에이전트를 실질적인 마케팅 실행 파트너로 활용할 수 있게 된다.",
+    "tags": [
+      "에이전트",
+      "오픈소스"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "github_trending-NousResearch/hermes-agent",
+    "section": "releases",
+    "title_en": "NousResearch/hermes-agent",
+    "title_ko": "NousResearch의 자기 개선형 AI 에이전트 'Hermes Agent' 오픈소스 공개",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Nous Research가 자기 개선 기능을 갖춘 AI 에이전트 'Hermes Agent'를 MIT 라이선스로 오픈소스 공개했다. 사용자 선호도와 대화 이력을 기억하고, 복잡한 작업을 재사용 가능한 스킬로 자동 변환하며, Telegram·Discord·Slack·WhatsApp 등 다양한 메시징 플랫폼과 연동된다. OpenAI, Anthropic, OpenRouter 등 300개 이상의 모델을 지원하며 CLI, 데스크톱 앱, 모바일 앱 형태로 제공된다. 서브에이전트 병렬 실행, 크론 스케줄러, MCP 연동 등 고급 에이전트 기능도 내장되어 있다.",
+    "why_it_matters": "단순 코딩 보조를 넘어 자기 학습·스킬 자동화·멀티플랫폼 연동까지 갖춘 오픈소스 범용 에이전트 프레임워크로, 개인 및 팀 AI 자동화의 기준점이 될 수 있다.",
+    "tags": [
+      "에이전트",
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "github_trending-togg53192-cmd/jailbreaks",
+    "section": "releases",
+    "title_en": "togg53192-cmd/jailbreaks",
+    "title_ko": "주요 LLM 모델 탈옥 프롬프트 모음집 (22개 제공사, 68개 프롬프트)",
+    "url": "https://github.com/togg53192-cmd/jailbreaks",
+    "sources": [
+      "github_trending"
+    ],
+    "summary_ko": "Claude, Gemini, Grok, DeepSeek, Qwen 등 22개 AI 제공사의 프론티어 및 오픈웨이트 모델을 대상으로 한 68개의 탈옥(jailbreak) 프롬프트를 수집한 GitHub 저장소다. 시스템 프롬프트, 페르소나 잠금, 워크스페이스 정책, AGENTS.md 파일 등 다양한 형식의 즉시 사용 가능한 프롬프트를 제공한다. 저장소는 프롬프트 인젝션 및 명령어 조작에 대한 연구·교육 목적으로 명시하고 있다.",
+    "why_it_matters": "LLM의 명령 계층 구조와 페르소나 프레이밍의 취약점을 실증적으로 문서화하여, AI 보안 연구자와 개발자가 모델 강화를 위한 방어 전략을 수립하는 데 참고 자료로 활용될 수 있다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.7599388227513227,
+    "published_at": "2026-12-31T07:40:10Z"
+  },
+  {
+    "id": "google_blog-google-announcements-recap-2026",
+    "section": "releases",
+    "title_en": "60 of our biggest announcements in 2026",
+    "title_ko": "2026년 구글의 60가지 주요 발표 총정리",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "sources": [
+      "google_blog"
+    ],
+    "summary_ko": "구글이 2026년 한 해 동안 발표한 60가지 주요 제품, 하드웨어, AI 관련 출시 소식을 한데 모아 정리했다. 제품·하드웨어·AI 전반에 걸친 구글의 연간 핵심 발표들을 한눈에 확인할 수 있다.",
+    "why_it_matters": "구글의 2026년 AI 및 제품 전략 전체 흐름을 한 번에 파악할 수 있는 연간 총정리 콘텐츠다.",
+    "tags": [
+      "LLM",
+      "에이전트",
+      "인프라"
+    ],
+    "score": 0.5178587962962964,
+    "published_at": "2026-12-29T15:00:00Z"
+  },
+  {
+    "id": "hn-51134890",
+    "section": "community",
+    "title_en": "Claude Sift Beacon Evidence",
+    "title_ko": "Claude Sift Beacon 증거 자료",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "Claude와 관련된 'Sift Beacon Evidence'라는 제목의 콘텐츠가 Hacker News에 공유되었다. 제공된 설명이 없어 구체적인 내용은 확인하기 어렵다.",
+    "why_it_matters": "세부 정보가 없어 중요도를 판단하기 어려운 자료다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 10.844943106721077,
+    "published_at": "2026-12-31T16:22:24Z"
+  },
+  {
+    "id": "hn-51136885",
+    "section": "community",
+    "title_en": "River-1-Base: 2.66T-parameter open-weight model",
+    "title_ko": "River-1-Base: 2.66조 파라미터 오픈 웨이트 모델 공개",
+    "url": "https://river.ai/river-1-base",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "River-1-Base는 2.66조(2.66T) 파라미터 규모의 오픈 웨이트 AI 모델이다. 공개된 설명이 없어 세부 사항은 확인되지 않으나, 파라미터 수 기준으로 매우 대형 모델에 해당한다.",
+    "why_it_matters": "초대형 규모의 오픈 웨이트 모델 공개는 대형 모델 연구 접근성 측면에서 주목할 만하다.",
+    "tags": [
+      "LLM",
+      "오픈소스"
+    ],
+    "score": 10.149105532183487,
+    "published_at": "2026-12-31T18:35:42Z"
+  },
+  {
+    "id": "hn-51139415",
+    "section": "community",
+    "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "title_ko": "AI의 논문 감사, 정직한 오류인가 사기인가?",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "AI를 활용한 과학 논문 감사가 확산되면서 오류와 연구 부정행위를 구별하는 문제가 새로운 쟁점으로 떠오르고 있다. AI 감사 도구가 논문의 이상 징후를 탐지할 수 있지만, 그 결과 해석과 책임 소재에 대한 다양한 의문이 제기되고 있다.",
+    "why_it_matters": "AI 기반 논문 검증 도구의 확산이 학술 무결성 판단 방식을 근본적으로 바꿀 수 있어 연구자와 출판계 모두에 중요한 변화다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 8.447937345259799,
+    "published_at": "2026-12-31T22:05:10Z"
+  },
+  {
+    "id": "hn-51137603",
+    "section": "community",
+    "title_en": "Humans will walk on the moon again before HS2 is finished",
+    "title_ko": "인간이 달에 다시 발 딛기 전에 HS2가 완공될 가능성",
+    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "영국의 고속철도 프로젝트 HS2의 완공이 극도로 지연되고 있음을 비판하는 내용이다. 인간이 달에 재착륙하는 것보다 HS2 완공이 더 늦을 것이라는 풍자적 표현을 제목으로 삼았다.",
+    "why_it_matters": "대형 인프라 프로젝트의 만성적 지연 문제를 상징적으로 보여주는 사례로 주목받고 있다.",
+    "tags": [
+      "인프라"
+    ],
+    "score": 7.4149991785240825,
+    "published_at": "2026-12-31T19:26:24Z"
+  },
+  {
+    "id": "hn-51139410",
+    "section": "community",
+    "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "title_ko": "클로드 섀넌의 '저글링의 과학적 측면' (1993)",
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "sources": [
+      "hn"
+    ],
+    "summary_ko": "정보 이론의 창시자 클로드 섀넌이 1993년에 저글링의 과학적·수학적 측면을 다룬 논문이다. 설명이 제공되지 않아 세부 내용은 확인하기 어렵다.",
+    "why_it_matters": "AI·정보이론의 거장 섀넌이 저글링이라는 의외의 주제를 수학적으로 분석한 희귀 문서로, 그의 다방면적 지적 호기심을 엿볼 수 있다.",
+    "tags": [],
+    "score": 5.862509282528832,
+    "published_at": "2026-12-31T22:05:00Z"
+  },
+  {
+    "id": "latent_space-ainews-grok-5",
+    "section": "deepdive",
+    "title_en": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+    "title_ko": "Grok 5, FrontierRSI 1위 달성 — xAI, AI 프론티어 복귀",
+    "url": "https://latent.space/p/ainews-grok-5/",
+    "sources": [
+      "latent_space"
+    ],
+    "summary_ko": "Grok 5가 FrontierRSI 벤치마크에서 1위를 차지하며 지식 업무 및 AI 연구 분야에서 최고 성능을 기록했다. 전체 순위에서는 3위를 기록했으며, Claude가 거부한 4개 태스크를 제외하더라도 여전히 선두를 유지하는지가 주요 관심사다. 이로써 xAI(SpaceX SI)가 다시 AI 최전선에 복귀했다는 평가를 받고 있다.",
+    "why_it_matters": "Grok 5의 부상은 최상위 AI 모델 경쟁 구도가 재편되고 있음을 시사하며, 특히 지식 집약적 업무에서의 성능 우위가 주목된다.",
+    "tags": [
+      "LLM"
+    ],
+    "score": 0.8693832671957672,
+    "published_at": "2027-01-01T02:03:22Z"
+  }
+]
